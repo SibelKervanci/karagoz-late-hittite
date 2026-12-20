@@ -1,5 +1,0 @@
-﻿Toplam satır,=COUNTA(Kodlama!A2:A396)
-Seçim yapılan,=COUNTA(Kodlama!F2:F396)
-Kalan,=B1-B2
-Dahil,"=COUNTIF(Kodlama!F2:F396,""Dahil*"")"
-Dışla,"=COUNTIF(Kodlama!F2:F396,""Dışla*"")"
