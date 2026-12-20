@@ -1,0 +1,26 @@
+﻿record_id,disagreement_type,coder1_BB,coder2_ISK,coder2_note_tr,joint_decision,figure_type,n_standing_figures,attribute_set_H3,description,image_path
+HM0712,coder1 include - coder2 exclude,include,exclude K,,,human,3,no,,hm_data\ispekcur\ispekcur02.jpg
+HM0728,coder1 include - coder2 exclude,include,exclude M,,,human,2,yes,,hm_data\ivriz\ivriz02.jpg
+HM0823,coder1 include - coder2 exclude,include,exclude M,,,human,1,yes,,hm_data\karamelik\karamelik02.jpg
+HM0834,coder1 include - coder2 exclude,include,exclude O,,,human,1,yes,,hm_data\karasu\karasu07.jpg
+HM0840,coder1 include - coder2 exclude,include,exclude M,,,human,2,no,,hm_data\karatepe\karatepe05.jpg
+HM0844,coder1 include - coder2 exclude,include,exclude O,,,human,1,yes,,hm_data\karatepe\karatepe09.jpg
+HM1013,coder1 include - coder2 exclude,include,exclude K,,,human,1,no,,hm_data\karkamis\kargamis152.jpg
+HM1228,coder1 include - coder2 exclude,include,exclude O,,,human,2,yes,,hm_data\karkamis\kargamis65b.jpg
+HM1258,coder1 include - coder2 exclude,include,exclude K,,,human,2,no,,hm_data\kelekli\kelekli04.jpg
+HM1681,coder1 include - coder2 exclude,include,exclude O,,,human,1,yes,,hm_data\tavsantepe\tavsantepe02.jpg
+HM1889,coder1 include - coder2 exclude,include,exclude O,,,human,1,yes,,hm_data\zincirli\zincirli29.jpg
+HM0095,coder1 exclude - coder2 include,exclude O,include,,,,,no,,hm_data\aindara\aindara79.jpg
+HM0148,coder1 exclude - coder2 include,exclude H,include,,,,,,,hm_data\aleppo\aleppo35.jpg
+HM0663,coder1 exclude - coder2 include,exclude H,include,,,,,,,hm_data\hama\hama21.jpg
+HM0898,coder1 exclude - coder2 include,exclude G,include,,,,,,,hm_data\karatepe\karatepe32.jpg
+HM1064,coder1 exclude - coder2 include,exclude S,include,,,,,,,hm_data\karkamis\kargamis87.jpg
+HM1564,coder1 exclude - coder2 include,exclude S,include,,,,,,,hm_data\sakcagozu\sakcagozu05b.jpg
+HM1921,coder1 exclude - coder2 include,exclude Y,include,,,,,,,hm_data\zincirli\zincirli59.jpg
+HM0314,coder1 T (duplicate photo) - coder2 saw figure,exclude T,include,,,,,,,hm_data\arslantepe\arslantepe23b.jpg
+HM1261,coder1 T (duplicate photo) - coder2 saw figure,exclude T,include,,,,,,,hm_data\keslik\keslik02.jpg
+HM1282,coder1 T (duplicate photo) - coder2 saw figure,exclude T,include,,,,,,,hm_data\korkun\korkun01.jpg
+HM1284,coder1 T (duplicate photo) - coder2 saw figure,exclude T,include,,,,,,,hm_data\korkun\korkun03.jpg
+HM1302,coder1 T (duplicate photo) - coder2 saw figure,exclude T,include,,,,,,,hm_data\kultepe\kultepe01.jpg
+HM1387,coder1 T (duplicate photo) - coder2 saw figure,exclude T,include,,,,,,,hm_data\maras\is-maras04b.jpg
+HM1517,coder1 T (duplicate photo) - coder2 saw figure,exclude T,include,,,,,,,hm_data\nigde\nigde05.jpg

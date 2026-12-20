@@ -12,12 +12,12 @@ Screening protocol (pre-registered on OSF): https://doi.org/10.17605/OSF.IO/C8AY
 |---|---|
 | `Tarama_HM_ANA.xlsx` | Late Hittite screening: one row per image, decision, exclusion code, figure counts, notes, source URL and credit. Preview images removed. |
 | `Tarama_Kontrol_SON.xlsx` | Karagöz and control-group screening (sheets KG, EG, NA, CN, IN, MA, BELIRSIZ). Preview images removed. |
-| `data_csv/` | The same screening tables as CSV, the second coders' independent codings, the Late Hittite disagreements and their resolution, and the sample used for the second-outliner check. |
+| `data_csv/` | English-labelled CSV copies of the screening tables, the second coders' independent codings, the Late Hittite disagreements and the sample used for the second-outliner check. Column meanings and codes: `DATA_DICTIONARY.md`. |
 | `siluet_data/Figurler.csv` | One row per outlined figure: figure id, image, bounding box, scale, complete/incomplete outline, method. |
-| `siluet_data/maske/` | Binary silhouette masks (PNG), one per figure. |
+| `siluet_data/maske.zip` | Binary silhouette masks (PNG), one per figure. Unzip into `siluet_data/maske/` before running the code. |
 | `analiz_cikti/` | Analysis report (`rapor.txt`), result tables (`sonuc_h1.csv`, `efd_katsayilari.csv`, `figurler_analiz.csv`) and figures. |
 | `protocol/` | Screening protocol, versions 1.0–1.2 with change log. |
-| `*.py` | Code (see below). Comments and console messages are in Turkish. |
+| `*.py` | Code (see below). File names, comments and console messages are in Turkish; `DATA_DICTIONARY.md` gives English equivalents. |
 
 **Source photographs are not included**; their copyright belongs to the archives and museums. Every record lists the source page or image URL, and the harvesting scripts below can download them again.
 
