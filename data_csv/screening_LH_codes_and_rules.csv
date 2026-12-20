@@ -1,0 +1,28 @@
+﻿NASIL KULLANILIR,
+1,Her satırda görsele bakın (Görsel sütununa tıklayın ya da önizlemeye bakın).
+2,KARAR sütununa Dahil / Dışla / ? seçin. Dışla ise Gerekçe kodu seçin.
+3,"Gri italik önceden doldurulmuş kararlar otomatik önerilerdir (plan, görünüm, çizim). Yanlışsa değiştirin."
+4,Otomatik öneri sütunu yalnızca yardım içindir; karar sizindir.
+5,Dahil ettiğiniz görselde Figür tipi'ni seçin; kaç ayakta figür olduğunu ve korunmuşluğu (%) yazın.
+6,"Aynı eserin birden fazla fotoğrafı varsa (Eser grubu sütunu aynı), en iyisini Dahil, diğerlerini Dışla – T yapın."
+7,"Dosya adlarını değiştirmeyin, dosyaları taşımayın veya silmeyin. Satır silmeyin."
+8,"İkinci kodlayıcı sayfası, birinci kodlayıcının kararlarına bakılmadan doldurulur."
+GEREKÇE KODLARI,
+Y,"Yalnızca yazıt, figür yok"
+H,"Hayvan veya dört ayaklı karışık yaratık (aslan, boğa, sfenks, griffon)"
+M,"Motif, bitki, mimari parça"
+G,"Genel görünüm, plan, kazı/ören yeri fotoğrafı"
+Ç,Çizim veya rekonstrüksiyon (fotoğraf değil)
+S,Heykel (kabartma değil)
+O,"Oturan, atlı, araba üstündeki figür (siluet kümesinden dışlanır; özellik kümesine girebilir)"
+K,"Figür çok kırık, silueti okunmuyor"
+D,İmparatorluk Dönemi veya dönemi belirsiz
+T,Aynı eserin başka bir fotoğrafı (tekrar)
+ANALİZ KÜMELERİ,
+Siluet kümesi,"Yalnızca ayakta insan/insan biçimli figürler (H1, H2)."
+Özellik kümesi,"Başı ve giysisi görülebilen tüm insan figürleri, oturanlar dahil (H3). Kural tüm gruplara aynı uygulanır."
+KANATLI VE KARIŞIK FİGÜRLER,
+Kural (26.11.2026),"İki ayak üzerinde dik duran insan bedenli figürler DAHİLDİR; başı (insan, kuş, hayvan) ve kanadı olup olmaması fark etmez."
+,"Örnekler: kanatlı cinler, kanatlı tanrılar, kuş başlı kanatlı figürler, aslan adam, kuş adam, boğa adam (dik duruyorsa)."
+,"Dört ayaklı karışık yaratıklar (sfenks, griffon) ve hayvanlar dışlanır (H). Kural tüm gruplara aynı uygulanır."
+Figür tipi,Dahil edilen her görselde seçilir. Analiz kanatlı/karışık figürlerle ve onlarsız ayrıca tekrarlanacaktır.

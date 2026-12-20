@@ -1,0 +1,16 @@
+﻿Sayfa,Satır,Karar verilen,Dahil,Ayakta figür,Kalan (boş KARAR)
+KG,173,=COUNTA(KG!I2:I174),"=COUNTIF(KG!I2:I174,""Dahil"")",=SUM(KG!L2:L174),=B2-C2
+MA,152,=COUNTA(MA!I2:I153),"=COUNTIF(MA!I2:I153,""Dahil"")",=SUM(MA!L2:L153),=B3-C3
+CN,102,=COUNTA(CN!I2:I103),"=COUNTIF(CN!I2:I103,""Dahil"")",=SUM(CN!L2:L103),=B4-C4
+IN,84,=COUNTA(IN!I2:I85),"=COUNTIF(IN!I2:I85,""Dahil"")",=SUM(IN!L2:L85),=B5-C5
+BELIRSIZ,13,=COUNTA(BELIRSIZ!I2:I14),"=COUNTIF(BELIRSIZ!I2:I14,""Dahil"")",=SUM(BELIRSIZ!L2:L14),=B6-C6
+NA,147,=COUNTA(NA!I2:I148),"=COUNTIF(NA!I2:I148,""Dahil"")",=SUM(NA!L2:L148),=B7-C7
+EG,1115,=COUNTA(EG!I2:I1116),"=COUNTIF(EG!I2:I1116,""Dahil"")",=SUM(EG!L2:L1116),=B8-C8
+Taranmayan / çerçeve dışı kayıtlar,,,,,
+çerçeve dışı NA,323,,,,
+görsel yok,57,,,,
+taranmayan grup GR,13,,,,
+taranmayan grup AVRUPA_ABD,528,,,,
+taranmayan grup AVRUPA_ABD_tahmini,132,,,,
+taranmayan grup DIGER_GOLGE,214,,,,
+taranmayan grup ME,0,,,,

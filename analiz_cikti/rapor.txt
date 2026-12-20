@@ -1,0 +1,272 @@
+analiz.py  2026-12-19 21:05   tohum=2026   HIZLI=False
+Yüklenen figür: 1075  {('CN', 'tam'): 280, ('EG', 'eksik'): 1, ('EG', 'tam'): 59, ('IN', 'tam'): 36, ('KG', 'tam'): 128, ('LH', 'eksik'): 89, ('LH', 'tam'): 417, ('MA', 'tam'): 27, ('NA', 'tam'): 38}
+Shape context hesaplanıyor (1075 figür)...
+  Shape context: 1066 figür önceki hesaptan alındı, 9 figür hesaplanacak.
+  DINO/görünüm: 1066 figür önceki hesaptan alındı, 9 figür hesaplanacak.
+Görünüm kesiti: 9/9 figürün fotoğrafı bulundu.
+Tanımlayıcılar hesaplandı (235 sn).
+Harmonik sayısı N = 14 (birleşik derlem, 1. harmonik hariç kümülatif güç ≥ %99)
+
+=== ANA ANALİZ (tam dış hat) ===
+  KG: 128 figür, 85 eser
+  LH: 417 figür, 212 eser
+  EG: 59 figür, 33 eser
+  NA: 38 figür, 30 eser
+  MA: 27 figür, 19 eser
+  CN: 280 figür, 57 eser
+  IN: 36 figür, 36 eser
+  PERMANOVA [EFD]: pseudo-F = 13.06, p = 0.0010
+  PERMANOVA [Hu]: pseudo-F = 17.30, p = 0.0010
+  PERMANOVA [SC]: pseudo-F = 11.00, p = 0.0010
+  PERMANOVA [DINO]: pseudo-F = 39.57, p = 0.0010
+  PERMANOVA [GORUNUM]: pseudo-F = 112.36, p = 0.0010
+  H1 [EFD] KG–LH / KG–EG: R = 0.839 (95% GA 0.768–0.922), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.839
+  H1 [EFD] KG–LH / KG–NA: R = 0.937 (95% GA 0.882–0.989), p = 0.0254, p_Holm = 0.0508; dengeli medyan R = 0.936
+  H1 [EFD] KG–LH / KG–MA: R = 0.893 (95% GA 0.785–0.990), p = 0.0043, p_Holm = 0.0129; dengeli medyan R = 0.892
+  H1 [EFD] KG–LH / KG–CN: R = 1.036 (95% GA 0.990–1.074), p = 0.9396, p_Holm = 0.9396; dengeli medyan R = 1.037
+  H1 [EFD] KG–LH / KG–IN: R = 0.549 (95% GA 0.448–0.668), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.550
+  H1 [Hu] KG–LH / KG–EG: R = 0.890 (95% GA 0.803–1.003), p = 0.0091, p_Holm = 0.0344; dengeli medyan R = 0.888
+  H1 [Hu] KG–LH / KG–NA: R = 0.902 (95% GA 0.777–1.039), p = 0.0275, p_Holm = 0.0550; dengeli medyan R = 0.900
+  H1 [Hu] KG–LH / KG–MA: R = 0.860 (95% GA 0.762–0.971), p = 0.0086, p_Holm = 0.0344; dengeli medyan R = 0.859
+  H1 [Hu] KG–LH / KG–CN: R = 1.016 (95% GA 0.961–1.072), p = 0.6877, p_Holm = 0.6877; dengeli medyan R = 1.017
+  H1 [Hu] KG–LH / KG–IN: R = 0.722 (95% GA 0.656–0.791), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.723
+  H1 [SC] KG–LH / KG–EG: R = 0.922 (95% GA 0.880–0.966), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.922
+  H1 [SC] KG–LH / KG–NA: R = 0.943 (95% GA 0.898–0.982), p = 0.0003, p_Holm = 0.0006; dengeli medyan R = 0.942
+  H1 [SC] KG–LH / KG–MA: R = 0.877 (95% GA 0.789–0.952), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.876
+  H1 [SC] KG–LH / KG–CN: R = 0.894 (95% GA 0.832–0.956), p = 0.0034, p_Holm = 0.0034; dengeli medyan R = 0.893
+  H1 [SC] KG–LH / KG–IN: R = 0.794 (95% GA 0.751–0.840), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.795
+  H1 [DINO] KG–LH / KG–EG: R = 0.890 (95% GA 0.850–0.938), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.890
+  H1 [DINO] KG–LH / KG–NA: R = 1.000 (95% GA 0.950–1.056), p = 0.4917, p_Holm = 0.4917; dengeli medyan R = 0.999
+  H1 [DINO] KG–LH / KG–MA: R = 0.916 (95% GA 0.798–1.039), p = 0.0138, p_Holm = 0.0276; dengeli medyan R = 0.917
+  H1 [DINO] KG–LH / KG–CN: R = 0.935 (95% GA 0.887–0.983), p = 0.0050, p_Holm = 0.0150; dengeli medyan R = 0.936
+  H1 [DINO] KG–LH / KG–IN: R = 0.875 (95% GA 0.808–0.946), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.875
+  H1 [GORUNUM] KG–LH / KG–EG: R = 0.967 (95% GA 0.937–1.001), p = 0.0845, p_Holm = 0.4225; dengeli medyan R = 0.967
+  H1 [GORUNUM] KG–LH / KG–NA: R = 1.036 (95% GA 0.991–1.088), p = 0.9212, p_Holm = 1.0000; dengeli medyan R = 1.036
+  H1 [GORUNUM] KG–LH / KG–MA: R = 1.222 (95% GA 1.118–1.321), p = 1.0000, p_Holm = 1.0000; dengeli medyan R = 1.221
+  H1 [GORUNUM] KG–LH / KG–CN: R = 1.158 (95% GA 1.111–1.208), p = 1.0000, p_Holm = 1.0000; dengeli medyan R = 1.158
+  H1 [GORUNUM] KG–LH / KG–IN: R = 1.066 (95% GA 1.012–1.128), p = 0.9956, p_Holm = 1.0000; dengeli medyan R = 1.064
+  H4 [EFD] dağılım farkı (KG − LH) = 0.0154, tek yönlü p = 0.9151  (H4 negatif fark bekler)
+  LH dağılım (PCoA merkezine ort. uzaklık, EFD) = 0.3134 ± 0.0861
+    LH tip: Kanatlı - insan başlı: 12 figür
+    LH tip: Kanatlı - kuş/hayvan başlı: 18 figür
+    LH tip: Kanatsız karışık (boğa/aslan adam): 33 figür
+    LH tip: İnsan: 354 figür
+
+=== (i) yalnız insan figürleri ===
+  KG: 127 figür, 84 eser
+  LH: 354 figür, 182 eser
+  EG: 49 figür, 28 eser
+  NA: 17 figür, 11 eser
+  MA: 27 figür, 19 eser
+  CN: 280 figür, 57 eser
+  IN: 10 figür, 10 eser
+  PERMANOVA [EFD]: pseudo-F = 7.66, p = 0.0010
+  PERMANOVA [Hu]: pseudo-F = 11.50, p = 0.0010
+  PERMANOVA [SC]: pseudo-F = 7.39, p = 0.0010
+  PERMANOVA [DINO]: pseudo-F = 38.90, p = 0.0010
+  PERMANOVA [GORUNUM]: pseudo-F = 101.08, p = 0.0010
+  H1 [EFD] KG–LH / KG–EG: R = 0.809 (95% GA 0.743–0.897), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.810
+  H1 [EFD] KG–LH / KG–NA: R = 0.956 (95% GA 0.893–1.012), p = 0.1398, p_Holm = 0.2796; dengeli medyan R = 0.959
+  H1 [EFD] KG–LH / KG–MA: R = 0.864 (95% GA 0.765–0.952), p = 0.0002, p_Holm = 0.0006; dengeli medyan R = 0.865
+  H1 [EFD] KG–LH / KG–CN: R = 1.002 (95% GA 0.959–1.035), p = 0.5361, p_Holm = 0.5361; dengeli medyan R = 1.002
+  H1 [EFD] KG–LH / KG–IN: R = 0.515 (95% GA 0.359–0.719), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.511
+  H1 [Hu] KG–LH / KG–EG: R = 0.884 (95% GA 0.791–0.996), p = 0.0129, p_Holm = 0.0387; dengeli medyan R = 0.882
+  H1 [Hu] KG–LH / KG–NA: R = 1.129 (95% GA 0.936–1.352), p = 0.9190, p_Holm = 1.0000; dengeli medyan R = 1.121
+  H1 [Hu] KG–LH / KG–MA: R = 0.853 (95% GA 0.756–0.960), p = 0.0057, p_Holm = 0.0228; dengeli medyan R = 0.851
+  H1 [Hu] KG–LH / KG–CN: R = 1.007 (95% GA 0.955–1.064), p = 0.5849, p_Holm = 1.0000; dengeli medyan R = 1.005
+  H1 [Hu] KG–LH / KG–IN: R = 0.738 (95% GA 0.648–0.842), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.736
+  H1 [SC] KG–LH / KG–EG: R = 0.912 (95% GA 0.868–0.958), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.911
+  H1 [SC] KG–LH / KG–NA: R = 0.986 (95% GA 0.942–1.033), p = 0.2359, p_Holm = 0.2359; dengeli medyan R = 0.983
+  H1 [SC] KG–LH / KG–MA: R = 0.868 (95% GA 0.782–0.937), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.867
+  H1 [SC] KG–LH / KG–CN: R = 0.884 (95% GA 0.823–0.944), p = 0.0026, p_Holm = 0.0052; dengeli medyan R = 0.883
+  H1 [SC] KG–LH / KG–IN: R = 0.788 (95% GA 0.734–0.857), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.787
+  H1 [DINO] KG–LH / KG–EG: R = 0.874 (95% GA 0.828–0.929), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.874
+  H1 [DINO] KG–LH / KG–NA: R = 0.949 (95% GA 0.881–1.027), p = 0.1034, p_Holm = 0.1034; dengeli medyan R = 0.947
+  H1 [DINO] KG–LH / KG–MA: R = 0.903 (95% GA 0.782–1.026), p = 0.0058, p_Holm = 0.0174; dengeli medyan R = 0.902
+  H1 [DINO] KG–LH / KG–CN: R = 0.921 (95% GA 0.872–0.967), p = 0.0013, p_Holm = 0.0052; dengeli medyan R = 0.922
+  H1 [DINO] KG–LH / KG–IN: R = 0.919 (95% GA 0.813–1.041), p = 0.0456, p_Holm = 0.0912; dengeli medyan R = 0.919
+  H1 [GORUNUM] KG–LH / KG–EG: R = 0.979 (95% GA 0.943–1.017), p = 0.2106, p_Holm = 1.0000; dengeli medyan R = 0.978
+  H1 [GORUNUM] KG–LH / KG–NA: R = 1.077 (95% GA 1.005–1.178), p = 0.9646, p_Holm = 1.0000; dengeli medyan R = 1.073
+  H1 [GORUNUM] KG–LH / KG–MA: R = 1.231 (95% GA 1.125–1.335), p = 1.0000, p_Holm = 1.0000; dengeli medyan R = 1.230
+  H1 [GORUNUM] KG–LH / KG–CN: R = 1.167 (95% GA 1.123–1.220), p = 1.0000, p_Holm = 1.0000; dengeli medyan R = 1.167
+  H1 [GORUNUM] KG–LH / KG–IN: R = 1.183 (95% GA 1.105–1.283), p = 0.9999, p_Holm = 1.0000; dengeli medyan R = 1.182
+  H4 [EFD] dağılım farkı (KG − LH) = 0.0324, tek yönlü p = 0.9989  (H4 negatif fark bekler)
+
+=== (ii) Orthmann levhaları hariç ===
+  KG: 128 figür, 85 eser
+  LH: 413 figür, 209 eser
+  EG: 59 figür, 33 eser
+  NA: 38 figür, 30 eser
+  MA: 27 figür, 19 eser
+  CN: 280 figür, 57 eser
+  IN: 36 figür, 36 eser
+  PERMANOVA [EFD]: pseudo-F = 13.03, p = 0.0010
+  PERMANOVA [Hu]: pseudo-F = 17.30, p = 0.0010
+  PERMANOVA [SC]: pseudo-F = 10.97, p = 0.0010
+  PERMANOVA [DINO]: pseudo-F = 39.34, p = 0.0010
+  PERMANOVA [GORUNUM]: pseudo-F = 111.92, p = 0.0010
+  H1 [EFD] KG–LH / KG–EG: R = 0.838 (95% GA 0.769–0.916), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.838
+  H1 [EFD] KG–LH / KG–NA: R = 0.936 (95% GA 0.884–0.992), p = 0.0221, p_Holm = 0.0442; dengeli medyan R = 0.937
+  H1 [EFD] KG–LH / KG–MA: R = 0.892 (95% GA 0.786–0.992), p = 0.0059, p_Holm = 0.0177; dengeli medyan R = 0.892
+  H1 [EFD] KG–LH / KG–CN: R = 1.035 (95% GA 0.992–1.072), p = 0.9363, p_Holm = 0.9363; dengeli medyan R = 1.035
+  H1 [EFD] KG–LH / KG–IN: R = 0.549 (95% GA 0.454–0.668), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.547
+  H1 [Hu] KG–LH / KG–EG: R = 0.892 (95% GA 0.807–1.011), p = 0.0117, p_Holm = 0.0412; dengeli medyan R = 0.890
+  H1 [Hu] KG–LH / KG–NA: R = 0.904 (95% GA 0.776–1.051), p = 0.0304, p_Holm = 0.0608; dengeli medyan R = 0.902
+  H1 [Hu] KG–LH / KG–MA: R = 0.862 (95% GA 0.766–0.971), p = 0.0103, p_Holm = 0.0412; dengeli medyan R = 0.862
+  H1 [Hu] KG–LH / KG–CN: R = 1.018 (95% GA 0.962–1.076), p = 0.7076, p_Holm = 0.7076; dengeli medyan R = 1.018
+  H1 [Hu] KG–LH / KG–IN: R = 0.723 (95% GA 0.661–0.796), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.722
+  H1 [SC] KG–LH / KG–EG: R = 0.922 (95% GA 0.883–0.963), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.921
+  H1 [SC] KG–LH / KG–NA: R = 0.943 (95% GA 0.900–0.982), p = 0.0003, p_Holm = 0.0006; dengeli medyan R = 0.942
+  H1 [SC] KG–LH / KG–MA: R = 0.877 (95% GA 0.787–0.952), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.876
+  H1 [SC] KG–LH / KG–CN: R = 0.894 (95% GA 0.830–0.954), p = 0.0042, p_Holm = 0.0042; dengeli medyan R = 0.893
+  H1 [SC] KG–LH / KG–IN: R = 0.794 (95% GA 0.748–0.838), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.794
+  H1 [DINO] KG–LH / KG–EG: R = 0.890 (95% GA 0.850–0.937), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.890
+  H1 [DINO] KG–LH / KG–NA: R = 1.000 (95% GA 0.950–1.055), p = 0.4816, p_Holm = 0.4816; dengeli medyan R = 1.000
+  H1 [DINO] KG–LH / KG–MA: R = 0.916 (95% GA 0.802–1.038), p = 0.0139, p_Holm = 0.0278; dengeli medyan R = 0.915
+  H1 [DINO] KG–LH / KG–CN: R = 0.935 (95% GA 0.889–0.980), p = 0.0051, p_Holm = 0.0153; dengeli medyan R = 0.936
+  H1 [DINO] KG–LH / KG–IN: R = 0.875 (95% GA 0.805–0.947), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.876
+  H1 [GORUNUM] KG–LH / KG–EG: R = 0.968 (95% GA 0.937–1.004), p = 0.0911, p_Holm = 0.4555; dengeli medyan R = 0.969
+  H1 [GORUNUM] KG–LH / KG–NA: R = 1.037 (95% GA 0.994–1.087), p = 0.9259, p_Holm = 1.0000; dengeli medyan R = 1.039
+  H1 [GORUNUM] KG–LH / KG–MA: R = 1.223 (95% GA 1.120–1.325), p = 1.0000, p_Holm = 1.0000; dengeli medyan R = 1.224
+  H1 [GORUNUM] KG–LH / KG–CN: R = 1.159 (95% GA 1.116–1.209), p = 1.0000, p_Holm = 1.0000; dengeli medyan R = 1.160
+  H1 [GORUNUM] KG–LH / KG–IN: R = 1.067 (95% GA 1.012–1.130), p = 0.9962, p_Holm = 1.0000; dengeli medyan R = 1.066
+  H4 [EFD] dağılım farkı (KG − LH) = 0.0156, tek yönlü p = 0.9200  (H4 negatif fark bekler)
+
+=== (v) KG yalnız Karagöz ve Hacivat ===
+  KG: 16 figür, 16 eser
+  LH: 417 figür, 212 eser
+  EG: 59 figür, 33 eser
+  NA: 38 figür, 30 eser
+  MA: 27 figür, 19 eser
+  CN: 280 figür, 57 eser
+  IN: 36 figür, 36 eser
+  PERMANOVA [EFD]: pseudo-F = 12.61, p = 0.0010
+  PERMANOVA [Hu]: pseudo-F = 16.90, p = 0.0010
+  PERMANOVA [SC]: pseudo-F = 10.64, p = 0.0010
+  PERMANOVA [DINO]: pseudo-F = 36.46, p = 0.0010
+  PERMANOVA [GORUNUM]: pseudo-F = 97.68, p = 0.0010
+  H1 [EFD] KG–LH / KG–EG: R = 0.844 (95% GA 0.770–0.933), p = 0.0002, p_Holm = 0.0008; dengeli medyan R = 0.845
+  H1 [EFD] KG–LH / KG–NA: R = 0.937 (95% GA 0.863–1.006), p = 0.0446, p_Holm = 0.0892; dengeli medyan R = 0.939
+  H1 [EFD] KG–LH / KG–MA: R = 0.883 (95% GA 0.763–0.999), p = 0.0069, p_Holm = 0.0207; dengeli medyan R = 0.883
+  H1 [EFD] KG–LH / KG–CN: R = 1.034 (95% GA 0.980–1.086), p = 0.8949, p_Holm = 0.8949; dengeli medyan R = 1.035
+  H1 [EFD] KG–LH / KG–IN: R = 0.521 (95% GA 0.425–0.641), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.519
+  H1 [Hu] KG–LH / KG–EG: R = 1.041 (95% GA 0.868–1.270), p = 0.7246, p_Holm = 1.0000; dengeli medyan R = 1.041
+  H1 [Hu] KG–LH / KG–NA: R = 0.897 (95% GA 0.739–1.099), p = 0.0566, p_Holm = 0.1698; dengeli medyan R = 0.898
+  H1 [Hu] KG–LH / KG–MA: R = 0.833 (95% GA 0.724–0.970), p = 0.0109, p_Holm = 0.0436; dengeli medyan R = 0.829
+  H1 [Hu] KG–LH / KG–CN: R = 1.075 (95% GA 1.000–1.161), p = 0.9591, p_Holm = 1.0000; dengeli medyan R = 1.081
+  H1 [Hu] KG–LH / KG–IN: R = 0.659 (95% GA 0.592–0.735), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.656
+  H1 [SC] KG–LH / KG–EG: R = 0.957 (95% GA 0.897–1.029), p = 0.0428, p_Holm = 0.0428; dengeli medyan R = 0.959
+  H1 [SC] KG–LH / KG–NA: R = 0.929 (95% GA 0.865–0.988), p = 0.0014, p_Holm = 0.0042; dengeli medyan R = 0.929
+  H1 [SC] KG–LH / KG–MA: R = 0.864 (95% GA 0.771–0.959), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.865
+  H1 [SC] KG–LH / KG–CN: R = 0.895 (95% GA 0.826–0.966), p = 0.0074, p_Holm = 0.0148; dengeli medyan R = 0.898
+  H1 [SC] KG–LH / KG–IN: R = 0.752 (95% GA 0.702–0.805), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.749
+  H1 [DINO] KG–LH / KG–EG: R = 0.888 (95% GA 0.839–0.942), p = 0.0002, p_Holm = 0.0010; dengeli medyan R = 0.884
+  H1 [DINO] KG–LH / KG–NA: R = 0.988 (95% GA 0.931–1.060), p = 0.3390, p_Holm = 1.0000; dengeli medyan R = 0.985
+  H1 [DINO] KG–LH / KG–MA: R = 1.002 (95% GA 0.861–1.160), p = 0.5189, p_Holm = 1.0000; dengeli medyan R = 1.002
+  H1 [DINO] KG–LH / KG–CN: R = 1.008 (95% GA 0.939–1.071), p = 0.6272, p_Holm = 1.0000; dengeli medyan R = 1.015
+  H1 [DINO] KG–LH / KG–IN: R = 0.960 (95% GA 0.869–1.054), p = 0.0877, p_Holm = 0.3508; dengeli medyan R = 0.957
+  H1 [GORUNUM] KG–LH / KG–EG: R = 0.946 (95% GA 0.913–0.982), p = 0.0082, p_Holm = 0.0410; dengeli medyan R = 0.947
+  H1 [GORUNUM] KG–LH / KG–NA: R = 1.008 (95% GA 0.959–1.061), p = 0.6250, p_Holm = 1.0000; dengeli medyan R = 1.007
+  H1 [GORUNUM] KG–LH / KG–MA: R = 1.241 (95% GA 1.122–1.394), p = 1.0000, p_Holm = 1.0000; dengeli medyan R = 1.239
+  H1 [GORUNUM] KG–LH / KG–CN: R = 1.133 (95% GA 1.060–1.225), p = 1.0000, p_Holm = 1.0000; dengeli medyan R = 1.131
+  H1 [GORUNUM] KG–LH / KG–IN: R = 1.087 (95% GA 1.021–1.161), p = 0.9996, p_Holm = 1.0000; dengeli medyan R = 1.090
+  H4 [EFD] dağılım farkı (KG − LH) = -0.0230, tek yönlü p = 0.2111  (H4 negatif fark bekler)
+
+=== (vi) eksik dış hatlar dahil ===
+  KG: 128 figür, 85 eser
+  LH: 506 figür, 264 eser
+  EG: 60 figür, 34 eser
+  NA: 38 figür, 30 eser
+  MA: 27 figür, 19 eser
+  CN: 280 figür, 57 eser
+  IN: 36 figür, 36 eser
+  PERMANOVA [EFD]: pseudo-F = 12.22, p = 0.0010
+  PERMANOVA [Hu]: pseudo-F = 16.83, p = 0.0010
+  PERMANOVA [SC]: pseudo-F = 10.61, p = 0.0010
+  PERMANOVA [DINO]: pseudo-F = 39.43, p = 0.0010
+  PERMANOVA [GORUNUM]: pseudo-F = 122.77, p = 0.0010
+  H1 [EFD] KG–LH / KG–EG: R = 0.869 (95% GA 0.802–0.954), p = 0.0008, p_Holm = 0.0032; dengeli medyan R = 0.867
+  H1 [EFD] KG–LH / KG–NA: R = 0.967 (95% GA 0.905–1.024), p = 0.2178, p_Holm = 0.4356; dengeli medyan R = 0.965
+  H1 [EFD] KG–LH / KG–MA: R = 0.922 (95% GA 0.822–1.018), p = 0.0637, p_Holm = 0.1911; dengeli medyan R = 0.916
+  H1 [EFD] KG–LH / KG–CN: R = 1.070 (95% GA 1.021–1.113), p = 0.9946, p_Holm = 0.9946; dengeli medyan R = 1.070
+  H1 [EFD] KG–LH / KG–IN: R = 0.567 (95% GA 0.468–0.688), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.565
+  H1 [Hu] KG–LH / KG–EG: R = 0.924 (95% GA 0.836–1.045), p = 0.0695, p_Holm = 0.2085; dengeli medyan R = 0.923
+  H1 [Hu] KG–LH / KG–NA: R = 0.932 (95% GA 0.804–1.079), p = 0.1141, p_Holm = 0.2282; dengeli medyan R = 0.932
+  H1 [Hu] KG–LH / KG–MA: R = 0.889 (95% GA 0.782–1.001), p = 0.0466, p_Holm = 0.1864; dengeli medyan R = 0.885
+  H1 [Hu] KG–LH / KG–CN: R = 1.049 (95% GA 0.993–1.112), p = 0.9171, p_Holm = 0.9171; dengeli medyan R = 1.049
+  H1 [Hu] KG–LH / KG–IN: R = 0.746 (95% GA 0.680–0.824), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.742
+  H1 [SC] KG–LH / KG–EG: R = 0.943 (95% GA 0.902–0.989), p = 0.0058, p_Holm = 0.0174; dengeli medyan R = 0.942
+  H1 [SC] KG–LH / KG–NA: R = 0.964 (95% GA 0.918–1.005), p = 0.0532, p_Holm = 0.0532; dengeli medyan R = 0.964
+  H1 [SC] KG–LH / KG–MA: R = 0.897 (95% GA 0.812–0.971), p = 0.0003, p_Holm = 0.0012; dengeli medyan R = 0.896
+  H1 [SC] KG–LH / KG–CN: R = 0.914 (95% GA 0.850–0.982), p = 0.0127, p_Holm = 0.0254; dengeli medyan R = 0.915
+  H1 [SC] KG–LH / KG–IN: R = 0.812 (95% GA 0.768–0.857), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.812
+  H1 [DINO] KG–LH / KG–EG: R = 0.915 (95% GA 0.877–0.962), p = 0.0032, p_Holm = 0.0128; dengeli medyan R = 0.916
+  H1 [DINO] KG–LH / KG–NA: R = 1.030 (95% GA 0.974–1.085), p = 0.8039, p_Holm = 0.8039; dengeli medyan R = 1.029
+  H1 [DINO] KG–LH / KG–MA: R = 0.943 (95% GA 0.825–1.072), p = 0.0829, p_Holm = 0.2052; dengeli medyan R = 0.943
+  H1 [DINO] KG–LH / KG–CN: R = 0.963 (95% GA 0.915–1.009), p = 0.0684, p_Holm = 0.2052; dengeli medyan R = 0.963
+  H1 [DINO] KG–LH / KG–IN: R = 0.901 (95% GA 0.830–0.975), p = 0.0007, p_Holm = 0.0035; dengeli medyan R = 0.901
+  H1 [GORUNUM] KG–LH / KG–EG: R = 0.994 (95% GA 0.961–1.030), p = 0.4081, p_Holm = 1.0000; dengeli medyan R = 0.993
+  H1 [GORUNUM] KG–LH / KG–NA: R = 1.065 (95% GA 1.018–1.114), p = 0.9923, p_Holm = 1.0000; dengeli medyan R = 1.065
+  H1 [GORUNUM] KG–LH / KG–MA: R = 1.256 (95% GA 1.149–1.364), p = 1.0000, p_Holm = 1.0000; dengeli medyan R = 1.255
+  H1 [GORUNUM] KG–LH / KG–CN: R = 1.191 (95% GA 1.143–1.242), p = 1.0000, p_Holm = 1.0000; dengeli medyan R = 1.192
+  H1 [GORUNUM] KG–LH / KG–IN: R = 1.095 (95% GA 1.038–1.160), p = 1.0000, p_Holm = 1.0000; dengeli medyan R = 1.097
+  H4 [EFD] dağılım farkı (KG − LH) = -0.0034, tek yönlü p = 0.4430  (H4 negatif fark bekler)
+
+=== (iii) eser başına bir figür ===
+  KG: 85 figür, 85 eser
+  LH: 212 figür, 212 eser
+  EG: 33 figür, 33 eser
+  NA: 30 figür, 30 eser
+  MA: 19 figür, 19 eser
+  CN: 57 figür, 57 eser
+  IN: 36 figür, 36 eser
+  PERMANOVA [EFD]: pseudo-F = 8.72, p = 0.0010
+  PERMANOVA [Hu]: pseudo-F = 11.17, p = 0.0010
+  PERMANOVA [SC]: pseudo-F = 10.05, p = 0.0010
+  PERMANOVA [DINO]: pseudo-F = 18.27, p = 0.0010
+  PERMANOVA [GORUNUM]: pseudo-F = 53.99, p = 0.0010
+  H1 [EFD] KG–LH / KG–EG: R = 0.858 (95% GA 0.797–0.925), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.858
+  H1 [EFD] KG–LH / KG–NA: R = 0.926 (95% GA 0.864–0.991), p = 0.0125, p_Holm = 0.0125; dengeli medyan R = 0.926
+  H1 [EFD] KG–LH / KG–MA: R = 0.856 (95% GA 0.746–0.975), p = 0.0006, p_Holm = 0.0015; dengeli medyan R = 0.855
+  H1 [EFD] KG–LH / KG–CN: R = 0.904 (95% GA 0.842–0.966), p = 0.0005, p_Holm = 0.0015; dengeli medyan R = 0.904
+  H1 [EFD] KG–LH / KG–IN: R = 0.552 (95% GA 0.453–0.667), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.552
+  H1 [Hu] KG–LH / KG–EG: R = 0.936 (95% GA 0.830–1.059), p = 0.1559, p_Holm = 0.3118; dengeli medyan R = 0.932
+  H1 [Hu] KG–LH / KG–NA: R = 0.841 (95% GA 0.712–0.997), p = 0.0093, p_Holm = 0.0279; dengeli medyan R = 0.835
+  H1 [Hu] KG–LH / KG–MA: R = 0.799 (95% GA 0.688–0.947), p = 0.0042, p_Holm = 0.0168; dengeli medyan R = 0.800
+  H1 [Hu] KG–LH / KG–CN: R = 0.966 (95% GA 0.864–1.085), p = 0.2527, p_Holm = 0.3118; dengeli medyan R = 0.966
+  H1 [Hu] KG–LH / KG–IN: R = 0.698 (95% GA 0.630–0.773), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.697
+  H1 [SC] KG–LH / KG–EG: R = 0.932 (95% GA 0.896–0.969), p = 0.0002, p_Holm = 0.0005; dengeli medyan R = 0.932
+  H1 [SC] KG–LH / KG–NA: R = 0.917 (95% GA 0.868–0.962), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.917
+  H1 [SC] KG–LH / KG–MA: R = 0.821 (95% GA 0.740–0.912), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.822
+  H1 [SC] KG–LH / KG–CN: R = 0.922 (95% GA 0.873–0.968), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.922
+  H1 [SC] KG–LH / KG–IN: R = 0.775 (95% GA 0.734–0.821), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.776
+  H1 [DINO] KG–LH / KG–EG: R = 0.938 (95% GA 0.893–0.990), p = 0.0242, p_Holm = 0.0484; dengeli medyan R = 0.937
+  H1 [DINO] KG–LH / KG–NA: R = 1.005 (95% GA 0.944–1.068), p = 0.5425, p_Holm = 0.5425; dengeli medyan R = 1.004
+  H1 [DINO] KG–LH / KG–MA: R = 0.878 (95% GA 0.760–1.023), p = 0.0051, p_Holm = 0.0204; dengeli medyan R = 0.878
+  H1 [DINO] KG–LH / KG–CN: R = 0.936 (95% GA 0.874–0.998), p = 0.0096, p_Holm = 0.0288; dengeli medyan R = 0.936
+  H1 [DINO] KG–LH / KG–IN: R = 0.898 (95% GA 0.824–0.971), p = 0.0010, p_Holm = 0.0050; dengeli medyan R = 0.898
+  H1 [GORUNUM] KG–LH / KG–EG: R = 0.982 (95% GA 0.938–1.030), p = 0.2402, p_Holm = 1.0000; dengeli medyan R = 0.980
+  H1 [GORUNUM] KG–LH / KG–NA: R = 1.041 (95% GA 0.992–1.092), p = 0.9240, p_Holm = 1.0000; dengeli medyan R = 1.040
+  H1 [GORUNUM] KG–LH / KG–MA: R = 1.177 (95% GA 1.072–1.292), p = 1.0000, p_Holm = 1.0000; dengeli medyan R = 1.177
+  H1 [GORUNUM] KG–LH / KG–CN: R = 1.219 (95% GA 1.145–1.298), p = 1.0000, p_Holm = 1.0000; dengeli medyan R = 1.219
+  H1 [GORUNUM] KG–LH / KG–IN: R = 1.085 (95% GA 1.027–1.150), p = 0.9996, p_Holm = 1.0000; dengeli medyan R = 1.084
+  H4 [EFD] dağılım farkı (KG − LH) = 0.0195, tek yönlü p = 0.9501  (H4 negatif fark bekler)
+
+=== (vii) kayıtlı harmonik kuralı, N = 6 (yalnız EFD) ===
+  KG: 128 figür, 85 eser
+  LH: 417 figür, 212 eser
+  EG: 59 figür, 33 eser
+  NA: 38 figür, 30 eser
+  MA: 27 figür, 19 eser
+  CN: 280 figür, 57 eser
+  IN: 36 figür, 36 eser
+  PERMANOVA [EFD]: pseudo-F = 13.98, p = 0.0010
+  H1 [EFD] KG–LH / KG–EG: R = 0.824 (95% GA 0.759–0.904), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.823
+  H1 [EFD] KG–LH / KG–NA: R = 0.941 (95% GA 0.883–0.992), p = 0.0323, p_Holm = 0.0646; dengeli medyan R = 0.940
+  H1 [EFD] KG–LH / KG–MA: R = 0.888 (95% GA 0.783–0.985), p = 0.0037, p_Holm = 0.0111; dengeli medyan R = 0.887
+  H1 [EFD] KG–LH / KG–CN: R = 1.032 (95% GA 0.986–1.069), p = 0.9202, p_Holm = 0.9202; dengeli medyan R = 1.032
+  H1 [EFD] KG–LH / KG–IN: R = 0.535 (95% GA 0.434–0.659), p = 0.0001, p_Holm = 0.0005; dengeli medyan R = 0.536
+  H4 [EFD] dağılım farkı (KG − LH) = 0.0191, tek yönlü p = 0.9665  (H4 negatif fark bekler)
+
+H2 (jest) ve H3 (kostüm) bu betikte yok: ayrı modülde siluetlerden otomatik ölçülecek.
+Toplam süre: 3907 sn

@@ -1,0 +1,1076 @@
+﻿figur_id,no,grup,dis_hat,tip,eser,orthmann,karakter,yol,gorsel,x0,y0,x1,y1,olcek
+HM0092_f1,HM0092,LH,eksik,İnsan,LH:HM0092,True,,C:\kodlar\bayramHoca\siluet_data\maske\HM0092_f1.png,C:\kodlar\bayramHoca\hm_data\aindara\aindara74.jpg,71,12,1277,1863,0.8093
+HM0101_f1,HM0101,LH,tam,İnsan,LH:aindara76,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0101_f1.png,C:\kodlar\bayramHoca\hm_data\aindara\alaca15.jpg,29,134,644,1439,0.5816
+HM0101_f2,HM0101,LH,tam,İnsan,LH:aindara76,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0101_f2.png,C:\kodlar\bayramHoca\hm_data\aindara\alaca15.jpg,627,113,1495,1427,0.5816
+HM0105_f1,HM0105,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:aindara81,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0105_f1.png,C:\kodlar\bayramHoca\hm_data\aindara\aindara81a.jpg,0,27,551,934,0.7397
+HM0105_f2,HM0105,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:aindara81,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0105_f2.png,C:\kodlar\bayramHoca\hm_data\aindara\aindara81a.jpg,555,13,1076,939,0.7397
+HM0105_f3,HM0105,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:aindara81,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0105_f3.png,C:\kodlar\bayramHoca\hm_data\aindara\aindara81a.jpg,1081,8,1638,939,0.7397
+HM0105_f4,HM0105,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:aindara81,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0105_f4.png,C:\kodlar\bayramHoca\hm_data\aindara\aindara81a.jpg,1650,8,2161,939,0.7397
+HM0005_f1,HM0005,LH,tam,İnsan,LH:HM0005,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0005_f1.png,C:\kodlar\bayramHoca\hm_data\adiyaman\adiyaman05.jpg,51,111,281,474,1.0
+HM0080_f1,HM0080,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:HM0080,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0080_f1.png,C:\kodlar\bayramHoca\hm_data\aindara\aindara62.jpg,115,9,558,704,1.0
+HM0080_f2,HM0080,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:HM0080,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0080_f2.png,C:\kodlar\bayramHoca\hm_data\aindara\aindara62.jpg,609,9,1120,719,1.0
+HM0080_f3,HM0080,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:HM0080,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0080_f3.png,C:\kodlar\bayramHoca\hm_data\aindara\aindara62.jpg,1097,32,1576,729,1.0
+HM0084_f1,HM0084,LH,tam,Kanatlı - kuş/hayvan başlı,LH:HM0084,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0084_f1.png,C:\kodlar\bayramHoca\hm_data\aindara\aindara66.jpg,75,6,493,700,0.9944
+HM0084_f2,HM0084,LH,tam,Kanatlı - kuş/hayvan başlı,LH:HM0084,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0084_f2.png,C:\kodlar\bayramHoca\hm_data\aindara\aindara66.jpg,515,4,984,690,0.9944
+HM0084_f3,HM0084,LH,tam,Kanatlı - kuş/hayvan başlı,LH:HM0084,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0084_f3.png,C:\kodlar\bayramHoca\hm_data\aindara\aindara66.jpg,1070,13,1506,712,0.9944
+HM0085_f1,HM0085,LH,tam,Kanatlı - kuş/hayvan başlı,LH:HM0085,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0085_f1.png,C:\kodlar\bayramHoca\hm_data\aindara\aindara67.jpg,13,19,474,664,0.9981
+HM0085_f2,HM0085,LH,tam,Kanatlı - kuş/hayvan başlı,LH:HM0085,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0085_f2.png,C:\kodlar\bayramHoca\hm_data\aindara\aindara67.jpg,541,13,990,674,0.9981
+HM0085_f3,HM0085,LH,tam,Kanatlı - kuş/hayvan başlı,LH:HM0085,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0085_f3.png,C:\kodlar\bayramHoca\hm_data\aindara\aindara67.jpg,1093,0,1577,735,0.9981
+HM0086_f1,HM0086,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:HM0086,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0086_f1.png,C:\kodlar\bayramHoca\hm_data\aindara\aindara68.jpg,578,6,1109,808,0.9994
+HM0086_f2,HM0086,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:HM0086,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0086_f2.png,C:\kodlar\bayramHoca\hm_data\aindara\aindara68.jpg,1072,17,1560,818,0.9994
+HM0106_f1,HM0106,LH,eksik,Kanatsız karışık (boğa/aslan adam),LH:aindara81,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0106_f1.png,C:\kodlar\bayramHoca\hm_data\aindara\aindara81b.jpg,203,58,750,830,1.0
+HM0106_f2,HM0106,LH,eksik,Kanatsız karışık (boğa/aslan adam),LH:aindara81,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0106_f2.png,C:\kodlar\bayramHoca\hm_data\aindara\aindara81b.jpg,739,22,1218,830,1.0
+HM0107_f1,HM0107,LH,eksik,Kanatsız karışık (boğa/aslan adam),LH:aindara81,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0107_f1.png,C:\kodlar\bayramHoca\hm_data\aindara\aindara81c.jpg,92,207,576,837,1.0
+HM0107_f2,HM0107,LH,eksik,Kanatsız karışık (boğa/aslan adam),LH:aindara81,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0107_f2.png,C:\kodlar\bayramHoca\hm_data\aindara\aindara81c.jpg,742,411,1153,837,1.0
+HM0108_f1,HM0108,LH,eksik,Kanatsız karışık (boğa/aslan adam),LH:aindara81,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0108_f1.png,C:\kodlar\bayramHoca\hm_data\aindara\aindara81d.jpg,8,132,504,839,1.0
+HM0108_f2,HM0108,LH,eksik,Kanatsız karışık (boğa/aslan adam),LH:aindara81,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0108_f2.png,C:\kodlar\bayramHoca\hm_data\aindara\aindara81d.jpg,538,19,1050,839,1.0
+HM0108_f3,HM0108,LH,eksik,Kanatsız karışık (boğa/aslan adam),LH:aindara81,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0108_f3.png,C:\kodlar\bayramHoca\hm_data\aindara\aindara81d.jpg,1086,111,1506,851,1.0
+HM0125_f1,HM0125,LH,tam,İnsan,LH:HM0125,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0125_f1.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo07.jpg,907,4,1071,381,1.0
+HM0125_f2,HM0125,LH,tam,İnsan,LH:HM0125,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0125_f2.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo07.jpg,1067,16,1199,381,1.0
+HM0126_f1,HM0126,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:HM0126,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0126_f1.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo08.jpg,164,93,527,619,1.0
+HM0127_f1,HM0127,LH,tam,İnsan,LH:HM0127,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0127_f1.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo09.jpg,355,37,854,1112,1.0
+HM0128_f1,HM0128,LH,tam,İnsan,LH:HM0128,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0128_f1.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo10.jpg,0,32,503,1431,1.0
+HM0130_f1,HM0130,LH,tam,Kanatlı - insan başlı,LH:HM0130,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0130_f1.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo12.jpg,282,84,705,693,1.0
+HM0130_f2,HM0130,LH,tam,Kanatlı - insan başlı,LH:HM0130,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0130_f2.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo12.jpg,654,89,1055,680,1.0
+HM0131_f1,HM0131,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:HM0131,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0131_f1.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo15.jpg,122,146,479,836,1.0
+HM0131_f2,HM0131,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:HM0131,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0131_f2.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo15.jpg,617,108,1019,836,1.0
+HM0133_f1,HM0133,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:HM0133,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0133_f1.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo17.jpg,55,305,159,511,1.0
+HM0133_f2,HM0133,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:HM0133,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0133_f2.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo17.jpg,209,310,307,501,1.0
+HM0137_f1,HM0137,LH,tam,İnsan,LH:HM0137,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0137_f1.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo21.jpg,285,36,636,783,1.0
+HM0137_f2,HM0137,LH,tam,İnsan,LH:HM0137,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0137_f2.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo21.jpg,642,42,921,782,1.0
+HM0138_f1,HM0138,LH,tam,İnsan,LH:HM0138,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0138_f1.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo25.jpg,154,51,696,977,1.0
+HM0143_f1,HM0143,LH,tam,İnsan,LH:HM0143,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0143_f1.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo30.jpg,95,14,663,1026,1.0
+HM0147_f1,HM0147,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:HM0147,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0147_f1.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo34.jpg,71,26,718,1231,1.0
+HM0148_f1,HM0148,LH,tam,İnsan,LH:HM0148,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0148_f1.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo35.jpg,816,97,1075,793,1.0
+HM0149_f1,HM0149,LH,tam,İnsan,LH:HM0149,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0149_f1.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo36.jpg,343,106,532,480,1.0
+HM0149_f2,HM0149,LH,tam,İnsan,LH:HM0149,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0149_f2.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo36.jpg,833,139,1097,399,1.0
+HM0149_f3,HM0149,LH,tam,İnsan,LH:HM0149,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0149_f3.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo36.jpg,146,128,312,498,1.0
+HM0150_f1,HM0150,LH,tam,İnsan,LH:HM0150,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0150_f1.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo37.jpg,661,141,998,662,1.0
+HM0150_f2,HM0150,LH,tam,İnsan,LH:HM0150,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0150_f2.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo37.jpg,254,160,590,641,1.0
+HM0150_f3,HM0150,LH,tam,İnsan,LH:HM0150,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0150_f3.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo37.jpg,421,337,657,659,1.0
+HM0151_f1,HM0151,LH,tam,İnsan,LH:HM0151,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0151_f1.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo38.jpg,196,142,534,742,0.9401
+HM0151_f2,HM0151,LH,tam,İnsan,LH:HM0151,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0151_f2.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo38.jpg,538,155,875,758,0.9401
+HM0152_f1,HM0152,LH,tam,Kanatlı - kuş/hayvan başlı,LH:HM0152,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0152_f1.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo39.jpg,229,129,1277,832,0.9275
+HM0152_f2,HM0152,LH,tam,Kanatlı - kuş/hayvan başlı,LH:HM0152,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0152_f2.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo39.jpg,1287,122,1634,860,0.9275
+HM0153_f1,HM0153,LH,tam,İnsan,LH:HM0153,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0153_f1.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo40.jpg,147,96,532,776,1.0
+HM0153_f2,HM0153,LH,tam,İnsan,LH:HM0153,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0153_f2.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo40.jpg,718,117,1017,749,1.0
+HM0153_f3,HM0153,LH,tam,İnsan,LH:HM0153,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0153_f3.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo40.jpg,1105,94,1350,776,1.0
+HM0155_f1,HM0155,LH,tam,Kanatlı - kuş/hayvan başlı,LH:HM0155,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0155_f1.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo42.jpg,948,93,1235,547,1.0
+HM0156_f1,HM0156,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:HM0156,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0156_f1.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo43.jpg,157,79,379,631,1.0
+HM0156_f2,HM0156,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:HM0156,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0156_f2.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo43.jpg,372,84,664,579,1.0
+HM0156_f3,HM0156,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:HM0156,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0156_f3.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo43.jpg,688,82,945,598,1.0
+HM0156_f4,HM0156,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:HM0156,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0156_f4.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo43.jpg,941,94,1222,607,1.0
+HM0161_f1,HM0161,LH,tam,İnsan,LH:aleppo13,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0161_f1.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo13.jpg,694,222,2230,3519,0.3918
+HM0168_f1,HM0168,LH,eksik,İnsan,LH:aleppo22,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0168_f1.png,C:\kodlar\bayramHoca\hm_data\aleppo\aleppo22.jpg,16,36,362,651,1.0
+HM0226_f1,HM0226,LH,tam,İnsan,LH:HM0226,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0226_f1.png,C:\kodlar\bayramHoca\hm_data\arslantas2\arslan-tas01.jpg,336,127,1142,1837,0.8
+HM0241_f1,HM0241,LH,tam,İnsan,LH:HM0241,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0241_f1.png,C:\kodlar\bayramHoca\hm_data\arslantas2\arslan-tas16.jpg,237,48,766,1408,0.9633
+HM0241_f2,HM0241,LH,tam,İnsan,LH:HM0241,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0241_f2.png,C:\kodlar\bayramHoca\hm_data\arslantas2\arslan-tas16.jpg,1104,237,1482,1360,0.9633
+HM0241_f3,HM0241,LH,eksik,İnsan,LH:HM0241,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0241_f3.png,C:\kodlar\bayramHoca\hm_data\arslantas2\arslan-tas16.jpg,978,228,1286,1375,0.9633
+HM0243_f1,HM0243,LH,tam,İnsan,LH:HM0243,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0243_f1.png,C:\kodlar\bayramHoca\hm_data\arslantas2\arslan-tas18.jpg,232,82,780,1474,0.9302
+HM0243_f2,HM0243,LH,tam,İnsan,LH:HM0243,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0243_f2.png,C:\kodlar\bayramHoca\hm_data\arslantas2\arslan-tas18.jpg,904,74,1477,1444,0.9302
+HM0244_f1,HM0244,LH,tam,İnsan,LH:HM0244,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0244_f1.png,C:\kodlar\bayramHoca\hm_data\arslantas2\arslan-tas18b.jpg,195,71,761,1452,0.6595
+HM0244_f2,HM0244,LH,tam,İnsan,LH:HM0244,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0244_f2.png,C:\kodlar\bayramHoca\hm_data\arslantas2\arslan-tas18b.jpg,824,75,1361,1437,0.6595
+HM0244_f3,HM0244,LH,tam,İnsan,LH:HM0244,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0244_f3.png,C:\kodlar\bayramHoca\hm_data\arslantas2\arslan-tas18b.jpg,1470,98,2104,1460,0.6595
+HM0245_f1,HM0245,LH,tam,İnsan,LH:HM0245,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0245_f1.png,C:\kodlar\bayramHoca\hm_data\arslantas2\arslan-tas19.jpg,164,80,801,1427,0.6324
+HM0245_f2,HM0245,LH,tam,İnsan,LH:HM0245,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0245_f2.png,C:\kodlar\bayramHoca\hm_data\arslantas2\arslan-tas19.jpg,975,109,1511,1418,0.6324
+HM0245_f3,HM0245,LH,tam,İnsan,LH:HM0245,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0245_f3.png,C:\kodlar\bayramHoca\hm_data\arslantas2\arslan-tas19.jpg,1630,196,2212,1445,0.6324
+HM0246_f1,HM0246,LH,tam,İnsan,LH:HM0246,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0246_f1.png,C:\kodlar\bayramHoca\hm_data\arslantas2\arslan-tas20.jpg,62,91,336,863,1.0
+HM0246_f2,HM0246,LH,tam,İnsan,LH:HM0246,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0246_f2.png,C:\kodlar\bayramHoca\hm_data\arslantas2\arslan-tas20.jpg,381,90,731,900,1.0
+HM0247_f1,HM0247,LH,tam,İnsan,LH:HM0247,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0247_f1.png,C:\kodlar\bayramHoca\hm_data\arslantas2\arslan-tas21.jpg,125,166,724,1683,0.7329
+HM0247_f2,HM0247,LH,tam,İnsan,LH:HM0247,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0247_f2.png,C:\kodlar\bayramHoca\hm_data\arslantas2\arslan-tas21.jpg,911,246,1500,1753,0.7329
+HM0250_f1,HM0250,LH,tam,İnsan,LH:HM0250,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0250_f1.png,C:\kodlar\bayramHoca\hm_data\arslantas2\arslan-tas24.jpg,233,99,908,1435,0.7319
+HM0250_f2,HM0250,LH,tam,İnsan,LH:HM0250,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0250_f2.png,C:\kodlar\bayramHoca\hm_data\arslantas2\arslan-tas24.jpg,1325,140,1976,1449,0.7319
+HM0251_f1,HM0251,LH,tam,İnsan,LH:HM0251,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0251_f1.png,C:\kodlar\bayramHoca\hm_data\arslantas2\arslan-tas25.jpg,15,44,154,418,1.0
+HM0251_f2,HM0251,LH,tam,İnsan,LH:HM0251,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0251_f2.png,C:\kodlar\bayramHoca\hm_data\arslantas2\arslan-tas25.jpg,266,13,439,415,1.0
+HM0253_f1,HM0253,LH,tam,İnsan,LH:HM0253,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0253_f1.png,C:\kodlar\bayramHoca\hm_data\arslantas2\arslan-tas27.jpg,169,173,817,1727,0.8364
+HM0253_f2,HM0253,LH,tam,İnsan,LH:HM0253,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0253_f2.png,C:\kodlar\bayramHoca\hm_data\arslantas2\arslan-tas27.jpg,950,174,1461,1701,0.8364
+HM0256_f1,HM0256,LH,tam,İnsan,LH:HM0256,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0256_f1.png,C:\kodlar\bayramHoca\hm_data\arslantas2\arslan-tas31.jpg,417,165,1145,1476,0.8
+HM0277_f1,HM0277,LH,tam,İnsan,LH:arslantepe05,True,,C:\kodlar\bayramHoca\siluet_data\maske\HM0277_f1.png,C:\kodlar\bayramHoca\hm_data\arslantepe\arslantepe05.jpg,62,96,334,615,1.0
+HM0277_f2,HM0277,LH,tam,İnsan,LH:arslantepe05,True,,C:\kodlar\bayramHoca\siluet_data\maske\HM0277_f2.png,C:\kodlar\bayramHoca\hm_data\arslantepe\arslantepe05.jpg,338,100,586,625,1.0
+HM0278_f1,HM0278,LH,tam,İnsan,LH:arslantepe06,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0278_f1.png,C:\kodlar\bayramHoca\hm_data\arslantepe\arslantepe06.jpg,30,82,344,614,1.0
+HM0281_f1,HM0281,LH,tam,İnsan,LH:arslantepe07,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0281_f1.png,C:\kodlar\bayramHoca\hm_data\arslantepe\arslantepe07.jpg,91,83,288,684,1.0
+HM0281_f2,HM0281,LH,tam,İnsan,LH:arslantepe07,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0281_f2.png,C:\kodlar\bayramHoca\hm_data\arslantepe\arslantepe07.jpg,455,127,780,684,1.0
+HM0281_f3,HM0281,LH,tam,İnsan,LH:arslantepe07,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0281_f3.png,C:\kodlar\bayramHoca\hm_data\arslantepe\arslantepe07.jpg,801,99,1038,688,1.0
+HM0281_f4,HM0281,LH,tam,İnsan,LH:arslantepe07,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0281_f4.png,C:\kodlar\bayramHoca\hm_data\arslantepe\arslantepe07.jpg,1172,45,1530,676,1.0
+HM0282_f1,HM0282,LH,tam,İnsan,LH:arslantepe08,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0282_f1.png,C:\kodlar\bayramHoca\hm_data\arslantepe\arslantepe08.jpg,253,41,515,565,1.0
+HM0282_f2,HM0282,LH,tam,İnsan,LH:arslantepe08,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0282_f2.png,C:\kodlar\bayramHoca\hm_data\arslantepe\arslantepe08.jpg,543,56,834,572,1.0
+HM0282_f3,HM0282,LH,tam,İnsan,LH:arslantepe08,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0282_f3.png,C:\kodlar\bayramHoca\hm_data\arslantepe\arslantepe08.jpg,830,67,1105,572,1.0
+HM0282_f4,HM0282,LH,tam,İnsan,LH:arslantepe08,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0282_f4.png,C:\kodlar\bayramHoca\hm_data\arslantepe\arslantepe08.jpg,1100,48,1321,574,1.0
+HM0282_f5,HM0282,LH,tam,İnsan,LH:arslantepe08,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0282_f5.png,C:\kodlar\bayramHoca\hm_data\arslantepe\arslantepe08.jpg,1308,80,1574,569,1.0
+HM0285_f1,HM0285,LH,tam,İnsan,LH:arslantepe09,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0285_f1.png,C:\kodlar\bayramHoca\hm_data\arslantepe\arslantepe09.jpg,34,133,401,1002,0.7269
+HM0285_f2,HM0285,LH,tam,İnsan,LH:arslantepe09,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0285_f2.png,C:\kodlar\bayramHoca\hm_data\arslantepe\arslantepe09.jpg,819,138,1293,1015,0.7269
+HM0285_f3,HM0285,LH,tam,İnsan,LH:arslantepe09,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0285_f3.png,C:\kodlar\bayramHoca\hm_data\arslantepe\arslantepe09.jpg,1283,242,1789,998,0.7269
+HM0298_f1,HM0298,LH,tam,İnsan,LH:arslantepe15,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0298_f1.png,C:\kodlar\bayramHoca\hm_data\arslantepe\arslantepe15a.jpg,158,382,553,1089,1.0
+HM0303_f1,HM0303,LH,tam,Kanatlı - insan başlı,LH:arslantepe20,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0303_f1.png,C:\kodlar\bayramHoca\hm_data\arslantepe\arslantepe20.jpg,105,55,870,1484,1.0
+HM0304_f1,HM0304,LH,tam,Kanatlı - insan başlı,LH:arslantepe20,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0304_f1.png,C:\kodlar\bayramHoca\hm_data\arslantepe\arslantepe26.jpg,170,45,1098,1359,1.0
+HM0305_f1,HM0305,LH,tam,Kanatlı - insan başlı,LH:arslantepe20,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0305_f1.png,C:\kodlar\bayramHoca\hm_data\arslantepe\arslantepe28.jpg,140,80,1087,1589,0.934
+HM0306_f1,HM0306,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:arslantepe21,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0306_f1.png,C:\kodlar\bayramHoca\hm_data\arslantepe\arslantepe21b.jpg,86,9,722,1116,1.0
+HM0306_f2,HM0306,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:arslantepe21,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0306_f2.png,C:\kodlar\bayramHoca\hm_data\arslantepe\arslantepe21b.jpg,888,56,1473,1134,1.0
+HM0307_f1,HM0307,LH,tam,Kanatlı - kuş/hayvan başlı,LH:arslantepe21,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0307_f1.png,C:\kodlar\bayramHoca\hm_data\arslantepe\arslantepe27.jpg,25,50,647,1148,1.0
+HM0307_f2,HM0307,LH,tam,Kanatlı - kuş/hayvan başlı,LH:arslantepe21,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0307_f2.png,C:\kodlar\bayramHoca\hm_data\arslantepe\arslantepe27.jpg,652,19,1323,1119,1.0
+HM0308_f1,HM0308,LH,tam,Kanatlı - insan başlı,LH:arslantepe22,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0308_f1.png,C:\kodlar\bayramHoca\hm_data\arslantepe\arslantepe19.jpg,104,24,1009,1344,1.0
+HM0312_f1,HM0312,LH,tam,İnsan,LH:arslantepe22,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0312_f1.png,C:\kodlar\bayramHoca\hm_data\arslantepe\arslantepe30.jpg,341,50,896,1445,1.0
+HM0313_f1,HM0313,LH,tam,İnsan,LH:arslantepe23,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0313_f1.png,C:\kodlar\bayramHoca\hm_data\arslantepe\arslantepe23.jpg,125,155,544,837,1.0
+HM0313_f2,HM0313,LH,tam,İnsan,LH:arslantepe23,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0313_f2.png,C:\kodlar\bayramHoca\hm_data\arslantepe\arslantepe23.jpg,562,104,988,845,1.0
+HM0315_f1,HM0315,LH,tam,İnsan,LH:arslantepe24,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0315_f1.png,C:\kodlar\bayramHoca\hm_data\arslantepe\arslantepe24.jpg,82,59,383,822,1.0
+HM0315_f2,HM0315,LH,tam,İnsan,LH:arslantepe24,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0315_f2.png,C:\kodlar\bayramHoca\hm_data\arslantepe\arslantepe24.jpg,669,41,972,717,1.0
+HM0316_f1,HM0316,LH,tam,İnsan,LH:arslantepe24,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0316_f1.png,C:\kodlar\bayramHoca\hm_data\arslantepe\arslantepe24b.jpg,415,56,772,836,1.0
+HM0316_f2,HM0316,LH,tam,İnsan,LH:arslantepe24,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0316_f2.png,C:\kodlar\bayramHoca\hm_data\arslantepe\arslantepe24b.jpg,891,76,1290,778,1.0
+HM0334_f1,HM0334,LH,tam,İnsan,LH:HM0334,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0334_f1.png,C:\kodlar\bayramHoca\hm_data\arsuz\arsuz05.jpg,772,632,1446,2072,0.5332
+HM0334_f2,HM0334,LH,tam,İnsan,LH:HM0334,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0334_f2.png,C:\kodlar\bayramHoca\hm_data\arsuz\arsuz05.jpg,587,1007,911,2055,0.5332
+HM0340_f1,HM0340,LH,eksik,İnsan,LH:HM0340,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0340_f1.png,C:\kodlar\bayramHoca\hm_data\asmacik\asmacik02.jpg,54,153,745,1285,0.9981
+HM0342_f1,HM0342,LH,tam,İnsan,LH:HM0342,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0342_f1.png,C:\kodlar\bayramHoca\hm_data\asmacik\demirkonak01.jpg,581,416,958,1234,0.6221
+HM0342_f2,HM0342,LH,tam,İnsan,LH:HM0342,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0342_f2.png,C:\kodlar\bayramHoca\hm_data\asmacik\demirkonak01.jpg,885,339,1438,1269,0.6221
+HM0342_f3,HM0342,LH,tam,İnsan,LH:HM0342,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0342_f3.png,C:\kodlar\bayramHoca\hm_data\asmacik\demirkonak01.jpg,1339,335,1909,1274,0.6221
+HM0342_f4,HM0342,LH,tam,İnsan,LH:HM0342,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0342_f4.png,C:\kodlar\bayramHoca\hm_data\asmacik\demirkonak01.jpg,1838,316,2385,1321,0.6221
+HM0343_f1,HM0343,LH,eksik,İnsan,LH:HM0343,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0343_f1.png,C:\kodlar\bayramHoca\hm_data\atabey\atabey01.jpg,590,595,1058,1408,0.8159
+HM0344_f1,HM0344,LH,eksik,İnsan,LH:HM0344,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0344_f1.png,C:\kodlar\bayramHoca\hm_data\atabey\atabey02.jpg,592,152,1113,1428,0.8
+HM0345_f1,HM0345,LH,tam,İnsan,LH:HM0345,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0345_f1.png,C:\kodlar\bayramHoca\hm_data\aydinkaya\aydinkaya01.jpg,277,170,1081,1344,1.0
+HM0358_f1,HM0358,LH,tam,İnsan,LH:HM0358,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0358_f1.png,C:\kodlar\bayramHoca\hm_data\birecik\birecik01.jpg,207,138,463,736,1.0
+HM0360_f1,HM0360,LH,tam,İnsan,LH:HM0360,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0360_f1.png,C:\kodlar\bayramHoca\hm_data\bor\bor01.jpg,208,463,585,1410,0.9994
+HM0364_f1,HM0364,LH,tam,İnsan,LH:HM0364,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0364_f1.png,C:\kodlar\bayramHoca\hm_data\bor\bor05.jpg,185,410,482,1238,1.0
+HM0366_f1,HM0366,LH,tam,İnsan,LH:HM0366,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0366_f1.png,C:\kodlar\bayramHoca\hm_data\bor\bor07.jpg,364,228,1059,1844,0.8004
+HM0417_f1,HM0417,LH,tam,İnsan,LH:HM0417,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0417_f1.png,C:\kodlar\bayramHoca\hm_data\cekke\cekke01.jpg,1680,57,1854,472,0.8163
+HM0423_f1,HM0423,LH,eksik,İnsan,LH:HM0423,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0423_f1.png,C:\kodlar\bayramHoca\hm_data\ciftlik\ciftlik06.jpg,49,58,416,642,0.9211
+HM0425_f1,HM0425,LH,eksik,İnsan,LH:HM0425,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0425_f1.png,C:\kodlar\bayramHoca\hm_data\ciftlik\ciftlik08.jpg,155,118,624,865,1.0
+HM0449_f1,HM0449,LH,tam,İnsan,LH:HM0449,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0449_f1.png,C:\kodlar\bayramHoca\hm_data\darende\darende01.jpg,456,198,642,623,1.0
+HM0449_f2,HM0449,LH,tam,İnsan,LH:HM0449,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0449_f2.png,C:\kodlar\bayramHoca\hm_data\darende\darende01.jpg,1144,196,1342,630,1.0
+HM0457_f1,HM0457,LH,tam,İnsan,LH:HM0457,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0457_f1.png,C:\kodlar\bayramHoca\hm_data\dokurcun\dokurcun02.jpg,186,96,660,1281,1.0
+HM0460_f1,HM0460,LH,eksik,İnsan,LH:HM0460,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0460_f1.png,C:\kodlar\bayramHoca\hm_data\domuztepe\domuztepe03.jpg,67,24,670,964,1.0
+HM0461_f1,HM0461,LH,eksik,İnsan,LH:HM0461,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0461_f1.png,C:\kodlar\bayramHoca\hm_data\domuztepe\domuztepe04.jpg,161,671,569,1446,1.0
+HM0461_f2,HM0461,LH,eksik,İnsan,LH:HM0461,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0461_f2.png,C:\kodlar\bayramHoca\hm_data\domuztepe\domuztepe04.jpg,719,698,1053,1433,1.0
+HM0462_f1,HM0462,LH,eksik,İnsan,LH:HM0462,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0462_f1.png,C:\kodlar\bayramHoca\hm_data\domuztepe\domuztepe05.jpg,344,330,866,1211,1.0
+HM0463_f1,HM0463,LH,tam,İnsan,LH:HM0463,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0463_f1.png,C:\kodlar\bayramHoca\hm_data\domuztepe\domuztepe06.jpg,205,258,670,1120,1.0
+HM0466_f1,HM0466,LH,eksik,İnsan,LH:HM0466,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0466_f1.png,C:\kodlar\bayramHoca\hm_data\domuztepe\domuztepe09.jpg,110,367,407,870,1.0
+HM0486_f1,HM0486,LH,eksik,İnsan,LH:HM0486,True,,C:\kodlar\bayramHoca\siluet_data\maske\HM0486_f1.png,C:\kodlar\bayramHoca\hm_data\elbistan\elbistan01.jpg,107,139,403,633,1.0
+HM0504_f1,HM0504,LH,tam,İnsan,LH:HM0504,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0504_f1.png,C:\kodlar\bayramHoca\hm_data\erzin\erzin01.jpg,297,255,1212,1557,0.8
+HM0509_f1,HM0509,LH,eksik,İnsan,LH:gaziantep02,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0509_f1.png,C:\kodlar\bayramHoca\hm_data\gaziantep\gaziantep02b.jpg,178,521,930,1393,1.0
+HM0509_f2,HM0509,LH,eksik,İnsan,LH:gaziantep02,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0509_f2.png,C:\kodlar\bayramHoca\hm_data\gaziantep\gaziantep02b.jpg,786,486,1290,1395,1.0
+HM0511_f1,HM0511,LH,tam,İnsan,LH:gaziantep03,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0511_f1.png,C:\kodlar\bayramHoca\hm_data\gaziantep\gaziantep03b.jpg,175,254,813,1794,0.8333
+HM0513_f1,HM0513,LH,tam,İnsan,LH:gaziantep04,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0513_f1.png,C:\kodlar\bayramHoca\hm_data\gaziantep\gaziantep04b.jpg,250,224,835,1394,1.0
+HM0516_f1,HM0516,LH,eksik,İnsan,LH:gaziantep06,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0516_f1.png,C:\kodlar\bayramHoca\hm_data\gaziantep\gaziantep06.jpg,319,111,757,924,0.8333
+HM0517_f1,HM0517,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:gaziantep06,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0517_f1.png,C:\kodlar\bayramHoca\hm_data\gaziantep\zincirli21.jpg,227,96,1171,1760,0.8
+HM0518_f1,HM0518,LH,eksik,İnsan,LH:gaziantep07,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0518_f1.png,C:\kodlar\bayramHoca\hm_data\gaziantep\gaziantep07.jpg,118,129,686,986,1.0
+HM0544_f1,HM0544,LH,tam,İnsan,LH:HM0544,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0544_f1.png,C:\kodlar\bayramHoca\hm_data\gercin\gercin10.jpg,219,239,1415,2005,0.7501
+HM0546_f1,HM0546,LH,eksik,İnsan,LH:HM0546,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0546_f1.png,C:\kodlar\bayramHoca\hm_data\gercin\gercin12.jpg,510,92,1106,1096,1.0
+HM0547_f1,HM0547,LH,eksik,İnsan,LH:HM0547,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0547_f1.png,C:\kodlar\bayramHoca\hm_data\germis\germis01.jpg,514,101,809,1157,1.0
+HM0549_f1,HM0549,LH,eksik,İnsan,LH:HM0549,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0549_f1.png,C:\kodlar\bayramHoca\hm_data\gokbez\gokbez02.jpg,388,167,587,487,1.0
+HM0573_f1,HM0573,LH,eksik,İnsan,LH:HM0573,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0573_f1.png,C:\kodlar\bayramHoca\hm_data\golpinar\golpinar01a.jpg,218,337,479,750,1.0
+HM0575_f1,HM0575,LH,eksik,İnsan,LH:HM0575,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0575_f1.png,C:\kodlar\bayramHoca\hm_data\golpinar\golpinar01c.jpg,401,313,970,1273,0.8004
+HM0576_f1,HM0576,LH,tam,İnsan,LH:HM0576,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0576_f1.png,C:\kodlar\bayramHoca\hm_data\golpinar\golpinar02a.jpg,100,204,494,754,1.0
+HM0633_f1,HM0633,LH,tam,İnsan,LH:HM0633,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0633_f1.png,C:\kodlar\bayramHoca\hm_data\hacibebekli\hacibebekli01.jpg,349,79,910,1385,1.0
+HM0701_f1,HM0701,LH,tam,İnsan,LH:HM0701,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0701_f1.png,C:\kodlar\bayramHoca\hm_data\incirli\incirli01.jpg,952,325,1617,1872,0.3968
+HM0704_f1,HM0704,LH,eksik,İnsan,LH:HM0704,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0704_f1.png,C:\kodlar\bayramHoca\hm_data\insuyu\insuyu01.jpg,542,118,787,675,1.0
+HM0709_f1,HM0709,LH,tam,İnsan,LH:HM0709,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0709_f1.png,C:\kodlar\bayramHoca\hm_data\islahiye\islahiye02.jpg,259,69,848,1462,1.0
+HM0728_f1,HM0728,LH,tam,İnsan,LH:HM0728,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0728_f1.png,C:\kodlar\bayramHoca\hm_data\ivriz\ivriz02.jpg,373,111,832,1221,0.8
+HM0729_f1,HM0729,LH,tam,İnsan,LH:HM0729,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0729_f1.png,C:\kodlar\bayramHoca\hm_data\ivriz\ivriz03.jpg,340,116,1168,1703,0.8
+HM0729_f2,HM0729,LH,tam,İnsan,LH:HM0729,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0729_f2.png,C:\kodlar\bayramHoca\hm_data\ivriz\ivriz03.jpg,1166,455,1473,1302,0.8
+HM0826_f1,HM0826,LH,tam,İnsan,LH:HM0826,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0826_f1.png,C:\kodlar\bayramHoca\hm_data\karamelik\karamelik05.jpg,391,244,600,814,1.0
+HM0834_f1,HM0834,LH,eksik,İnsan,LH:HM0834,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0834_f1.png,C:\kodlar\bayramHoca\hm_data\karasu\karasu07.jpg,445,86,681,394,1.0
+HM1834_f1,HM1834,LH,tam,İnsan,LH:HM1834,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1834_f1.png,C:\kodlar\bayramHoca\hm_data\urfa\urfa01.jpg,98,168,872,1333,1.0
+HM1564_f1,HM1564,LH,tam,Kanatlı - insan başlı,LH:HM1564,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1564_f1.png,C:\kodlar\bayramHoca\hm_data\sakcagozu\sakcagozu05b.jpg,14,156,466,1017,1.0
+HM1933_f1,HM1933,LH,eksik,İnsan,LH:HM1933,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1933_f1.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli78.jpg,173,55,713,1302,1.0
+HM1703_f1,HM1703,LH,tam,İnsan,LH:HM1703,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1703_f1.png,C:\kodlar\bayramHoca\hm_data\tellahmar\tellahmar15.jpg,84,462,392,1037,1.0
+HM1703_f2,HM1703,LH,eksik,İnsan,LH:HM1703,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1703_f2.png,C:\kodlar\bayramHoca\hm_data\tellahmar\tellahmar15.jpg,164,121,758,1037,1.0
+HM1419_f1,HM1419,LH,tam,İnsan,LH:maras16,True,,C:\kodlar\bayramHoca\siluet_data\maske\HM1419_f1.png,C:\kodlar\bayramHoca\hm_data\maras\maras16.jpg,1064,89,1359,633,1.0
+HM1419_f2,HM1419,LH,eksik,İnsan,LH:maras16,True,,C:\kodlar\bayramHoca\siluet_data\maske\HM1419_f2.png,C:\kodlar\bayramHoca\hm_data\maras\maras16.jpg,648,189,1360,1166,1.0
+HM1630_f1,HM1630,LH,tam,İnsan,LH:HM1630,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1630_f1.png,C:\kodlar\bayramHoca\hm_data\sekerli\sekerli05.jpg,180,96,485,746,1.0
+HM0940_f1,HM0940,LH,tam,İnsan,LH:HM0940,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0940_f1.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe76.jpg,225,32,528,737,0.949
+HM1540_f1,HM1540,LH,eksik,İnsan,LH:HM1540,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1540_f1.png,C:\kodlar\bayramHoca\hm_data\pancarli\pancarli01.jpg,557,233,1572,1445,0.8012
+HM1455_f1,HM1455,LH,eksik,İnsan,LH:maras45,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1455_f1.png,C:\kodlar\bayramHoca\hm_data\maras\maras45a.jpg,534,564,955,1899,0.7996
+HM1452_f1,HM1452,LH,tam,İnsan,LH:maras34,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1452_f1.png,C:\kodlar\bayramHoca\hm_data\maras\maras34.jpg,310,117,495,463,1.0
+HM1452_f2,HM1452,LH,tam,İnsan,LH:maras34,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1452_f2.png,C:\kodlar\bayramHoca\hm_data\maras\maras34.jpg,473,61,781,659,1.0
+HM1394_f1,HM1394,LH,tam,İnsan,LH:maras05,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1394_f1.png,C:\kodlar\bayramHoca\hm_data\maras\maras05.jpg,118,145,295,578,1.0
+HM1896_f1,HM1896,LH,tam,İnsan,LH:HM1896,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1896_f1.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli35b.jpg,1450,649,2285,2647,0.5385
+HM1900_f1,HM1900,LH,tam,İnsan,LH:HM1900,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1900_f1.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli39.jpg,140,143,363,932,1.0
+HM1123_f1,HM1123,LH,tam,İnsan,LH:kargamis120,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1123_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis120.jpg,289,16,872,1389,1.0
+HM1487_f1,HM1487,LH,tam,İnsan,LH:maras54,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1487_f1.png,C:\kodlar\bayramHoca\hm_data\maras\maras54b.jpg,40,50,379,713,1.0
+HM1704_f1,HM1704,LH,tam,İnsan,LH:HM1704,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1704_f1.png,C:\kodlar\bayramHoca\hm_data\tellahmar\tellahmar16.jpg,48,41,397,772,1.0
+HM1029_f1,HM1029,LH,tam,İnsan,LH:HM1029,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1029_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis26.jpg,123,188,652,1342,0.7313
+HM1029_f2,HM1029,LH,tam,İnsan,LH:HM1029,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1029_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis26.jpg,597,127,1129,1344,0.7313
+HM1029_f3,HM1029,LH,eksik,İnsan,LH:HM1029,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1029_f3.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis26.jpg,1409,263,1924,1277,0.7313
+HM1360_f1,HM1360,LH,tam,İnsan,LH:HM1360,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1360_f1.png,C:\kodlar\bayramHoca\hm_data\maras\maras33.jpg,137,116,558,958,1.0
+HM1420_f1,HM1420,LH,tam,İnsan,LH:maras17,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1420_f1.png,C:\kodlar\bayramHoca\hm_data\maras\maras17.jpg,806,286,1304,1345,0.7052
+HM1420_f2,HM1420,LH,tam,İnsan,LH:maras17,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1420_f2.png,C:\kodlar\bayramHoca\hm_data\maras\maras17.jpg,877,1473,1208,2134,0.7052
+HM1023_f1,HM1023,LH,tam,Kanatlı - kuş/hayvan başlı,LH:HM1023,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1023_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis17.jpg,37,53,804,1321,0.9889
+HM1023_f2,HM1023,LH,tam,Kanatlı - kuş/hayvan başlı,LH:HM1023,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1023_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis17.jpg,800,56,1547,1325,0.9889
+HM1158_f1,HM1158,LH,tam,İnsan,LH:kargamis20,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1158_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis20.jpg,234,87,722,1121,0.9249
+HM1158_f2,HM1158,LH,tam,İnsan,LH:kargamis20,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1158_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis20.jpg,622,237,1138,1313,0.9249
+HM1158_f3,HM1158,LH,tam,İnsan,LH:kargamis20,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1158_f3.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis20.jpg,859,72,1549,1371,0.9249
+HM1001_f1,HM1001,LH,tam,İnsan,LH:HM1001,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1001_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis135.jpg,782,48,1126,671,1.0
+HM1001_f2,HM1001,LH,tam,İnsan,LH:HM1001,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1001_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis135.jpg,464,60,723,717,1.0
+HM1001_f3,HM1001,LH,tam,İnsan,LH:HM1001,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1001_f3.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis135.jpg,218,55,404,671,1.0
+HM1001_f4,HM1001,LH,tam,İnsan,LH:HM1001,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1001_f4.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis135.jpg,15,70,193,697,1.0
+HM1014_f1,HM1014,LH,eksik,İnsan,LH:HM1014,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1014_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis153.jpg,745,92,1572,1702,0.8
+HM0937_f1,HM0937,LH,tam,İnsan,LH:HM0937,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0937_f1.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe73.jpg,255,264,617,1181,1.0
+HM0937_f2,HM0937,LH,tam,İnsan,LH:HM0937,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0937_f2.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe73.jpg,612,232,967,1121,1.0
+HM0937_f3,HM0937,LH,tam,İnsan,LH:HM0937,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0937_f3.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe73.jpg,969,286,1197,1161,1.0
+HM1578_f1,HM1578,LH,tam,İnsan,LH:HM1578,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1578_f1.png,C:\kodlar\bayramHoca\hm_data\sakcagozu\sakcagozu12.jpg,399,69,861,1108,1.0
+HM1578_f2,HM1578,LH,tam,İnsan,LH:HM1578,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1578_f2.png,C:\kodlar\bayramHoca\hm_data\sakcagozu\sakcagozu12.jpg,976,35,1535,1113,1.0
+HM1063_f1,HM1063,LH,tam,İnsan,LH:HM1063,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1063_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis86.jpg,93,41,704,1394,0.8621
+HM1063_f2,HM1063,LH,tam,İnsan,LH:HM1063,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1063_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis86.jpg,676,41,1277,1378,0.8621
+HM1063_f3,HM1063,LH,tam,İnsan,LH:HM1063,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1063_f3.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis86.jpg,1249,20,1811,1347,0.8621
+HM1930_f1,HM1930,LH,tam,İnsan,LH:HM1930,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1930_f1.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli73.jpg,21,468,382,1340,1.0
+HM1484_f1,HM1484,LH,eksik,İnsan,LH:maras53,True,,C:\kodlar\bayramHoca\siluet_data\maske\HM1484_f1.png,C:\kodlar\bayramHoca\hm_data\maras\maras53.jpg,81,103,410,610,1.0
+HM1925_f1,HM1925,LH,tam,İnsan,LH:HM1925,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1925_f1.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli63.jpg,223,68,731,1122,0.8734
+HM1925_f2,HM1925,LH,tam,İnsan,LH:HM1925,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1925_f2.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli63.jpg,925,59,1333,1117,0.8734
+HM1925_f3,HM1925,LH,tam,İnsan,LH:HM1925,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1925_f3.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli63.jpg,1409,57,1796,1117,0.8734
+HM1866_f1,HM1866,LH,tam,İnsan,LH:HM1866,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1866_f1.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli07.jpg,128,34,732,1803,0.7576
+HM1866_f2,HM1866,LH,tam,İnsan,LH:HM1866,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1866_f2.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli07.jpg,769,23,1430,1800,0.7576
+HM1363_f1,HM1363,LH,tam,İnsan,LH:HM1363,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1363_f1.png,C:\kodlar\bayramHoca\hm_data\maras\maras38.jpg,265,22,621,962,1.0
+HM1363_f2,HM1363,LH,tam,İnsan,LH:HM1363,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1363_f2.png,C:\kodlar\bayramHoca\hm_data\maras\maras38.jpg,122,253,357,949,1.0
+HM0934_f1,HM0934,LH,tam,İnsan,LH:HM0934,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0934_f1.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe70.jpg,196,82,613,1031,0.9919
+HM0934_f2,HM0934,LH,tam,İnsan,LH:HM0934,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0934_f2.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe70.jpg,684,73,1045,872,0.9919
+HM1750_f1,HM1750,LH,tam,İnsan,LH:HM1750,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1750_f1.png,C:\kodlar\bayramHoca\hm_data\tellhalaf\tellhalaf17.jpg,77,240,392,704,1.0
+HM1002_f1,HM1002,LH,eksik,İnsan,LH:HM1002,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1002_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis136.jpg,216,65,492,522,1.0
+HM1002_f2,HM1002,LH,eksik,İnsan,LH:HM1002,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1002_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis136.jpg,555,63,757,558,1.0
+HM1044_f1,HM1044,LH,tam,İnsan,LH:HM1044,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1044_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis60.jpg,131,36,687,1276,0.8497
+HM1044_f2,HM1044,LH,tam,İnsan,LH:HM1044,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1044_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis60.jpg,1221,103,1785,1305,0.8497
+HM1061_f1,HM1061,LH,tam,İnsan,LH:HM1061,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1061_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis84.jpg,151,44,824,1389,0.713
+HM1061_f2,HM1061,LH,tam,İnsan,LH:HM1061,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1061_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis84.jpg,805,22,1468,1391,0.713
+HM1061_f3,HM1061,LH,tam,İnsan,LH:HM1061,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1061_f3.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis84.jpg,1455,40,2222,1395,0.713
+HM0879_f1,HM0879,LH,tam,İnsan,LH:HM0879,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0879_f1.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe13.jpg,120,169,522,1074,1.0
+HM1821_f1,HM1821,LH,tam,İnsan,LH:HM1821,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1821_f1.png,C:\kodlar\bayramHoca\hm_data\tuleil\tuleil02a.jpg,863,50,1059,566,1.0
+HM1821_f2,HM1821,LH,tam,İnsan,LH:HM1821,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1821_f2.png,C:\kodlar\bayramHoca\hm_data\tuleil\tuleil02a.jpg,857,649,1068,1188,1.0
+HM1876_f1,HM1876,LH,tam,İnsan,LH:HM1876,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1876_f1.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli15.jpg,158,216,953,1325,1.0
+HM1417_f1,HM1417,LH,tam,İnsan,LH:maras15,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1417_f1.png,C:\kodlar\bayramHoca\hm_data\maras\maras15e.jpg,853,145,1381,1401,0.8028
+HM1240_f1,HM1240,LH,tam,İnsan,LH:kargamis91,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1240_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis92.jpg,127,449,477,1539,0.9335
+HM1032_f1,HM1032,LH,tam,İnsan,LH:HM1032,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1032_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis29.jpg,44,69,493,1274,0.7797
+HM1032_f2,HM1032,LH,tam,İnsan,LH:HM1032,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1032_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis29.jpg,597,66,1154,1286,0.7797
+HM1032_f3,HM1032,LH,tam,İnsan,LH:HM1032,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1032_f3.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis29.jpg,931,24,1586,1306,0.7797
+HM1032_f4,HM1032,LH,tam,İnsan,LH:HM1032,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1032_f4.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis29.jpg,1296,0,2028,1346,0.7797
+HM1303_f1,HM1303,LH,eksik,İnsan,LH:HM1303,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1303_f1.png,C:\kodlar\bayramHoca\hm_data\kultepe\kultepe02.jpg,438,72,1198,1690,0.8889
+HM1022_f1,HM1022,LH,eksik,Kanatsız karışık (boğa/aslan adam),LH:HM1022,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1022_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis161.jpg,511,6,1989,1393,0.7707
+HM1895_f1,HM1895,LH,tam,İnsan,LH:HM1895,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1895_f1.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli35.jpg,1380,345,1749,1246,0.5333
+HM1046_f1,HM1046,LH,tam,İnsan,LH:HM1046,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1046_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis62.jpg,119,72,731,1477,0.9117
+HM1046_f2,HM1046,LH,tam,İnsan,LH:HM1046,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1046_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis62.jpg,897,107,1435,1503,0.9117
+HM1173_f1,HM1173,LH,tam,İnsan,LH:kargamis37,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1173_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis37c.jpg,76,79,292,510,1.0
+HM1073_f1,HM1073,LH,tam,İnsan,LH:HM1073,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1073_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis98.jpg,152,58,753,1344,0.7805
+HM1073_f2,HM1073,LH,eksik,İnsan,LH:HM1073,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1073_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis98.jpg,726,60,1404,1322,0.7805
+HM1073_f3,HM1073,LH,tam,İnsan,LH:HM1073,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1073_f3.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis98.jpg,1355,16,1982,1310,0.7805
+HM1505_f1,HM1505,LH,eksik,İnsan,LH:maras69,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1505_f1.png,C:\kodlar\bayramHoca\hm_data\maras\maras69.jpg,26,54,390,716,1.0
+HM1751_f1,HM1751,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:HM1751,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1751_f1.png,C:\kodlar\bayramHoca\hm_data\tellhalaf\tellhalaf18.jpg,69,102,541,599,1.0
+HM1260_f1,HM1260,LH,tam,İnsan,LH:HM1260,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1260_f1.png,C:\kodlar\bayramHoca\hm_data\keslik\keslik01.jpg,246,23,1053,1663,0.8929
+HM1840_f1,HM1840,LH,eksik,İnsan,LH:HM1840,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1840_f1.png,C:\kodlar\bayramHoca\hm_data\yumurtalik\yumurtalik01.jpg,250,511,869,1483,1.0
+HM0931_f1,HM0931,LH,eksik,İnsan,LH:HM0931,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0931_f1.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe67.jpg,367,855,661,1208,1.0
+HM1734_f1,HM1734,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:HM1734,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1734_f1.png,C:\kodlar\bayramHoca\hm_data\tellhalaf\tellhalaf01.jpg,67,170,453,855,1.0
+HM1734_f2,HM1734,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:HM1734,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1734_f2.png,C:\kodlar\bayramHoca\hm_data\tellhalaf\tellhalaf01.jpg,372,339,706,861,1.0
+HM1734_f3,HM1734,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:HM1734,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1734_f3.png,C:\kodlar\bayramHoca\hm_data\tellhalaf\tellhalaf01.jpg,641,192,959,851,1.0
+HM1015_f1,HM1015,LH,eksik,İnsan,LH:HM1015,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1015_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis154.jpg,152,3,1102,1877,0.7909
+HM1562_f1,HM1562,LH,tam,İnsan,LH:HM1562,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1562_f1.png,C:\kodlar\bayramHoca\hm_data\sakcagozu\sakcagozu04.jpg,79,37,972,1622,0.9153
+HM1901_f1,HM1901,LH,tam,İnsan,LH:HM1901,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1901_f1.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli40.jpg,211,154,812,1237,1.0
+HM1954_f1,HM1954,LH,tam,İnsan,LH:zincirli58,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1954_f1.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli58.jpg,790,157,1155,1068,1.0
+HM1501_f1,HM1501,LH,tam,İnsan,LH:maras63,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1501_f1.png,C:\kodlar\bayramHoca\hm_data\maras\maras63.jpg,350,205,1060,1858,0.7996
+HM1502_f1,HM1502,LH,eksik,İnsan,LH:maras64,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1502_f1.png,C:\kodlar\bayramHoca\hm_data\maras\maras64.jpg,218,18,1506,1331,0.8
+HM1869_f1,HM1869,LH,tam,İnsan,LH:HM1869,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1869_f1.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli10.jpg,583,78,996,1130,1.0
+HM1209_f1,HM1209,LH,tam,İnsan,LH:kargamis50,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1209_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis50b.jpg,329,137,941,1452,1.0
+HM1587_f1,HM1587,LH,tam,İnsan,LH:HM1587,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1587_f1.png,C:\kodlar\bayramHoca\hm_data\sakcagozu\sakcagozu17.jpg,528,101,1053,1217,1.0
+HM0842_f1,HM0842,LH,tam,İnsan,LH:HM0842,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0842_f1.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe07.jpg,501,116,709,563,1.0
+HM0842_f2,HM0842,LH,tam,İnsan,LH:HM0842,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0842_f2.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe07.jpg,81,123,344,561,1.0
+HM0842_f3,HM0842,LH,tam,İnsan,LH:HM0842,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0842_f3.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe07.jpg,304,237,513,566,1.0
+HM0842_f4,HM0842,LH,tam,İnsan,LH:HM0842,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0842_f4.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe07.jpg,85,598,292,1035,1.0
+HM0842_f5,HM0842,LH,tam,İnsan,LH:HM0842,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0842_f5.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe07.jpg,520,589,691,995,1.0
+HM0842_f6,HM0842,LH,tam,İnsan,LH:HM0842,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0842_f6.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe07.jpg,482,800,578,995,1.0
+HM0842_f7,HM0842,LH,tam,İnsan,LH:HM0842,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0842_f7.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe07.jpg,320,640,534,987,1.0
+HM1952_f1,HM1952,LH,eksik,İnsan,LH:zincirli52,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1952_f1.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli52.jpg,83,27,459,878,1.0
+HM1952_f2,HM1952,LH,tam,İnsan,LH:zincirli52,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1952_f2.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli52.jpg,562,17,801,535,1.0
+HM1952_f3,HM1952,LH,tam,İnsan,LH:zincirli52,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1952_f3.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli52.jpg,572,363,813,949,1.0
+HM1698_f1,HM1698,LH,tam,İnsan,LH:HM1698,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1698_f1.png,C:\kodlar\bayramHoca\hm_data\tellahmar\tellahmar10.jpg,465,36,1105,1098,1.0
+HM1167_f1,HM1167,LH,tam,İnsan,LH:kargamis33,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1167_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis33b.jpg,62,132,866,2014,0.7377
+HM1167_f2,HM1167,LH,tam,İnsan,LH:kargamis33,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1167_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis33b.jpg,643,35,1594,2048,0.7377
+HM0907_f1,HM0907,LH,tam,İnsan,LH:HM0907,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0907_f1.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe41.jpg,504,120,756,581,0.8854
+HM0907_f2,HM0907,LH,tam,İnsan,LH:HM0907,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0907_f2.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe41.jpg,727,151,1023,592,0.8854
+HM0907_f3,HM0907,LH,tam,İnsan,LH:HM0907,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0907_f3.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe41.jpg,927,290,1074,606,0.8854
+HM0907_f4,HM0907,LH,tam,İnsan,LH:HM0907,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0907_f4.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe41.jpg,1069,169,1310,620,0.8854
+HM0907_f5,HM0907,LH,tam,İnsan,LH:HM0907,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0907_f5.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe41.jpg,522,669,753,1078,0.8854
+HM0907_f6,HM0907,LH,tam,İnsan,LH:HM0907,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0907_f6.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe41.jpg,749,681,949,1084,0.8854
+HM0907_f7,HM0907,LH,tam,İnsan,LH:HM0907,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0907_f7.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe41.jpg,983,703,1171,1100,0.8854
+HM0907_f8,HM0907,LH,tam,İnsan,LH:HM0907,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0907_f8.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe41.jpg,1240,723,1416,1133,0.8854
+HM1872_f1,HM1872,LH,tam,İnsan,LH:HM1872,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1872_f1.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli11c.jpg,427,607,1039,2197,0.6667
+HM1030_f1,HM1030,LH,tam,İnsan,LH:HM1030,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1030_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis27.jpg,165,22,801,1409,0.9518
+HM1030_f2,HM1030,LH,tam,İnsan,LH:HM1030,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1030_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis27.jpg,833,51,1453,1378,0.9518
+HM0935_f1,HM0935,LH,tam,İnsan,LH:HM0935,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0935_f1.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe71.jpg,129,163,648,1530,0.9473
+HM0935_f2,HM0935,LH,tam,İnsan,LH:HM0935,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0935_f2.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe71.jpg,610,137,1097,1448,0.9473
+HM1386_f1,HM1386,LH,tam,İnsan,LH:maras04,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1386_f1.png,C:\kodlar\bayramHoca\hm_data\maras\is-maras04a.jpg,41,12,147,279,1.0
+HM0981_f1,HM0981,LH,eksik,Kanatsız karışık (boğa/aslan adam),LH:HM0981,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0981_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis102b.jpg,248,61,931,1395,0.8
+HM1018_f1,HM1018,LH,tam,İnsan,LH:HM1018,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1018_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis157.jpg,114,39,783,1177,0.9685
+HM1018_f2,HM1018,LH,tam,İnsan,LH:HM1018,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1018_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis157.jpg,778,39,1405,1437,0.9685
+HM1526_f1,HM1526,LH,eksik,İnsan,LH:HM1526,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1526_f1.png,C:\kodlar\bayramHoca\hm_data\ortulu\ortulu01.jpg,1493,217,2124,1298,0.6908
+HM1526_f2,HM1526,LH,eksik,İnsan,LH:HM1526,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1526_f2.png,C:\kodlar\bayramHoca\hm_data\ortulu\ortulu01.jpg,225,188,1088,1076,0.6908
+HM0913_f1,HM0913,LH,tam,İnsan,LH:HM0913,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0913_f1.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe47.jpg,586,588,841,1099,1.0
+HM1563_f1,HM1563,LH,tam,İnsan,LH:HM1563,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1563_f1.png,C:\kodlar\bayramHoca\hm_data\sakcagozu\sakcagozu05.jpg,121,279,486,1044,0.987
+HM1563_f2,HM1563,LH,tam,İnsan,LH:HM1563,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1563_f2.png,C:\kodlar\bayramHoca\hm_data\sakcagozu\sakcagozu05.jpg,594,284,998,1036,0.987
+HM1563_f3,HM1563,LH,tam,İnsan,LH:HM1563,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1563_f3.png,C:\kodlar\bayramHoca\hm_data\sakcagozu\sakcagozu05.jpg,1023,70,1409,865,0.987
+HM0882_f1,HM0882,LH,tam,İnsan,LH:HM0882,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0882_f1.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe16.jpg,593,345,831,914,1.0
+HM0882_f2,HM0882,LH,tam,İnsan,LH:HM0882,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0882_f2.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe16.jpg,810,361,1083,917,1.0
+HM0882_f3,HM0882,LH,tam,İnsan,LH:HM0882,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0882_f3.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe16.jpg,1017,375,1224,941,1.0
+HM0882_f4,HM0882,LH,tam,İnsan,LH:HM0882,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0882_f4.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe16.jpg,1254,97,1587,937,1.0
+HM0882_f5,HM0882,LH,tam,İnsan,LH:HM0882,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0882_f5.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe16.jpg,0,27,308,941,1.0
+HM0882_f6,HM0882,LH,tam,İnsan,LH:HM0882,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0882_f6.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe16.jpg,189,326,419,944,1.0
+HM1021_f1,HM1021,LH,tam,İnsan,LH:HM1021,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1021_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis160.jpg,307,66,538,614,1.0
+HM1176_f1,HM1176,LH,eksik,İnsan,LH:kargamis39,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1176_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis39b.jpg,364,242,745,797,1.0
+HM1176_f2,HM1176,LH,tam,İnsan,LH:kargamis39,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1176_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis39b.jpg,802,62,1194,770,1.0
+HM1916_f1,HM1916,LH,tam,İnsan,LH:HM1916,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1916_f1.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli53.jpg,42,141,443,1235,0.8914
+HM1916_f2,HM1916,LH,tam,İnsan,LH:HM1916,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1916_f2.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli53.jpg,458,136,863,1222,0.8914
+HM1916_f3,HM1916,LH,tam,İnsan,LH:HM1916,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1916_f3.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli53.jpg,893,109,1294,1218,0.8914
+HM1916_f4,HM1916,LH,tam,İnsan,LH:HM1916,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1916_f4.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli53.jpg,1331,86,1755,1223,0.8914
+HM1874_f1,HM1874,LH,tam,İnsan,LH:HM1874,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1874_f1.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli13.jpg,464,111,1120,1332,1.0
+HM1874_f2,HM1874,LH,tam,İnsan,LH:HM1874,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1874_f2.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli13.jpg,20,238,527,1357,1.0
+HM1231_f1,HM1231,LH,eksik,İnsan,LH:kargamis66,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1231_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis66b.jpg,327,76,558,455,1.0
+HM1231_f2,HM1231,LH,eksik,İnsan,LH:kargamis66,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1231_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis66b.jpg,19,76,261,450,1.0
+HM1897_f1,HM1897,LH,tam,Kanatlı - kuş/hayvan başlı,LH:HM1897,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1897_f1.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli36.jpg,170,210,1440,2844,0.5333
+HM1404_f1,HM1404,LH,tam,İnsan,LH:maras12,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1404_f1.png,C:\kodlar\bayramHoca\hm_data\maras\is-maras12.jpg,230,81,370,428,1.0
+HM1055_f1,HM1055,LH,tam,Kanatlı - insan başlı,LH:HM1055,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1055_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis77.jpg,95,6,600,976,1.0
+HM1156_f1,HM1156,LH,tam,İnsan,LH:kargamis18,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1156_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis18.jpg,1002,35,1684,1360,0.9335
+HM1156_f2,HM1156,LH,eksik,İnsan,LH:kargamis18,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1156_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis18.jpg,73,130,903,1283,0.9335
+HM1249_f1,HM1249,LH,eksik,İnsan,LH:HM1249,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1249_f1.png,C:\kodlar\bayramHoca\hm_data\keben\keben01.jpg,214,129,519,827,1.0
+HM1042_f1,HM1042,LH,tam,İnsan,LH:HM1042,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1042_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis55.jpg,51,118,805,1337,0.9335
+HM1042_f2,HM1042,LH,tam,İnsan,LH:HM1042,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1042_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis55.jpg,1040,86,1643,1360,0.9335
+HM1351_f1,HM1351,LH,eksik,İnsan,LH:HM1351,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1351_f1.png,C:\kodlar\bayramHoca\hm_data\kuscu\kuscu02b.jpg,313,332,724,1316,1.0
+HM1875_f1,HM1875,LH,tam,İnsan,LH:HM1875,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1875_f1.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli14.jpg,210,78,887,1492,1.0
+HM0850_f1,HM0850,LH,eksik,İnsan,LH:HM0850,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0850_f1.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe100.jpg,166,211,579,1438,0.8753
+HM0850_f2,HM0850,LH,eksik,İnsan,LH:HM0850,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0850_f2.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe100.jpg,643,194,1039,1458,0.8753
+HM1171_f1,HM1171,LH,tam,İnsan,LH:kargamis34,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1171_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis34b.jpg,503,289,786,969,0.659
+HM1171_f2,HM1171,LH,tam,İnsan,LH:kargamis34,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1171_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis34b.jpg,687,261,1044,969,0.659
+HM1171_f3,HM1171,LH,tam,İnsan,LH:kargamis34,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1171_f3.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis34b.jpg,1415,596,1570,951,0.659
+HM1171_f4,HM1171,LH,tam,İnsan,LH:kargamis34,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1171_f4.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis34b.jpg,1573,596,1731,960,0.659
+HM1171_f5,HM1171,LH,tam,İnsan,LH:kargamis34,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1171_f5.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis34b.jpg,1742,437,1925,956,0.659
+HM1171_f6,HM1171,LH,tam,İnsan,LH:kargamis34,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1171_f6.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis34b.jpg,1262,244,1371,573,0.659
+HM1171_f7,HM1171,LH,eksik,İnsan,LH:kargamis34,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1171_f7.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis34b.jpg,1397,239,1508,572,0.659
+HM1238_f1,HM1238,LH,tam,İnsan,LH:kargamis91,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1238_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis91b.jpg,12,18,222,535,1.0
+HM1238_f2,HM1238,LH,tam,İnsan,LH:kargamis91,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1238_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis91b.jpg,243,18,458,536,1.0
+HM1238_f3,HM1238,LH,tam,İnsan,LH:kargamis91,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1238_f3.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis91b.jpg,419,12,675,535,1.0
+HM1238_f4,HM1238,LH,tam,İnsan,LH:kargamis91,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1238_f4.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis91b.jpg,695,200,990,529,1.0
+HM1238_f5,HM1238,LH,tam,İnsan,LH:kargamis91,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1238_f5.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis91b.jpg,533,562,753,1108,1.0
+HM1238_f6,HM1238,LH,tam,İnsan,LH:kargamis91,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1238_f6.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis91b.jpg,773,564,1016,1120,1.0
+HM1045_f1,HM1045,LH,eksik,İnsan,LH:HM1045,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1045_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis61.jpg,138,162,802,1747,0.8
+HM0993_f1,HM0993,LH,tam,İnsan,LH:HM0993,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0993_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis125.jpg,364,39,851,1123,0.7279
+HM0993_f2,HM0993,LH,tam,İnsan,LH:HM0993,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0993_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis125.jpg,995,59,1522,1261,0.7279
+HM0993_f3,HM0993,LH,tam,İnsan,LH:HM0993,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0993_f3.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis125.jpg,1567,49,2162,1322,0.7279
+HM0908_f1,HM0908,LH,tam,İnsan,LH:HM0908,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0908_f1.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe42.jpg,432,65,729,634,0.8854
+HM0908_f2,HM0908,LH,tam,İnsan,LH:HM0908,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0908_f2.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe42.jpg,251,32,499,630,0.8854
+HM0908_f3,HM0908,LH,tam,İnsan,LH:HM0908,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0908_f3.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe42.jpg,1372,89,1537,647,0.8854
+HM0908_f4,HM0908,LH,tam,İnsan,LH:HM0908,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0908_f4.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe42.jpg,0,234,208,652,0.8854
+HM0908_f5,HM0908,LH,tam,İnsan,LH:HM0908,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0908_f5.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe42.jpg,144,747,303,1132,0.8854
+HM0908_f6,HM0908,LH,tam,İnsan,LH:HM0908,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0908_f6.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe42.jpg,577,681,842,1138,0.8854
+HM0908_f7,HM0908,LH,tam,İnsan,LH:HM0908,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0908_f7.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe42.jpg,1247,688,1392,1088,0.8854
+HM0908_f8,HM0908,LH,tam,İnsan,LH:HM0908,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0908_f8.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe42.jpg,1391,686,1542,1089,0.8854
+HM0915_f1,HM0915,LH,tam,İnsan,LH:HM0915,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0915_f1.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe49.jpg,143,787,576,1463,1.0
+HM0915_f2,HM0915,LH,tam,İnsan,LH:HM0915,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0915_f2.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe49.jpg,478,815,862,1429,1.0
+HM0880_f1,HM0880,LH,tam,Kanatlı - kuş/hayvan başlı,LH:HM0880,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0880_f1.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe14.jpg,165,223,842,1022,1.0
+HM0901_f1,HM0901,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:HM0901,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0901_f1.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe35.jpg,179,95,488,1058,1.0
+HM0901_f2,HM0901,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:HM0901,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0901_f2.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe35.jpg,487,80,819,1060,1.0
+HM1065_f1,HM1065,LH,tam,İnsan,LH:HM1065,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1065_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis88.jpg,66,76,316,1267,0.7052
+HM1065_f2,HM1065,LH,tam,İnsan,LH:HM1065,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1065_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis88.jpg,1333,113,1613,1179,0.7052
+HM1065_f3,HM1065,LH,eksik,İnsan,LH:HM1065,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1065_f3.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis88.jpg,1544,42,1813,1120,0.7052
+HM1708_f1,HM1708,LH,tam,İnsan,LH:HM1708,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1708_f1.png,C:\kodlar\bayramHoca\hm_data\tellahmar\tellahmar2-01.jpg,409,329,1108,1885,0.7737
+HM0902_f1,HM0902,LH,tam,İnsan,LH:HM0902,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0902_f1.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe36.jpg,491,95,796,789,1.0
+HM1523_f1,HM1523,LH,tam,İnsan,LH:HM1523,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1523_f1.png,C:\kodlar\bayramHoca\hm_data\ordekburnu\ordekburnu02.jpg,40,159,592,1325,1.0
+HM1016_f1,HM1016,LH,eksik,İnsan,LH:HM1016,True,,C:\kodlar\bayramHoca\siluet_data\maske\HM1016_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis155.jpg,70,10,294,498,1.0
+HM1016_f2,HM1016,LH,eksik,İnsan,LH:HM1016,True,,C:\kodlar\bayramHoca\siluet_data\maske\HM1016_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis155.jpg,367,7,536,441,1.0
+HM1043_f1,HM1043,LH,eksik,Kanatlı - insan başlı,LH:HM1043,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1043_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis56.jpg,1099,96,1768,1286,0.8579
+HM1043_f2,HM1043,LH,eksik,Kanatlı - insan başlı,LH:HM1043,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1043_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis56.jpg,53,110,709,1331,0.8579
+HM1926_f1,HM1926,LH,tam,İnsan,LH:HM1926,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1926_f1.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli68.jpg,240,40,926,1386,0.9786
+HM1695_f1,HM1695,LH,tam,İnsan,LH:HM1695,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1695_f1.png,C:\kodlar\bayramHoca\hm_data\tellahmar\tellahmar1-01.jpg,650,238,1201,1657,0.6993
+HM1924_f1,HM1924,LH,tam,İnsan,LH:HM1924,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1924_f1.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli62.jpg,774,59,1090,860,0.6079
+HM1924_f2,HM1924,LH,tam,İnsan,LH:HM1924,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1924_f2.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli62.jpg,1093,59,1442,875,0.6079
+HM1924_f3,HM1924,LH,tam,İnsan,LH:HM1924,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1924_f3.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli62.jpg,1584,46,1886,837,0.6079
+HM1924_f4,HM1924,LH,tam,İnsan,LH:HM1924,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1924_f4.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli62.jpg,2120,39,2455,853,0.6079
+HM1034_f1,HM1034,LH,eksik,İnsan,LH:HM1034,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1034_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis35.jpg,253,36,674,1062,1.0
+HM1737_f1,HM1737,LH,tam,Kanatlı - kuş/hayvan başlı,LH:HM1737,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1737_f1.png,C:\kodlar\bayramHoca\hm_data\tellhalaf\tellhalaf04.jpg,1041,89,1565,900,1.0
+HM1737_f2,HM1737,LH,tam,Kanatlı - kuş/hayvan başlı,LH:HM1737,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1737_f2.png,C:\kodlar\bayramHoca\hm_data\tellhalaf\tellhalaf04.jpg,34,72,413,804,1.0
+HM1737_f3,HM1737,LH,tam,Kanatlı - kuş/hayvan başlı,LH:HM1737,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1737_f3.png,C:\kodlar\bayramHoca\hm_data\tellhalaf\tellhalaf04.jpg,463,70,991,718,1.0
+HM1749_f1,HM1749,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:HM1749,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1749_f1.png,C:\kodlar\bayramHoca\hm_data\tellhalaf\tellhalaf16.jpg,390,182,627,613,1.0
+HM1749_f2,HM1749,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:HM1749,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1749_f2.png,C:\kodlar\bayramHoca\hm_data\tellhalaf\tellhalaf16.jpg,660,175,884,604,1.0
+HM0994_f1,HM0994,LH,tam,İnsan,LH:HM0994,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0994_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis126.jpg,557,49,1190,1333,1.0
+HM0943_f1,HM0943,LH,tam,İnsan,LH:HM0943,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0943_f1.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe79.jpg,246,211,719,1259,1.0
+HM1880_f1,HM1880,LH,tam,İnsan,LH:HM1880,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1880_f1.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli19.jpg,316,68,844,1669,0.8944
+HM1052_f1,HM1052,LH,tam,İnsan,LH:HM1052,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1052_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis72.jpg,1332,61,1636,980,0.7108
+HM1052_f2,HM1052,LH,tam,İnsan,LH:HM1052,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1052_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis72.jpg,1582,71,2121,1107,0.7108
+HM0852_f1,HM0852,LH,tam,İnsan,LH:HM0852,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0852_f1.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe102.jpg,186,262,647,1322,0.9462
+HM0852_f2,HM0852,LH,tam,İnsan,LH:HM0852,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0852_f2.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe102.jpg,595,226,981,1329,0.9462
+HM1070_f1,HM1070,LH,tam,İnsan,LH:HM1070,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1070_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis95.jpg,664,124,1254,1386,0.796
+HM1070_f2,HM1070,LH,tam,İnsan,LH:HM1070,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1070_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis95.jpg,1265,178,1822,1376,0.796
+HM1070_f3,HM1070,LH,eksik,İnsan,LH:HM1070,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1070_f3.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis95.jpg,75,135,561,1359,0.796
+HM1893_f1,HM1893,LH,tam,İnsan,LH:HM1893,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1893_f1.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli33.jpg,62,58,335,579,1.0
+HM1731_f1,HM1731,LH,tam,İnsan,LH:HM1731,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1731_f1.png,C:\kodlar\bayramHoca\hm_data\tellahmar\tellahmarQ-01.jpg,578,306,1104,1528,0.7005
+HM1480_f1,HM1480,LH,eksik,İnsan,LH:maras51,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1480_f1.png,C:\kodlar\bayramHoca\hm_data\maras\maras51.jpg,1403,370,3193,2319,0.4268
+HM0889_f1,HM0889,LH,tam,İnsan,LH:HM0889,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0889_f1.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe23.jpg,863,675,1102,1202,1.0
+HM0889_f2,HM0889,LH,tam,İnsan,LH:HM0889,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0889_f2.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe23.jpg,347,764,594,1209,1.0
+HM0889_f3,HM0889,LH,tam,İnsan,LH:HM0889,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0889_f3.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe23.jpg,136,140,379,602,1.0
+HM0889_f4,HM0889,LH,tam,İnsan,LH:HM0889,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0889_f4.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe23.jpg,125,609,386,1226,1.0
+HM0881_f1,HM0881,LH,tam,İnsan,LH:HM0881,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0881_f1.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe15.jpg,184,113,527,977,1.0
+HM0881_f2,HM0881,LH,tam,İnsan,LH:HM0881,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0881_f2.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe15.jpg,124,448,488,958,1.0
+HM0881_f3,HM0881,LH,tam,İnsan,LH:HM0881,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0881_f3.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe15.jpg,565,78,899,950,1.0
+HM0881_f4,HM0881,LH,tam,İnsan,LH:HM0881,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0881_f4.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe15.jpg,794,357,998,941,1.0
+HM1026_f1,HM1026,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:HM1026,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1026_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis22.jpg,503,27,1315,1844,0.8056
+HM1075_f1,HM1075,LH,tam,İnsan,LH:kargamis10,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1075_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis10.jpg,317,22,743,1054,1.0
+HM1048_f1,HM1048,LH,eksik,İnsan,LH:HM1048,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1048_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis68.jpg,1204,74,1914,911,0.7878
+HM1481_f1,HM1481,LH,tam,İnsan,LH:maras52,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1481_f1.png,C:\kodlar\bayramHoca\hm_data\maras\maras52.jpg,62,42,294,634,1.0
+HM1071_f1,HM1071,LH,tam,İnsan,LH:HM1071,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1071_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis96.jpg,7,70,595,1350,0.9621
+HM1071_f2,HM1071,LH,tam,İnsan,LH:HM1071,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1071_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis96.jpg,600,89,1125,1362,0.9621
+HM1071_f3,HM1071,LH,tam,İnsan,LH:HM1071,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1071_f3.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis96.jpg,1102,67,1642,1402,0.9621
+HM1755_f1,HM1755,LH,tam,İnsan,LH:HM1755,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1755_f1.png,C:\kodlar\bayramHoca\hm_data\tellhalaf\tellhalaf23.jpg,180,148,388,612,1.0
+HM1755_f2,HM1755,LH,tam,İnsan,LH:HM1755,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1755_f2.png,C:\kodlar\bayramHoca\hm_data\tellhalaf\tellhalaf23.jpg,616,183,948,581,1.0
+HM1230_f1,HM1230,LH,tam,İnsan,LH:kargamis66,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1230_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis66.jpg,230,55,698,1120,1.0
+HM1230_f2,HM1230,LH,eksik,İnsan,LH:kargamis66,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1230_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis66.jpg,906,598,1314,1076,1.0
+HM1862_f1,HM1862,LH,eksik,Kanatlı - kuş/hayvan başlı,LH:HM1862,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1862_f1.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli03.jpg,175,101,1544,1990,0.6681
+HM1341_f1,HM1341,LH,eksik,İnsan,LH:HM1341,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1341_f1.png,C:\kodlar\bayramHoca\hm_data\kurtul\kurtul03.jpg,124,199,902,967,1.0
+HM1735_f1,HM1735,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:HM1735,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1735_f1.png,C:\kodlar\bayramHoca\hm_data\tellhalaf\tellhalaf02.jpg,329,98,660,624,1.0
+HM0923_f1,HM0923,LH,tam,İnsan,LH:HM0923,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0923_f1.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe59.jpg,1023,655,1198,1106,1.0
+HM0923_f2,HM0923,LH,tam,İnsan,LH:HM0923,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0923_f2.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe59.jpg,185,331,453,642,1.0
+HM1919_f1,HM1919,LH,tam,İnsan,LH:HM1919,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1919_f1.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli56.jpg,661,137,1116,1303,1.0
+HM1515_f1,HM1515,LH,eksik,İnsan,LH:HM1515,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1515_f1.png,C:\kodlar\bayramHoca\hm_data\nigde\nigde03.jpg,99,102,574,1064,1.0
+HM0999_f1,HM0999,LH,tam,İnsan,LH:HM0999,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0999_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis133b.jpg,281,464,363,718,0.8479
+HM0999_f2,HM0999,LH,tam,İnsan,LH:HM0999,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0999_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis133b.jpg,405,470,518,705,0.8479
+HM0999_f3,HM0999,LH,tam,İnsan,LH:HM0999,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0999_f3.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis133b.jpg,559,478,654,709,0.8479
+HM0999_f4,HM0999,LH,tam,İnsan,LH:HM0999,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0999_f4.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis133b.jpg,715,468,839,731,0.8479
+HM0999_f5,HM0999,LH,tam,İnsan,LH:HM0999,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0999_f5.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis133b.jpg,896,477,990,722,0.8479
+HM0999_f6,HM0999,LH,tam,İnsan,LH:HM0999,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0999_f6.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis133b.jpg,1079,444,1208,719,0.8479
+HM0999_f7,HM0999,LH,tam,İnsan,LH:HM0999,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0999_f7.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis133b.jpg,1234,444,1322,708,0.8479
+HM0999_f8,HM0999,LH,tam,İnsan,LH:HM0999,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0999_f8.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis133b.jpg,1375,445,1469,701,0.8479
+HM0999_f9,HM0999,LH,tam,İnsan,LH:HM0999,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0999_f9.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis133b.jpg,1513,455,1619,688,0.8479
+HM1744_f1,HM1744,LH,tam,İnsan,LH:HM1744,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1744_f1.png,C:\kodlar\bayramHoca\hm_data\tellhalaf\tellhalaf11.jpg,26,136,227,471,1.0
+HM1744_f2,HM1744,LH,tam,İnsan,LH:HM1744,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1744_f2.png,C:\kodlar\bayramHoca\hm_data\tellhalaf\tellhalaf11.jpg,335,143,456,438,1.0
+HM0925_f1,HM0925,LH,tam,İnsan,LH:HM0925,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0925_f1.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe61.jpg,90,543,400,1470,0.8854
+HM0925_f2,HM0925,LH,tam,İnsan,LH:HM0925,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0925_f2.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe61.jpg,394,544,701,1459,0.8854
+HM0925_f3,HM0925,LH,tam,İnsan,LH:HM0925,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0925_f3.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe61.jpg,644,572,904,1464,0.8854
+HM0925_f4,HM0925,LH,tam,İnsan,LH:HM0925,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0925_f4.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe61.jpg,869,552,1135,1481,0.8854
+HM1889_f1,HM1889,LH,tam,İnsan,LH:HM1889,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1889_f1.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli29.jpg,64,10,334,569,1.0
+HM1927_f1,HM1927,LH,tam,İnsan,LH:HM1927,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1927_f1.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli69.jpg,243,46,712,1084,0.9122
+HM1927_f2,HM1927,LH,tam,İnsan,LH:HM1927,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1927_f2.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli69.jpg,891,35,1286,1090,0.9122
+HM1927_f3,HM1927,LH,eksik,İnsan,LH:HM1927,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1927_f3.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli69.jpg,1416,44,1698,813,0.9122
+HM1403_f1,HM1403,LH,tam,İnsan,LH:maras11,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1403_f1.png,C:\kodlar\bayramHoca\hm_data\maras\maras11.jpg,248,163,797,1490,0.9762
+HM1403_f2,HM1403,LH,tam,İnsan,LH:maras11,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1403_f2.png,C:\kodlar\bayramHoca\hm_data\maras\maras11.jpg,662,555,1007,1384,0.9762
+HM1705_f1,HM1705,LH,tam,İnsan,LH:HM1705,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1705_f1.png,C:\kodlar\bayramHoca\hm_data\tellahmar\tellahmar17.jpg,163,79,327,487,1.0
+HM1290_f1,HM1290,LH,tam,İnsan,LH:HM1290,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1290_f1.png,C:\kodlar\bayramHoca\hm_data\korkun\korkun09.jpg,248,242,1027,1665,0.9122
+HM1399_f1,HM1399,LH,tam,İnsan,LH:maras09,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1399_f1.png,C:\kodlar\bayramHoca\hm_data\maras\maras09b.jpg,50,19,229,397,1.0
+HM1510_f1,HM1510,LH,eksik,İnsan,LH:HM1510,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1510_f1.png,C:\kodlar\bayramHoca\hm_data\meharde\meharde01.jpg,1039,193,1276,760,0.934
+HM1510_f2,HM1510,LH,eksik,İnsan,LH:HM1510,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1510_f2.png,C:\kodlar\bayramHoca\hm_data\meharde\meharde01.jpg,1249,520,1350,765,0.934
+HM1157_f1,HM1157,LH,eksik,İnsan,LH:kargamis18,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1157_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis18c.jpg,489,323,1890,1857,0.64
+HM1025_f1,HM1025,LH,tam,İnsan,LH:HM1025,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1025_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis21.jpg,773,320,1434,1311,0.7515
+HM1899_f1,HM1899,LH,tam,İnsan,LH:HM1899,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1899_f1.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli38.jpg,103,179,1160,2321,0.6478
+HM1060_f1,HM1060,LH,tam,İnsan,LH:HM1060,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1060_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis83.jpg,70,114,774,1603,0.919
+HM1060_f2,HM1060,LH,tam,İnsan,LH:HM1060,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1060_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis83.jpg,748,93,1446,1618,0.919
+HM1935_f1,HM1935,LH,tam,İnsan,LH:HM1935,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1935_f1.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli81.jpg,426,122,949,1496,1.0
+HM1935_f2,HM1935,LH,tam,İnsan,LH:HM1935,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1935_f2.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli81.jpg,82,366,479,1486,1.0
+HM1175_f1,HM1175,LH,tam,İnsan,LH:kargamis39,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1175_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis39.jpg,238,66,545,573,1.0
+HM1175_f2,HM1175,LH,tam,İnsan,LH:kargamis39,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1175_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis39.jpg,560,8,856,560,1.0
+HM1074_f1,HM1074,LH,eksik,İnsan,LH:HM1074,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1074_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis99.jpg,146,44,733,1401,0.8355
+HM1074_f2,HM1074,LH,tam,İnsan,LH:HM1074,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1074_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis99.jpg,746,28,1320,1390,0.8355
+HM1074_f3,HM1074,LH,tam,İnsan,LH:HM1074,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1074_f3.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis99.jpg,1320,67,1855,1342,0.8355
+HM1069_f1,HM1069,LH,tam,İnsan,LH:HM1069,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1069_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis94.jpg,141,54,655,1386,0.8691
+HM1069_f2,HM1069,LH,tam,İnsan,LH:HM1069,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1069_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis94.jpg,662,69,1150,1372,0.8691
+HM1069_f3,HM1069,LH,tam,İnsan,LH:HM1069,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1069_f3.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis94.jpg,1200,72,1710,1386,0.8691
+HM0909_f1,HM0909,LH,tam,İnsan,LH:HM0909,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0909_f1.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe43.jpg,364,159,707,827,0.9164
+HM0909_f2,HM0909,LH,tam,İnsan,LH:HM0909,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0909_f2.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe43.jpg,670,477,840,784,0.9164
+HM0909_f3,HM0909,LH,tam,İnsan,LH:HM0909,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0909_f3.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe43.jpg,82,103,258,622,0.9164
+HM0909_f4,HM0909,LH,tam,İnsan,LH:HM0909,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0909_f4.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe43.jpg,1139,673,1338,1122,0.9164
+HM0909_f5,HM0909,LH,eksik,İnsan,LH:HM0909,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0909_f5.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe43.jpg,114,661,272,1135,0.9164
+HM1265_f1,HM1265,LH,tam,İnsan,LH:HM1265,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1265_f1.png,C:\kodlar\bayramHoca\hm_data\kirikbayir\kirikbayir01.jpg,685,66,806,430,1.0
+HM1265_f2,HM1265,LH,tam,İnsan,LH:HM1265,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1265_f2.png,C:\kodlar\bayramHoca\hm_data\kirikbayir\kirikbayir01.jpg,826,50,970,425,1.0
+HM1028_f1,HM1028,LH,tam,İnsan,LH:HM1028,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1028_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis25.jpg,142,64,862,1314,0.7027
+HM1028_f2,HM1028,LH,tam,İnsan,LH:HM1028,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1028_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis25.jpg,900,38,1575,1333,0.7027
+HM1028_f3,HM1028,LH,tam,İnsan,LH:HM1028,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1028_f3.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis25.jpg,1581,65,2202,1363,0.7027
+HM1923_f1,HM1923,LH,tam,İnsan,LH:HM1923,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1923_f1.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli61.jpg,247,77,798,1148,0.4799
+HM1923_f2,HM1923,LH,tam,İnsan,LH:HM1923,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1923_f2.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli61.jpg,1279,100,1685,1139,0.4799
+HM1923_f3,HM1923,LH,tam,İnsan,LH:HM1923,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1923_f3.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli61.jpg,1950,97,2444,1135,0.4799
+HM1923_f4,HM1923,LH,tam,İnsan,LH:HM1923,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1923_f4.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli61.jpg,2590,91,3133,1125,0.4799
+HM1003_f1,HM1003,LH,tam,İnsan,LH:HM1003,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1003_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis137.jpg,289,211,591,747,1.0
+HM0883_f1,HM0883,LH,tam,İnsan,LH:HM0883,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0883_f1.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe17.jpg,315,54,608,943,1.0
+HM0883_f2,HM0883,LH,tam,İnsan,LH:HM0883,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0883_f2.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe17.jpg,529,445,728,938,1.0
+HM0883_f3,HM0883,LH,tam,İnsan,LH:HM0883,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0883_f3.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe17.jpg,972,24,1400,935,1.0
+HM0883_f4,HM0883,LH,tam,İnsan,LH:HM0883,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0883_f4.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe17.jpg,44,345,273,932,1.0
+HM1475_f1,HM1475,LH,eksik,İnsan,LH:maras49,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1475_f1.png,C:\kodlar\bayramHoca\hm_data\maras\maras49.jpg,157,232,971,1486,1.0
+HM1696_f1,HM1696,LH,tam,İnsan,LH:HM1696,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1696_f1.png,C:\kodlar\bayramHoca\hm_data\tellahmar\tellahmar1-02.jpg,1399,306,1755,1129,0.8243
+HM1887_f1,HM1887,LH,tam,İnsan,LH:HM1887,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1887_f1.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli27.jpg,125,51,401,594,1.0
+HM1921_f1,HM1921,LH,tam,İnsan,LH:HM1921,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1921_f1.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli59.jpg,274,88,876,1420,1.0
+HM1396_f1,HM1396,LH,tam,İnsan,LH:maras07,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1396_f1.png,C:\kodlar\bayramHoca\hm_data\maras\maras07.jpg,870,248,1375,1637,0.8
+HM1894_f1,HM1894,LH,eksik,İnsan,LH:HM1894,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1894_f1.png,C:\kodlar\bayramHoca\hm_data\zincirli\zincirli34.jpg,849,31,1129,740,1.0
+HM0843_f1,HM0843,LH,tam,İnsan,LH:HM0843,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0843_f1.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe08.jpg,246,105,707,1114,1.0
+HM0843_f2,HM0843,LH,eksik,İnsan,LH:HM0843,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0843_f2.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe08.jpg,0,173,194,592,1.0
+HM0843_f3,HM0843,LH,tam,İnsan,LH:HM0843,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0843_f3.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe08.jpg,42,615,228,1056,1.0
+HM0843_f4,HM0843,LH,tam,İnsan,LH:HM0843,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0843_f4.png,C:\kodlar\bayramHoca\hm_data\karatepe\karatepe08.jpg,17,829,109,1042,1.0
+HM1739_f1,HM1739,LH,tam,Kanatlı - insan başlı,LH:HM1739,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1739_f1.png,C:\kodlar\bayramHoca\hm_data\tellhalaf\tellhalaf06.jpg,400,95,709,547,1.0
+HM1739_f2,HM1739,LH,tam,Kanatlı - insan başlı,LH:HM1739,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1739_f2.png,C:\kodlar\bayramHoca\hm_data\tellhalaf\tellhalaf06.jpg,704,131,985,514,1.0
+HM1739_f3,HM1739,LH,tam,Kanatlı - insan başlı,LH:HM1739,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1739_f3.png,C:\kodlar\bayramHoca\hm_data\tellhalaf\tellhalaf06.jpg,190,112,339,523,1.0
+HM1739_f4,HM1739,LH,tam,Kanatlı - insan başlı,LH:HM1739,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1739_f4.png,C:\kodlar\bayramHoca\hm_data\tellhalaf\tellhalaf06.jpg,27,97,166,520,1.0
+HM1728_f1,HM1728,LH,tam,İnsan,LH:HM1728,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1728_f1.png,C:\kodlar\bayramHoca\hm_data\tellahmar\tellahmarB3-01.jpg,111,190,443,1090,1.0
+HM1031_f1,HM1031,LH,tam,İnsan,LH:HM1031,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1031_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis28.jpg,1456,147,1858,1377,0.847
+HM1031_f2,HM1031,LH,tam,İnsan,LH:HM1031,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1031_f2.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis28.jpg,1151,406,1474,1278,0.847
+HM1031_f3,HM1031,LH,eksik,İnsan,LH:HM1031,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1031_f3.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis28.jpg,794,0,1399,1428,0.847
+HM1031_f4,HM1031,LH,eksik,İnsan,LH:HM1031,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1031_f4.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis28.jpg,47,133,727,1407,0.847
+HM0808_f1,HM0808,LH,tam,İnsan,LH:HM0808,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0808_f1.png,C:\kodlar\bayramHoca\hm_data\karacay\karacay01.jpg,224,98,641,906,1.0
+HM1012_f1,HM1012,LH,tam,İnsan,LH:HM1012,True,,C:\kodlar\bayramHoca\siluet_data\maske\HM1012_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis151.jpg,95,14,446,526,1.0
+HM1626_f1,HM1626,LH,tam,İnsan,LH:HM1626,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1626_f1.png,C:\kodlar\bayramHoca\hm_data\sekerli\sekerli01.jpg,225,261,790,1114,1.0
+HM0980_f1,HM0980,LH,tam,Kanatsız karışık (boğa/aslan adam),LH:HM0980,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM0980_f1.png,C:\kodlar\bayramHoca\hm_data\karkamis\kargamis102a.jpg,230,13,1226,2420,0.613
+HM1488_f1,HM1488,LH,eksik,İnsan,LH:maras55,False,,C:\kodlar\bayramHoca\siluet_data\maske\HM1488_f1.png,C:\kodlar\bayramHoca\hm_data\maras\maras55.jpg,115,126,425,810,1.0
+KG0025_f1,KG0025,KG,tam,İnsan,KG:KG0025,False,Karagöz,C:\kodlar\bayramHoca\siluet_data\maske\KG0025_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\europeana_91619__SMVK_EM_objekt_4193850.jpg,32,138,310,778,1.0
+KG0030_f1,KG0030,KG,tam,İnsan,KG:KG0030,False,Tuzsuz Deli Bekir,C:\kodlar\bayramHoca\siluet_data\maske\KG0030_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\europeana_91608__SMVK_VKM_objekt_36665.jpg,29,18,337,775,1.0
+KG0033_f1,KG0033,KG,tam,İnsan,KG:KG0033,False,Tuzsuz Deli Bekir,C:\kodlar\bayramHoca\siluet_data\maske\KG0033_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\europeana_91608__SMVK_VKM_objekt_36696.jpg,31,25,319,769,1.0
+KG0034_f1,KG0034,KG,tam,İnsan,KG:KG0034,False,Bilinmiyor,C:\kodlar\bayramHoca\siluet_data\maske\KG0034_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\europeana_91608__SMVK_VKM_objekt_36697.jpg,48,34,373,771,1.0
+KG0035_f1,KG0035,KG,tam,İnsan,KG:KG0035,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0035_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\europeana_91608__SMVK_VKM_objekt_36730.jpg,30,31,412,765,1.0
+KG0036_f1,KG0036,KG,tam,İnsan,KG:KG0036,False,Tiryaki,C:\kodlar\bayramHoca\siluet_data\maske\KG0036_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\europeana_91608__SMVK_VKM_objekt_36746.jpg,38,41,405,772,1.0
+KG0037_f1,KG0037,KG,tam,İnsan,KG:KG0037,False,Yöre/etnik tip,C:\kodlar\bayramHoca\siluet_data\maske\KG0037_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\europeana_91608__SMVK_VKM_objekt_36747.jpg,30,32,332,771,1.0
+CN0002_f1,CN0002,CN,tam,İnsan,CN:CN0002,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0002_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\smb_49810.jpg,43,23,446,863,1.0
+CN0025_f1,CN0025,CN,tam,İnsan,CN:CN0025,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0025_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_60988.jpg,6,11,441,618,1.0
+CN0028_f1,CN0028,CN,tam,İnsan,CN:CN0028,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0028_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_60991.jpg,7,9,408,618,1.0
+CN0029_f1,CN0029,CN,tam,İnsan,CN:CN0029,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0029_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_73277.jpg,0,29,241,570,1.0
+CN0030_f1,CN0030,CN,tam,İnsan,CN:CN0030,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0030_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_73278.jpg,0,9,280,622,1.0
+CN0031_f1,CN0031,CN,tam,İnsan,CN:CN0031,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0031_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_73279.jpg,18,15,255,618,1.0
+CN0032_f1,CN0032,CN,tam,İnsan,CN:CN0032,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0032_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_73280.jpg,2,21,305,609,1.0
+CN0034_f1,CN0034,CN,tam,İnsan,CN:CN0034,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0034_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_73282.jpg,32,38,319,623,1.0
+CN0035_f1,CN0035,CN,tam,İnsan,CN:CN0035,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0035_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_73283.jpg,1,24,248,583,1.0
+CN0036_f1,CN0036,CN,tam,İnsan,CN:CN0036,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0036_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_73284.jpg,53,15,304,617,1.0
+CN0037_f1,CN0037,CN,tam,İnsan,CN:CN0037,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0037_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_73285.jpg,0,0,311,623,1.0
+CN0038_f1,CN0038,CN,tam,İnsan,CN:CN0038,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0038_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_73286.jpg,8,4,290,599,1.0
+CN0041_f1,CN0041,CN,tam,İnsan,CN:CN0041,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0041_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_73288.jpg,16,20,310,614,1.0
+CN0042_f1,CN0042,CN,tam,İnsan,CN:CN0042,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0042_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_73289.jpg,0,18,286,607,1.0
+CN0043_f1,CN0043,CN,tam,İnsan,CN:CN0043,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0043_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_73290.jpg,36,18,355,617,1.0
+CN0044_f1,CN0044,CN,tam,İnsan,CN:CN0044,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0044_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_73291.jpg,1,16,297,582,1.0
+CN0045_f1,CN0045,CN,tam,İnsan,CN:CN0045,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0045_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_73292.jpg,17,5,210,613,1.0
+CN0046_f1,CN0046,CN,tam,İnsan,CN:CN0046,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0046_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_73293.jpg,12,3,299,602,1.0
+CN0049_f1,CN0049,CN,tam,İnsan,CN:CN0049,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0049_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_73271.jpg,0,38,470,618,1.0
+CN0050_f1,CN0050,CN,tam,İnsan,CN:CN0050,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0050_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_73272.jpg,24,59,221,601,1.0
+CN0051_f1,CN0051,CN,tam,İnsan,CN:CN0051,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0051_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_73273.jpg,2,39,278,610,1.0
+CN0052_f1,CN0052,CN,tam,İnsan,CN:CN0052,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0052_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_73274.jpg,29,17,299,578,1.0
+CN0053_f1,CN0053,CN,tam,İnsan,CN:CN0053,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0053_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_73275.jpg,1,52,245,610,1.0
+CN0054_f1,CN0054,CN,tam,İnsan,CN:CN0054,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0054_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_73276.jpg,17,30,299,593,1.0
+IN0002_f1,IN0002,IN,tam,İnsan,IN:IN0002,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0002_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN\vam_O479099.jpg,29,9,737,1199,1.0
+IN0016_f1,IN0016,IN,tam,"Diğer doğaüstü (cin, peri, dev)",IN:IN0016,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0016_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN\vam_O479095.jpg,37,16,772,1182,1.0
+IN0021_f1,IN0021,IN,tam,"Diğer doğaüstü (cin, peri, dev)",IN:IN0021,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0021_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN\vam_O479091.jpg,48,34,772,1178,1.0
+IN0024_f1,IN0024,IN,tam,"Diğer doğaüstü (cin, peri, dev)",IN:IN0024,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0024_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN\vam_O479088.jpg,98,38,870,1125,1.0
+IN0025_f1,IN0025,IN,tam,"Diğer doğaüstü (cin, peri, dev)",IN:IN0025,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0025_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN\vam_O479087.jpg,99,54,940,1149,1.0
+IN0028_f1,IN0028,IN,tam,"Diğer doğaüstü (cin, peri, dev)",IN:IN0028,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0028_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN\vam_O479084.jpg,67,50,845,1159,1.0
+IN0029_f1,IN0029,IN,tam,"Diğer doğaüstü (cin, peri, dev)",IN:IN0029,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0029_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN\vam_O479083.jpg,51,30,741,1147,1.0
+IN0032_f1,IN0032,IN,tam,İnsan,IN:IN0032,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0032_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN\vam_O479082.jpg,52,22,750,1183,1.0
+IN0035_f1,IN0035,IN,tam,İnsan,IN:IN0035,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0035_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN\vam_O479079.jpg,58,22,761,1168,1.0
+IN0036_f1,IN0036,IN,tam,İnsan,IN:IN0036,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0036_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN\vam_O478959.jpg,32,16,779,1179,1.0
+IN0037_f1,IN0037,IN,tam,"Diğer doğaüstü (cin, peri, dev)",IN:IN0037,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0037_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN\vam_O479228.jpg,32,28,840,1010,1.0
+IN0042_f1,IN0042,IN,tam,"Diğer doğaüstü (cin, peri, dev)",IN:IN0042,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0042_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN\vam_O479105.jpg,29,14,716,1178,1.0
+IN0047_f1,IN0047,IN,tam,"Diğer doğaüstü (cin, peri, dev)",IN:IN0047,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0047_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN\vam_O479101.jpg,28,19,747,1180,1.0
+IN0048_f1,IN0048,IN,tam,İnsan,IN:IN0048,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0048_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN\vam_O479100.jpg,34,23,708,1190,1.0
+KG0011_f1,KG0011,KG,tam,İnsan,KG:KG0011,False,Yöre/etnik tip,C:\kodlar\bayramHoca\siluet_data\maske\KG0011_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\smb_48096.jpg,14,42,490,629,1.0
+KG0012_f1,KG0012,KG,tam,İnsan,KG:KG0012,False,Tuzsuz Deli Bekir,C:\kodlar\bayramHoca\siluet_data\maske\KG0012_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\europeana_2064114__item_PXJIVICMUQ332X226XRO3Y7FKLZXAAZG.jpg,302,175,965,1758,0.8
+KG0015_f1,KG0015,KG,tam,İnsan,KG:KG0015,False,Yöre/etnik tip,C:\kodlar\bayramHoca\siluet_data\maske\KG0015_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\europeana_91619__SMVK_EM_objekt_4193857.jpg,79,73,471,744,1.0
+KG0018_f1,KG0018,KG,tam,İnsan,KG:KG0018,False,Yöre/etnik tip,C:\kodlar\bayramHoca\siluet_data\maske\KG0018_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\europeana_91619__SMVK_EM_objekt_4193860.jpg,48,94,561,690,1.0
+KG0019_f1,KG0019,KG,tam,İnsan,KG:KG0019,False,Bilinmiyor,C:\kodlar\bayramHoca\siluet_data\maske\KG0019_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\europeana_91619__SMVK_EM_objekt_4193853.jpg,93,45,409,784,1.0
+KG0020_f1,KG0020,KG,tam,İnsan,KG:KG0020,False,Hacivat,C:\kodlar\bayramHoca\siluet_data\maske\KG0020_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\europeana_91619__SMVK_EM_objekt_4193858.jpg,123,60,353,540,1.0
+KG0023_f1,KG0023,KG,tam,İnsan,KG:KG0023,False,Hacivat,C:\kodlar\bayramHoca\siluet_data\maske\KG0023_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\europeana_91619__SMVK_EM_objekt_4193862.jpg,125,27,464,774,1.0
+KG0026_f1,KG0026,KG,tam,İnsan,KG:KG0026,False,Hacivat,C:\kodlar\bayramHoca\siluet_data\maske\KG0026_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\europeana_91619__SMVK_EM_objekt_4193851.jpg,53,52,280,773,1.0
+KG0027_f1,KG0027,KG,tam,İnsan,KG:KG0027,False,Zenne,C:\kodlar\bayramHoca\siluet_data\maske\KG0027_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\europeana_91619__SMVK_EM_objekt_4193854.jpg,72,53,475,783,1.0
+KG0160_f1,KG0160,KG,tam,İnsan,KG:KG0160,False,Hacivat,C:\kodlar\bayramHoca\siluet_data\maske\KG0160_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\vam_O158883.jpg,252,74,658,1098,1.0
+KG0161_f1,KG0161,KG,tam,İnsan,KG:KG0161,False,Karagöz,C:\kodlar\bayramHoca\siluet_data\maske\KG0161_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\vam_O1008782.jpg,208,48,687,1145,1.0
+KG0173_f1,KG0173,KG,tam,İnsan,KG:KG0173,False,Yöre/etnik tip,C:\kodlar\bayramHoca\siluet_data\maske\KG0173_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\vam_O1244114.jpg,275,131,612,1056,1.0
+MA0017_f1,MA0017,MA,tam,İnsan,MA:MA0017,False,,C:\kodlar\bayramHoca\siluet_data\maske\MA0017_f1.png,C:\kodlar\bayramHoca\kontrol_data\MA_kahle\sayfalar\ia_cilt_derislam01berluoft_s299.jpg,1004,759,1402,1641,0.5952
+MA0026_f1,MA0026,MA,tam,İnsan,MA:MA0026,False,,C:\kodlar\bayramHoca\siluet_data\maske\MA0026_f1.png,C:\kodlar\bayramHoca\kontrol_data\MA_kahle\sayfalar\ia_cilt_derislam01berluoft_s308.jpg,436,564,1370,2014,0.5952
+MA0027_f1,MA0027,MA,tam,İnsan,MA:MA0027,False,,C:\kodlar\bayramHoca\siluet_data\maske\MA0027_f1.png,C:\kodlar\bayramHoca\kontrol_data\MA_kahle\sayfalar\ia_cilt_derislam01berluoft_s309.jpg,278,833,1231,2004,0.5952
+MA0030_f1,MA0030,MA,tam,İnsan,MA:MA0030,False,,C:\kodlar\bayramHoca\siluet_data\maske\MA0030_f1.png,C:\kodlar\bayramHoca\kontrol_data\MA_kahle\sayfalar\ia_cilt_derislam01berluoft_s312.jpg,250,772,1165,1696,0.5952
+MA0032_f1,MA0032,MA,tam,İnsan,MA:MA0032,False,,C:\kodlar\bayramHoca\siluet_data\maske\MA0032_f1.png,C:\kodlar\bayramHoca\kontrol_data\MA_kahle\sayfalar\ia_cilt_derislam01berluoft_s314.jpg,238,761,841,1592,0.5952
+MA0033_f1,MA0033,MA,tam,İnsan,MA:MA0033,False,,C:\kodlar\bayramHoca\siluet_data\maske\MA0033_f1.png,C:\kodlar\bayramHoca\kontrol_data\MA_kahle\sayfalar\ia_cilt_derislam01berluoft_s315.jpg,740,759,1426,1651,0.5952
+MA0034_f1,MA0034,MA,tam,İnsan,MA:MA0034,False,,C:\kodlar\bayramHoca\siluet_data\maske\MA0034_f1.png,C:\kodlar\bayramHoca\kontrol_data\MA_kahle\sayfalar\ia_cilt_derislam01berluoft_s316.jpg,238,833,784,1555,0.5952
+MA0043_f1,MA0043,MA,tam,İnsan,MA:MA0043,False,,C:\kodlar\bayramHoca\siluet_data\maske\MA0043_f1.png,C:\kodlar\bayramHoca\kontrol_data\MA_kahle\sayfalar\ia_cilt_derislam01berluoft_s325.jpg,903,658,1394,1683,0.5952
+MA0068_f1,MA0068,MA,tam,İnsan,MA:MA0068,False,,C:\kodlar\bayramHoca\siluet_data\maske\MA0068_f1.png,C:\kodlar\bayramHoca\kontrol_data\MA_kahle\sayfalar\ia_cilt_derislam02berluoft_s183.jpg,580,792,1432,1663,0.5857
+MA0074_f1,MA0074,MA,tam,İnsan,MA:MA0074,False,,C:\kodlar\bayramHoca\siluet_data\maske\MA0074_f1.png,C:\kodlar\bayramHoca\kontrol_data\MA_kahle\sayfalar\ia_cilt_derislam02berluoft_s189.jpg,712,812,1456,1516,0.5857
+CN0089_f1,CN0089,CN,tam,İnsan,CN:CN0089,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0089_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\vam_O62609.jpg,88,114,687,1023,1.0
+CN0090_f1,CN0090,CN,tam,İnsan,CN:CN0090,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0090_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\vam_O62611.jpg,145,41,734,1123,1.0
+CN0091_f1,CN0091,CN,tam,İnsan,CN:CN0091,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0091_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\vam_O62615.jpg,169,124,612,1021,1.0
+CN0092_f1,CN0092,CN,tam,İnsan,CN:CN0092,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0092_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\vam_O106728.jpg,212,202,864,1055,1.0
+CN0093_f1,CN0093,CN,tam,İnsan,CN:CN0093,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0093_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\vam_O106730.jpg,225,160,594,984,1.0
+CN0094_f1,CN0094,CN,tam,İnsan,CN:CN0094,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0094_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\vam_O106731.jpg,212,184,546,1009,1.0
+CN0095_f1,CN0095,CN,tam,İnsan,CN:CN0095,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0095_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\vam_O106733.jpg,137,187,932,1074,1.0
+CN0096_f1,CN0096,CN,tam,İnsan,CN:CN0096,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0096_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\vam_O106737.jpg,70,167,1052,1031,1.0
+IN0075_f1,IN0075,IN,tam,"Diğer doğaüstü (cin, peri, dev)",IN:IN0075,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0075_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN_tahmini\vam_O479224.jpg,93,56,841,1155,1.0
+IN0076_f1,IN0076,IN,tam,İnsan,IN:IN0076,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0076_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN_tahmini\vam_O479290.jpg,198,67,740,1157,1.0
+IN0080_f1,IN0080,IN,tam,"Diğer doğaüstü (cin, peri, dev)",IN:IN0080,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0080_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN_tahmini\vam_O479286.jpg,108,94,638,1105,1.0
+IN0081_f1,IN0081,IN,tam,"Diğer doğaüstü (cin, peri, dev)",IN:IN0081,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0081_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN_tahmini\vam_O479285.jpg,68,83,562,1116,1.0
+NA0120_f1,NA0120,NA,tam,İnsan,NA:NA0120,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0120_f1.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_325564.jpg,104,199,230,533,1.0
+NA0120_f2,NA0120,NA,tam,İnsan,NA:NA0120,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0120_f2.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_325564.jpg,260,198,395,532,1.0
+MA0023_f1,MA0023,MA,tam,İnsan,MA:MA0023,False,,C:\kodlar\bayramHoca\siluet_data\maske\MA0023_f1.png,C:\kodlar\bayramHoca\kontrol_data\MA_kahle\sayfalar\ia_cilt_derislam01berluoft_s305.jpg,882,606,1399,1888,0.5952
+KG0096_f1,KG0096,KG,tam,İnsan,KG:KG0096,False,Yöre/etnik tip,C:\kodlar\bayramHoca\siluet_data\maske\KG0096_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0756.jpg,716,1061,1409,2305,0.5096
+KG0096_f2,KG0096,KG,tam,İnsan,KG:KG0096,False,Yöre/etnik tip,C:\kodlar\bayramHoca\siluet_data\maske\KG0096_f2.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0756.jpg,1532,1036,2023,2307,0.5096
+KG0167_f1,KG0167,KG,tam,İnsan,KG:KG0167,False,Yöre/etnik tip,C:\kodlar\bayramHoca\siluet_data\maske\KG0167_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\vam_O1008777.jpg,200,52,668,1138,1.0
+EG0923_f1,EG0923,EG,tam,"Diğer doğaüstü (cin, peri, dev)",EG:EG0923,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0923_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_544880.jpg,78,189,137,360,1.0
+EG0923_f2,EG0923,EG,tam,"Diğer doğaüstü (cin, peri, dev)",EG:EG0923,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0923_f2.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_544880.jpg,142,187,220,360,1.0
+EG0923_f3,EG0923,EG,tam,"Diğer doğaüstü (cin, peri, dev)",EG:EG0923,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0923_f3.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_544880.jpg,239,150,326,360,1.0
+KG0154_f1,KG0154,KG,tam,İnsan,KG:KG0154,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0154_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\302271260_s0369.jpg,584,1065,1066,2082,0.5239
+KG0154_f2,KG0154,KG,tam,İnsan,KG:KG0154,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0154_f2.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\302271260_s0369.jpg,1255,671,1761,2074,0.5239
+EG0906_f1,EG0906,EG,tam,İnsan,EG:EG0906,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0906_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_549536.jpg,327,368,392,528,1.0
+EG0906_f2,EG0906,EG,tam,İnsan,EG:EG0906,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0906_f2.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_549536.jpg,264,367,331,529,1.0
+EG0803_f1,EG0803,EG,eksik,İnsan,EG:EG0803,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0803_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_545020.jpg,1462,0,2262,2012,0.4
+EG0472_f1,EG0472,EG,tam,İnsan,EG:EG0472,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0472_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_545991.jpg,84,89,250,539,1.0
+EG0472_f2,EG0472,EG,tam,İnsan,EG:EG0472,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0472_f2.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_545991.jpg,305,85,492,537,1.0
+KG0101_f1,KG0101,KG,tam,İnsan,KG:KG0101,False,Bilinmiyor,C:\kodlar\bayramHoca\siluet_data\maske\KG0101_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0761.jpg,180,414,1010,2119,0.5096
+KG0101_f2,KG0101,KG,tam,İnsan,KG:KG0101,False,Bilinmiyor,C:\kodlar\bayramHoca\siluet_data\maske\KG0101_f2.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0761.jpg,1077,741,1952,2121,0.5096
+KG0100_f1,KG0100,KG,tam,İnsan,KG:KG0100,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0100_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0760.jpg,510,726,1259,2125,0.5096
+KG0100_f2,KG0100,KG,tam,İnsan,KG:KG0100,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0100_f2.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0760.jpg,1471,459,2131,2133,0.5096
+KG0085_f1,KG0085,KG,tam,İnsan,KG:KG0085,False,Beberuhi,C:\kodlar\bayramHoca\siluet_data\maske\KG0085_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0745.jpg,1751,137,2607,1761,0.5303
+NA0021_f1,NA0021,NA,tam,İnsan,NA:NA0021,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0021_f1.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_322624.jpg,106,152,225,474,1.0
+NA0021_f2,NA0021,NA,tam,İnsan,NA:NA0021,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0021_f2.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_322624.jpg,214,144,368,475,1.0
+NA0021_f3,NA0021,NA,tam,İnsan,NA:NA0021,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0021_f3.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_322624.jpg,339,129,491,472,1.0
+NA0027_f1,NA0027,NA,tam,İnsan,NA:NA0027,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0027_f1.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_322612.jpg,132,194,208,397,1.0
+NA0027_f2,NA0027,NA,tam,İnsan,NA:NA0027,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0027_f2.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_322612.jpg,292,144,430,403,1.0
+EG0020_f1,EG0020,EG,tam,İnsan,EG:EG0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0020_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_574436.jpg,1265,357,1972,2137,0.4
+EG0666_f1,EG0666,EG,tam,İnsan,EG:EG0666,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0666_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_552234.jpg,109,100,282,446,1.0
+KG0118_f1,KG0118,KG,tam,İnsan,KG:KG0118,False,Beberuhi,C:\kodlar\bayramHoca\siluet_data\maske\KG0118_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\302270957_s0227.jpg,731,370,1761,2716,0.4837
+CN0039_f1,CN0039,CN,tam,İnsan,CN:CN0039,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0039_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_60987.jpg,34,3,384,614,1.0
+EG0698_f1,EG0698,EG,tam,İnsan,EG:EG0698,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0698_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_554784.jpg,71,196,132,439,1.0
+EG0698_f2,EG0698,EG,tam,İnsan,EG:EG0698,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0698_f2.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_554784.jpg,142,190,245,442,1.0
+CN0015_f1,CN0015,CN,tam,İnsan,CN:CN0015,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0015_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760753.jpg,37,204,82,315,1.0
+CN0015_f2,CN0015,CN,tam,İnsan,CN:CN0015,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0015_f2.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760753.jpg,96,193,153,315,1.0
+CN0015_f3,CN0015,CN,tam,İnsan,CN:CN0015,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0015_f3.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760753.jpg,173,192,258,314,1.0
+CN0015_f4,CN0015,CN,tam,İnsan,CN:CN0015,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0015_f4.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760753.jpg,280,194,339,315,1.0
+CN0015_f5,CN0015,CN,tam,İnsan,CN:CN0015,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0015_f5.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760753.jpg,333,187,384,314,1.0
+CN0015_f6,CN0015,CN,tam,İnsan,CN:CN0015,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0015_f6.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760753.jpg,56,102,95,214,1.0
+CN0015_f7,CN0015,CN,tam,İnsan,CN:CN0015,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0015_f7.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760753.jpg,97,57,166,180,1.0
+CN0015_f8,CN0015,CN,tam,İnsan,CN:CN0015,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0015_f8.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760753.jpg,171,58,257,188,1.0
+CN0015_f9,CN0015,CN,tam,İnsan,CN:CN0015,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0015_f9.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760753.jpg,261,71,334,193,1.0
+CN0015_f10,CN0015,CN,tam,İnsan,CN:CN0015,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0015_f10.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760753.jpg,334,93,360,181,1.0
+CN0015_f11,CN0015,CN,tam,İnsan,CN:CN0015,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0015_f11.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760753.jpg,363,59,406,152,1.0
+CN0015_f12,CN0015,CN,tam,İnsan,CN:CN0015,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0015_f12.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760753.jpg,35,327,71,444,1.0
+CN0015_f13,CN0015,CN,tam,İnsan,CN:CN0015,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0015_f13.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760753.jpg,76,331,122,453,1.0
+CN0015_f14,CN0015,CN,tam,İnsan,CN:CN0015,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0015_f14.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760753.jpg,223,330,277,457,1.0
+CN0015_f15,CN0015,CN,tam,İnsan,CN:CN0015,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0015_f15.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760753.jpg,282,332,326,457,1.0
+CN0015_f16,CN0015,CN,tam,İnsan,CN:CN0015,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0015_f16.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760753.jpg,357,328,403,455,1.0
+CN0015_f17,CN0015,CN,tam,İnsan,CN:CN0015,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0015_f17.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760753.jpg,345,459,403,588,1.0
+CN0015_f18,CN0015,CN,tam,İnsan,CN:CN0015,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0015_f18.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760753.jpg,294,467,344,582,1.0
+CN0015_f19,CN0015,CN,tam,İnsan,CN:CN0015,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0015_f19.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760753.jpg,227,459,281,588,1.0
+CN0015_f20,CN0015,CN,tam,İnsan,CN:CN0015,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0015_f20.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760753.jpg,44,465,114,582,1.0
+CN0015_f21,CN0015,CN,tam,İnsan,CN:CN0015,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0015_f21.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760753.jpg,145,469,209,587,1.0
+KG0071_f1,KG0071,KG,tam,İnsan,KG:KG0071,False,Yöre/etnik tip,C:\kodlar\bayramHoca\siluet_data\maske\KG0071_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0731.jpg,1330,368,1807,2154,0.5096
+KG0098_f1,KG0098,KG,tam,İnsan,KG:KG0098,False,Bilinmiyor,C:\kodlar\bayramHoca\siluet_data\maske\KG0098_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0758.jpg,773,537,1157,1948,0.5096
+KG0098_f2,KG0098,KG,tam,İnsan,KG:KG0098,False,Bilinmiyor,C:\kodlar\bayramHoca\siluet_data\maske\KG0098_f2.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0758.jpg,1303,661,2005,1940,0.5096
+EG0987_f1,EG0987,EG,tam,"Diğer doğaüstü (cin, peri, dev)",EG:EG0987,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0987_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_545766.jpg,138,156,337,469,1.0
+IN0077_f1,IN0077,IN,tam,İnsan,IN:IN0077,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0077_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN_tahmini\vam_O479289.jpg,89,44,560,933,1.0
+CN0020_f1,CN0020,CN,tam,İnsan,CN:CN0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0020_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761137.jpg,70,32,133,149,1.0
+CN0020_f2,CN0020,CN,tam,İnsan,CN:CN0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0020_f2.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761137.jpg,126,26,184,148,1.0
+CN0020_f3,CN0020,CN,tam,İnsan,CN:CN0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0020_f3.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761137.jpg,174,43,230,148,1.0
+CN0020_f4,CN0020,CN,tam,İnsan,CN:CN0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0020_f4.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761137.jpg,216,29,286,150,1.0
+CN0020_f5,CN0020,CN,tam,İnsan,CN:CN0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0020_f5.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761137.jpg,295,41,342,149,1.0
+CN0020_f6,CN0020,CN,tam,İnsan,CN:CN0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0020_f6.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761137.jpg,343,47,398,150,1.0
+CN0020_f7,CN0020,CN,tam,İnsan,CN:CN0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0020_f7.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761137.jpg,396,31,446,150,1.0
+CN0020_f8,CN0020,CN,tam,İnsan,CN:CN0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0020_f8.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761137.jpg,450,49,502,151,1.0
+CN0020_f9,CN0020,CN,tam,İnsan,CN:CN0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0020_f9.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761137.jpg,495,29,542,152,1.0
+CN0020_f10,CN0020,CN,tam,İnsan,CN:CN0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0020_f10.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761137.jpg,501,153,542,273,1.0
+CN0020_f11,CN0020,CN,tam,İnsan,CN:CN0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0020_f11.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761137.jpg,459,162,501,274,1.0
+CN0020_f12,CN0020,CN,tam,İnsan,CN:CN0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0020_f12.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761137.jpg,412,148,462,272,1.0
+CN0020_f13,CN0020,CN,tam,İnsan,CN:CN0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0020_f13.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761137.jpg,347,149,427,272,1.0
+CN0020_f14,CN0020,CN,tam,İnsan,CN:CN0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0020_f14.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761137.jpg,320,158,372,272,1.0
+CN0020_f15,CN0020,CN,tam,İnsan,CN:CN0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0020_f15.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761137.jpg,267,94,314,272,1.0
+CN0020_f16,CN0020,CN,tam,İnsan,CN:CN0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0020_f16.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761137.jpg,215,125,276,270,1.0
+CN0020_f17,CN0020,CN,tam,İnsan,CN:CN0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0020_f17.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761137.jpg,169,151,212,270,1.0
+CN0020_f18,CN0020,CN,tam,İnsan,CN:CN0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0020_f18.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761137.jpg,128,147,185,270,1.0
+CN0020_f19,CN0020,CN,tam,İnsan,CN:CN0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0020_f19.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761137.jpg,95,150,140,270,1.0
+CN0020_f20,CN0020,CN,tam,İnsan,CN:CN0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0020_f20.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761137.jpg,60,161,99,269,1.0
+CN0020_f21,CN0020,CN,tam,İnsan,CN:CN0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0020_f21.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761137.jpg,60,270,97,393,1.0
+CN0020_f22,CN0020,CN,tam,İnsan,CN:CN0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0020_f22.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761137.jpg,93,274,153,392,1.0
+CN0020_f23,CN0020,CN,tam,İnsan,CN:CN0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0020_f23.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761137.jpg,149,272,203,394,1.0
+CN0020_f24,CN0020,CN,tam,İnsan,CN:CN0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0020_f24.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761137.jpg,201,278,261,394,1.0
+CN0020_f25,CN0020,CN,tam,İnsan,CN:CN0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0020_f25.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761137.jpg,257,277,301,394,1.0
+CN0020_f26,CN0020,CN,tam,İnsan,CN:CN0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0020_f26.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761137.jpg,311,273,358,396,1.0
+CN0020_f27,CN0020,CN,tam,İnsan,CN:CN0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0020_f27.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761137.jpg,354,271,415,396,1.0
+CN0020_f28,CN0020,CN,tam,İnsan,CN:CN0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0020_f28.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761137.jpg,404,264,461,396,1.0
+CN0020_f29,CN0020,CN,tam,İnsan,CN:CN0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0020_f29.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761137.jpg,462,277,540,395,1.0
+EG0495_f1,EG0495,EG,tam,İnsan,EG:EG0495,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0495_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_551094.jpg,486,495,1045,1848,0.8
+EG0459_f1,EG0459,EG,tam,İnsan,EG:EG0459,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0459_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_553062.jpg,270,175,407,425,1.0
+EG0548_f1,EG0548,EG,tam,İnsan,EG:EG0548,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0548_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_590422.jpg,238,205,336,408,1.0
+CN0012_f1,CN0012,CN,tam,İnsan,CN:CN0012,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0012_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760749.jpg,141,40,218,171,1.0
+CN0012_f2,CN0012,CN,tam,İnsan,CN:CN0012,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0012_f2.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760749.jpg,213,40,287,171,1.0
+CN0012_f3,CN0012,CN,tam,İnsan,CN:CN0012,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0012_f3.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760749.jpg,35,175,79,303,1.0
+CN0012_f4,CN0012,CN,tam,İnsan,CN:CN0012,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0012_f4.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760749.jpg,73,181,144,303,1.0
+CN0012_f5,CN0012,CN,tam,İnsan,CN:CN0012,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0012_f5.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760749.jpg,238,174,285,302,1.0
+CN0012_f6,CN0012,CN,tam,İnsan,CN:CN0012,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0012_f6.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760749.jpg,289,180,346,302,1.0
+CN0012_f7,CN0012,CN,tam,İnsan,CN:CN0012,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0012_f7.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760749.jpg,352,171,406,303,1.0
+CN0012_f8,CN0012,CN,tam,İnsan,CN:CN0012,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0012_f8.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760749.jpg,35,315,84,449,1.0
+CN0012_f9,CN0012,CN,tam,İnsan,CN:CN0012,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0012_f9.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760749.jpg,82,322,138,446,1.0
+CN0012_f10,CN0012,CN,tam,İnsan,CN:CN0012,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0012_f10.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760749.jpg,140,315,185,449,1.0
+CN0012_f11,CN0012,CN,tam,İnsan,CN:CN0012,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0012_f11.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760749.jpg,183,321,235,450,1.0
+CN0012_f12,CN0012,CN,tam,İnsan,CN:CN0012,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0012_f12.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760749.jpg,240,319,300,447,1.0
+CN0012_f13,CN0012,CN,tam,İnsan,CN:CN0012,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0012_f13.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760749.jpg,299,320,355,448,1.0
+CN0012_f14,CN0012,CN,tam,İnsan,CN:CN0012,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0012_f14.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760749.jpg,355,314,407,448,1.0
+CN0012_f15,CN0012,CN,tam,İnsan,CN:CN0012,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0012_f15.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760749.jpg,117,526,234,577,1.0
+CN0012_f16,CN0012,CN,tam,İnsan,CN:CN0012,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0012_f16.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760749.jpg,37,534,111,566,1.0
+CN0012_f17,CN0012,CN,tam,İnsan,CN:CN0012,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0012_f17.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760749.jpg,125,457,233,518,1.0
+CN0012_f18,CN0012,CN,tam,İnsan,CN:CN0012,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0012_f18.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760749.jpg,34,472,117,517,1.0
+CN0012_f19,CN0012,CN,tam,İnsan,CN:CN0012,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0012_f19.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760749.jpg,282,453,376,502,1.0
+CN0012_f20,CN0012,CN,tam,İnsan,CN:CN0012,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0012_f20.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760749.jpg,245,504,404,578,1.0
+KG0162_f1,KG0162,KG,tam,İnsan,KG:KG0162,False,Yöre/etnik tip,C:\kodlar\bayramHoca\siluet_data\maske\KG0162_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\vam_O1008776.jpg,240,43,645,1130,1.0
+NA0113_f1,NA0113,NA,tam,İnsan,NA:NA0113,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0113_f1.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_325347.jpg,109,34,272,580,1.0
+KG0117_f1,KG0117,KG,tam,İnsan,KG:KG0117,False,Beberuhi,C:\kodlar\bayramHoca\siluet_data\maske\KG0117_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\302270957_s0223.jpg,692,603,1749,2478,0.4837
+NA0054_f1,NA0054,NA,tam,"Diğer doğaüstü (cin, peri, dev)",NA:NA0054,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0054_f1.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_324693.jpg,204,71,404,521,1.0
+EG0477_f1,EG0477,EG,tam,"Diğer doğaüstü (cin, peri, dev)",EG:EG0477,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0477_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_550737.jpg,147,71,272,327,1.0
+EG0196_f1,EG0196,EG,tam,İnsan,EG:EG0196,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0196_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_545934.jpg,180,125,277,454,1.0
+EG0196_f2,EG0196,EG,tam,İnsan,EG:EG0196,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0196_f2.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_545934.jpg,295,123,394,456,1.0
+KG0075_f1,KG0075,KG,tam,İnsan,KG:KG0075,False,Bilinmiyor,C:\kodlar\bayramHoca\siluet_data\maske\KG0075_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0735.jpg,394,652,1067,1565,0.5303
+KG0075_f2,KG0075,KG,tam,İnsan,KG:KG0075,False,Bilinmiyor,C:\kodlar\bayramHoca\siluet_data\maske\KG0075_f2.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0735.jpg,1329,737,1844,1565,0.5303
+KG0075_f3,KG0075,KG,tam,İnsan,KG:KG0075,False,Bilinmiyor,C:\kodlar\bayramHoca\siluet_data\maske\KG0075_f3.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0735.jpg,2108,605,2679,1555,0.5303
+EG0577_f1,EG0577,EG,tam,İnsan,EG:EG0577,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0577_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_545378.jpg,241,273,342,437,1.0
+NA0002_f1,NA0002,NA,tam,"Diğer doğaüstü (cin, peri, dev)",NA:NA0002,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0002_f1.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_322487.jpg,44,35,420,591,1.0
+KG0074_f1,KG0074,KG,tam,İnsan,KG:KG0074,False,Bilinmiyor,C:\kodlar\bayramHoca\siluet_data\maske\KG0074_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0734.jpg,573,406,1460,2223,0.5096
+KG0074_f2,KG0074,KG,tam,İnsan,KG:KG0074,False,Bilinmiyor,C:\kodlar\bayramHoca\siluet_data\maske\KG0074_f2.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0734.jpg,1575,596,2339,2221,0.5096
+MA0071_f1,MA0071,MA,tam,İnsan,MA:MA0071,False,,C:\kodlar\bayramHoca\siluet_data\maske\MA0071_f1.png,C:\kodlar\bayramHoca\kontrol_data\MA_kahle\sayfalar\ia_cilt_derislam02berluoft_s186.jpg,356,968,860,1987,0.5857
+MA0071_f2,MA0071,MA,tam,İnsan,MA:MA0071,False,,C:\kodlar\bayramHoca\siluet_data\maske\MA0071_f2.png,C:\kodlar\bayramHoca\kontrol_data\MA_kahle\sayfalar\ia_cilt_derislam02berluoft_s186.jpg,1038,971,1449,1782,0.5857
+EG0583_f1,EG0583,EG,tam,İnsan,EG:EG0583,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0583_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_556778.jpg,128,174,301,482,1.0
+KG0008_f1,KG0008,KG,tam,İnsan,KG:KG0008,False,Yöre/etnik tip,C:\kodlar\bayramHoca\siluet_data\maske\KG0008_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\smb_48605.jpg,116,39,379,476,1.0
+EG0419_f1,EG0419,EG,tam,İnsan,EG:EG0419,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0419_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_552244.jpg,145,78,406,541,1.0
+KG0017_f1,KG0017,KG,tam,"Diğer doğaüstü (cin, peri, dev)",KG:KG0017,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0017_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\europeana_91619__SMVK_EM_objekt_4193859.jpg,89,90,395,750,1.0
+CN0027_f1,CN0027,CN,tam,İnsan,CN:CN0027,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0027_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_60990.jpg,40,5,429,583,1.0
+CN0023_f1,CN0023,CN,tam,İnsan,CN:CN0023,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0023_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761146.jpg,58,84,89,196,1.0
+CN0023_f2,CN0023,CN,tam,İnsan,CN:CN0023,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0023_f2.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761146.jpg,68,183,127,306,1.0
+CN0023_f3,CN0023,CN,tam,İnsan,CN:CN0023,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0023_f3.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761146.jpg,194,32,238,153,1.0
+CN0023_f4,CN0023,CN,tam,İnsan,CN:CN0023,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0023_f4.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761146.jpg,418,178,467,274,1.0
+NA0008_f1,NA0008,NA,tam,İnsan,NA:NA0008,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0008_f1.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_327364.jpg,169,241,351,465,1.0
+EG0121_f1,EG0121,EG,tam,İnsan,EG:EG0121,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0121_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_544364.jpg,99,428,158,576,1.0
+KG0092_f1,KG0092,KG,tam,İnsan,KG:KG0092,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0092_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0752.jpg,726,578,1448,2186,0.5096
+KG0092_f2,KG0092,KG,tam,İnsan,KG:KG0092,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0092_f2.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0752.jpg,1542,553,2064,2194,0.5096
+KG0057_f1,KG0057,KG,tam,İnsan,KG:KG0057,False,Tuzsuz Deli Bekir,C:\kodlar\bayramHoca\siluet_data\maske\KG0057_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0715.jpg,698,400,1365,2298,0.5096
+EG0019_f1,EG0019,EG,tam,İnsan,EG:EG0019,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0019_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_556808.jpg,337,372,1780,3552,0.4
+KG0068_f1,KG0068,KG,tam,İnsan,KG:KG0068,False,Yöre/etnik tip,C:\kodlar\bayramHoca\siluet_data\maske\KG0068_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0728.jpg,667,410,1367,2164,0.5096
+KG0068_f2,KG0068,KG,tam,İnsan,KG:KG0068,False,Yöre/etnik tip,C:\kodlar\bayramHoca\siluet_data\maske\KG0068_f2.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0728.jpg,1475,543,2194,2170,0.5096
+EG0160_f1,EG0160,EG,tam,İnsan,EG:EG0160,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0160_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_545873.jpg,1982,817,2967,2272,0.4
+NA0020_f1,NA0020,NA,tam,İnsan,NA:NA0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0020_f1.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_322623.jpg,134,58,237,340,1.0
+NA0020_f2,NA0020,NA,tam,İnsan,NA:NA0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0020_f2.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_322623.jpg,375,50,461,313,1.0
+CN0009_f1,CN0009,CN,tam,İnsan,CN:CN0009,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0009_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760762.jpg,38,79,70,196,1.0
+CN0009_f2,CN0009,CN,tam,İnsan,CN:CN0009,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0009_f2.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760762.jpg,64,28,111,131,1.0
+CN0009_f3,CN0009,CN,tam,İnsan,CN:CN0009,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0009_f3.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760762.jpg,147,29,188,127,1.0
+CN0009_f4,CN0009,CN,tam,İnsan,CN:CN0009,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0009_f4.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760762.jpg,179,27,220,154,1.0
+CN0009_f5,CN0009,CN,tam,İnsan,CN:CN0009,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0009_f5.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760762.jpg,303,30,354,131,1.0
+CN0009_f6,CN0009,CN,tam,İnsan,CN:CN0009,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0009_f6.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760762.jpg,47,183,108,312,1.0
+CN0009_f7,CN0009,CN,tam,İnsan,CN:CN0009,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0009_f7.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760762.jpg,501,314,550,406,1.0
+KG0042_f1,KG0042,KG,tam,İnsan,KG:KG0042,False,Bilinmiyor,C:\kodlar\bayramHoca\siluet_data\maske\KG0042_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0685.jpg,645,400,1450,2331,0.5096
+EG0179_f1,EG0179,EG,tam,İnsan,EG:EG0179,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0179_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_577369.jpg,56,313,182,553,1.0
+EG0179_f2,EG0179,EG,tam,İnsan,EG:EG0179,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0179_f2.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_577369.jpg,176,323,386,555,1.0
+EG0179_f3,EG0179,EG,tam,İnsan,EG:EG0179,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0179_f3.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_577369.jpg,35,47,137,266,1.0
+EG0179_f4,EG0179,EG,tam,İnsan,EG:EG0179,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0179_f4.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_577369.jpg,138,52,262,240,1.0
+EG0179_f5,EG0179,EG,tam,İnsan,EG:EG0179,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0179_f5.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_577369.jpg,514,52,599,293,1.0
+EG0179_f6,EG0179,EG,tam,İnsan,EG:EG0179,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0179_f6.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_577369.jpg,275,323,486,561,1.0
+EG0179_f7,EG0179,EG,tam,İnsan,EG:EG0179,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0179_f7.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_577369.jpg,366,321,574,561,1.0
+EG0408_f1,EG0408,EG,tam,İnsan,EG:EG0408,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0408_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_552237.jpg,47,276,149,571,1.0
+EG0408_f2,EG0408,EG,tam,İnsan,EG:EG0408,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0408_f2.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_552237.jpg,148,205,332,579,1.0
+EG0408_f3,EG0408,EG,tam,İnsan,EG:EG0408,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0408_f3.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_552237.jpg,263,216,323,308,1.0
+EG0408_f4,EG0408,EG,tam,İnsan,EG:EG0408,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0408_f4.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_552237.jpg,273,465,316,552,1.0
+EG0761_f1,EG0761,EG,tam,İnsan,EG:EG0761,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0761_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_544346.jpg,90,158,182,519,1.0
+EG0761_f2,EG0761,EG,tam,İnsan,EG:EG0761,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0761_f2.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_544346.jpg,174,150,349,520,1.0
+KG0132_f1,KG0132,KG,tam,İnsan,KG:KG0132,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0132_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\302270957_s0283.jpg,620,595,1075,1782,0.4837
+KG0132_f2,KG0132,KG,tam,İnsan,KG:KG0132,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0132_f2.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\302270957_s0283.jpg,1207,725,1660,1728,0.4837
+KG0132_f3,KG0132,KG,tam,İnsan,KG:KG0132,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0132_f3.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\302270957_s0283.jpg,1751,698,2123,1678,0.4837
+KG0132_f4,KG0132,KG,tam,İnsan,KG:KG0132,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0132_f4.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\302270957_s0283.jpg,2220,727,2729,1695,0.4837
+MA0072_f1,MA0072,MA,tam,İnsan,MA:MA0072,False,,C:\kodlar\bayramHoca\siluet_data\maske\MA0072_f1.png,C:\kodlar\bayramHoca\kontrol_data\MA_kahle\sayfalar\ia_cilt_derislam02berluoft_s187.jpg,816,956,1185,1780,0.5857
+MA0072_f2,MA0072,MA,tam,İnsan,MA:MA0072,False,,C:\kodlar\bayramHoca\siluet_data\maske\MA0072_f2.png,C:\kodlar\bayramHoca\kontrol_data\MA_kahle\sayfalar\ia_cilt_derislam02berluoft_s187.jpg,1145,934,1449,1760,0.5857
+KG0061_f1,KG0061,KG,tam,İnsan,KG:KG0061,False,Bilinmiyor,C:\kodlar\bayramHoca\siluet_data\maske\KG0061_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0721.jpg,200,390,1028,2266,0.5096
+KG0061_f2,KG0061,KG,tam,İnsan,KG:KG0061,False,Bilinmiyor,C:\kodlar\bayramHoca\siluet_data\maske\KG0061_f2.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0721.jpg,1116,451,1721,2247,0.5096
+MA0083_f1,MA0083,MA,tam,İnsan,MA:MA0083,False,,C:\kodlar\bayramHoca\siluet_data\maske\MA0083_f1.png,C:\kodlar\bayramHoca\kontrol_data\MA_kahle\sayfalar\ia_cilt_derislam02berluoft_s198.jpg,957,474,1220,1060,0.5857
+EG0436_f1,EG0436,EG,tam,İnsan,EG:EG0436,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0436_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_544273.jpg,118,141,286,525,1.0
+EG0221_f1,EG0221,EG,tam,İnsan,EG:EG0221,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0221_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_577371.jpg,68,87,239,548,1.0
+EG0221_f2,EG0221,EG,tam,İnsan,EG:EG0221,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0221_f2.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_577371.jpg,235,89,461,551,1.0
+IN0071_f1,IN0071,IN,tam,"Diğer doğaüstü (cin, peri, dev)",IN:IN0071,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0071_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN_tahmini\vam_O479293.jpg,83,74,746,1129,1.0
+CN0021_f1,CN0021,CN,tam,İnsan,CN:CN0021,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0021_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761141.jpg,93,38,141,154,1.0
+CN0021_f2,CN0021,CN,tam,İnsan,CN:CN0021,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0021_f2.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761141.jpg,145,38,194,152,1.0
+CN0021_f3,CN0021,CN,tam,İnsan,CN:CN0021,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0021_f3.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761141.jpg,211,38,257,150,1.0
+CN0021_f4,CN0021,CN,tam,İnsan,CN:CN0021,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0021_f4.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761141.jpg,249,30,296,149,1.0
+CN0021_f5,CN0021,CN,tam,İnsan,CN:CN0021,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0021_f5.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761141.jpg,299,31,390,151,1.0
+CN0021_f6,CN0021,CN,tam,İnsan,CN:CN0021,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0021_f6.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761141.jpg,381,32,438,151,1.0
+CN0021_f7,CN0021,CN,tam,İnsan,CN:CN0021,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0021_f7.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761141.jpg,443,31,484,156,1.0
+CN0021_f8,CN0021,CN,tam,İnsan,CN:CN0021,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0021_f8.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761141.jpg,484,31,515,158,1.0
+CN0021_f9,CN0021,CN,tam,İnsan,CN:CN0021,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0021_f9.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761141.jpg,513,31,545,146,1.0
+CN0021_f10,CN0021,CN,tam,İnsan,CN:CN0021,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0021_f10.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761141.jpg,136,155,197,260,1.0
+CN0021_f11,CN0021,CN,tam,İnsan,CN:CN0021,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0021_f11.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761141.jpg,211,143,243,274,1.0
+CN0021_f12,CN0021,CN,tam,İnsan,CN:CN0021,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0021_f12.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761141.jpg,241,144,275,273,1.0
+CN0021_f13,CN0021,CN,tam,İnsan,CN:CN0021,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0021_f13.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761141.jpg,269,144,316,272,1.0
+CN0021_f14,CN0021,CN,tam,İnsan,CN:CN0021,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0021_f14.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761141.jpg,325,150,380,273,1.0
+CN0021_f15,CN0021,CN,tam,İnsan,CN:CN0021,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0021_f15.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761141.jpg,324,279,388,394,1.0
+CN0021_f16,CN0021,CN,tam,İnsan,CN:CN0021,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0021_f16.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761141.jpg,252,280,328,396,1.0
+CN0021_f17,CN0021,CN,tam,İnsan,CN:CN0021,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0021_f17.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761141.jpg,210,281,252,387,1.0
+CN0021_f18,CN0021,CN,tam,İnsan,CN:CN0021,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0021_f18.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761141.jpg,118,296,151,366,1.0
+KG0156_f1,KG0156,KG,tam,İnsan,KG:KG0156,False,Yöre/etnik tip,C:\kodlar\bayramHoca\siluet_data\maske\KG0156_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\302271260_s0375.jpg,755,244,1668,2618,0.5239
+KG0076_f1,KG0076,KG,tam,İnsan,KG:KG0076,False,Bilinmiyor,C:\kodlar\bayramHoca\siluet_data\maske\KG0076_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0736.jpg,488,1097,1063,1962,0.5303
+KG0076_f2,KG0076,KG,tam,İnsan,KG:KG0076,False,Bilinmiyor,C:\kodlar\bayramHoca\siluet_data\maske\KG0076_f2.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0736.jpg,1231,1052,1834,1966,0.5303
+KG0076_f3,KG0076,KG,tam,İnsan,KG:KG0076,False,Bilinmiyor,C:\kodlar\bayramHoca\siluet_data\maske\KG0076_f3.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0736.jpg,2032,1022,2624,1966,0.5303
+KG0054_f1,KG0054,KG,tam,İnsan,KG:KG0054,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0054_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0709.jpg,655,357,1672,2290,0.5096
+EG0515_f1,EG0515,EG,tam,İnsan,EG:EG0515,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0515_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_543885.jpg,239,131,411,405,1.0
+NA0028_f1,NA0028,NA,tam,"Diğer doğaüstü (cin, peri, dev)",NA:NA0028,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0028_f1.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_322613.jpg,24,22,382,557,1.0
+NA0028_f2,NA0028,NA,tam,"Diğer doğaüstü (cin, peri, dev)",NA:NA0028,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0028_f2.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_322613.jpg,357,36,568,549,1.0
+NA0142_f1,NA0142,NA,tam,İnsan,NA:NA0142,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0142_f1.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_325871.jpg,269,118,417,474,1.0
+EG0041_f1,EG0041,EG,tam,"Diğer doğaüstü (cin, peri, dev)",EG:EG0041,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0041_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_551304.jpg,96,225,148,355,1.0
+EG0041_f2,EG0041,EG,tam,"Diğer doğaüstü (cin, peri, dev)",EG:EG0041,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0041_f2.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_551304.jpg,173,203,207,351,1.0
+EG0041_f3,EG0041,EG,tam,"Diğer doğaüstü (cin, peri, dev)",EG:EG0041,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0041_f3.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_551304.jpg,254,227,284,352,1.0
+EG0041_f4,EG0041,EG,tam,"Diğer doğaüstü (cin, peri, dev)",EG:EG0041,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0041_f4.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_551304.jpg,319,225,372,357,1.0
+KG0124_f1,KG0124,KG,tam,İnsan,KG:KG0124,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0124_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\302270957_s0251.jpg,516,1292,872,2158,0.4837
+KG0124_f2,KG0124,KG,tam,İnsan,KG:KG0124,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0124_f2.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\302270957_s0251.jpg,917,833,1350,2239,0.4837
+KG0124_f3,KG0124,KG,tam,İnsan,KG:KG0124,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0124_f3.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\302270957_s0251.jpg,1350,1294,1852,2214,0.4837
+KG0130_f1,KG0130,KG,tam,İnsan,KG:KG0130,False,Bilinmiyor,C:\kodlar\bayramHoca\siluet_data\maske\KG0130_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\302270957_s0275.jpg,554,616,1031,1662,0.4837
+KG0130_f2,KG0130,KG,tam,İnsan,KG:KG0130,False,Bilinmiyor,C:\kodlar\bayramHoca\siluet_data\maske\KG0130_f2.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\302270957_s0275.jpg,1403,707,1869,1674,0.4837
+KG0130_f3,KG0130,KG,tam,İnsan,KG:KG0130,False,Bilinmiyor,C:\kodlar\bayramHoca\siluet_data\maske\KG0130_f3.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\302270957_s0275.jpg,2187,744,2642,1664,0.4837
+EG0851_f1,EG0851,EG,tam,İnsan,EG:EG0851,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0851_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_561157.jpg,40,259,156,572,1.0
+EG0851_f2,EG0851,EG,tam,İnsan,EG:EG0851,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0851_f2.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_561157.jpg,170,257,292,575,1.0
+EG0851_f3,EG0851,EG,tam,İnsan,EG:EG0851,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0851_f3.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_561157.jpg,300,260,409,578,1.0
+NA0003_f1,NA0003,NA,tam,"Diğer doğaüstü (cin, peri, dev)",NA:NA0003,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0003_f1.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_322488.jpg,186,51,403,574,1.0
+EG0457_f1,EG0457,EG,tam,İnsan,EG:EG0457,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0457_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_554785.jpg,182,255,232,441,1.0
+EG0457_f2,EG0457,EG,tam,İnsan,EG:EG0457,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0457_f2.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_554785.jpg,236,249,283,442,1.0
+EG0457_f3,EG0457,EG,tam,İnsan,EG:EG0457,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0457_f3.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_554785.jpg,302,246,360,443,1.0
+EG0457_f4,EG0457,EG,tam,İnsan,EG:EG0457,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0457_f4.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_554785.jpg,372,245,446,442,1.0
+KG0046_f1,KG0046,KG,tam,İnsan,KG:KG0046,False,Zenne,C:\kodlar\bayramHoca\siluet_data\maske\KG0046_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0693.jpg,414,363,1711,2278,0.5096
+KG0164_f1,KG0164,KG,tam,İnsan,KG:KG0164,False,Yöre/etnik tip,C:\kodlar\bayramHoca\siluet_data\maske\KG0164_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\vam_O1008779.jpg,265,145,647,1101,1.0
+CN0014_f1,CN0014,CN,tam,İnsan,CN:CN0014,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0014_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760751.jpg,38,192,98,306,1.0
+CN0014_f2,CN0014,CN,tam,İnsan,CN:CN0014,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0014_f2.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760751.jpg,99,180,165,305,1.0
+CN0014_f3,CN0014,CN,tam,İnsan,CN:CN0014,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0014_f3.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760751.jpg,290,181,347,305,1.0
+CN0014_f4,CN0014,CN,tam,İnsan,CN:CN0014,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0014_f4.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760751.jpg,346,174,397,304,1.0
+CN0014_f5,CN0014,CN,tam,İnsan,CN:CN0014,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0014_f5.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760751.jpg,176,179,267,305,1.0
+CN0014_f6,CN0014,CN,tam,İnsan,CN:CN0014,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0014_f6.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760751.jpg,59,88,97,202,1.0
+CN0014_f7,CN0014,CN,tam,İnsan,CN:CN0014,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0014_f7.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760751.jpg,100,40,171,167,1.0
+CN0014_f8,CN0014,CN,tam,İnsan,CN:CN0014,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0014_f8.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760751.jpg,176,42,265,175,1.0
+CN0014_f9,CN0014,CN,tam,İnsan,CN:CN0014,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0014_f9.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760751.jpg,278,55,335,179,1.0
+CN0014_f10,CN0014,CN,tam,İnsan,CN:CN0014,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0014_f10.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760751.jpg,344,77,372,167,1.0
+CN0014_f11,CN0014,CN,tam,İnsan,CN:CN0014,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0014_f11.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760751.jpg,375,42,419,137,1.0
+CN0014_f12,CN0014,CN,tam,İnsan,CN:CN0014,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0014_f12.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760751.jpg,37,318,74,439,1.0
+CN0014_f13,CN0014,CN,tam,İnsan,CN:CN0014,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0014_f13.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760751.jpg,79,322,128,448,1.0
+CN0014_f14,CN0014,CN,tam,İnsan,CN:CN0014,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0014_f14.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760751.jpg,232,321,287,451,1.0
+CN0014_f15,CN0014,CN,tam,İnsan,CN:CN0014,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0014_f15.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760751.jpg,287,322,338,451,1.0
+CN0014_f16,CN0014,CN,tam,İnsan,CN:CN0014,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0014_f16.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760751.jpg,371,318,417,449,1.0
+CN0014_f17,CN0014,CN,tam,İnsan,CN:CN0014,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0014_f17.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760751.jpg,293,460,357,586,1.0
+CN0014_f18,CN0014,CN,tam,İnsan,CN:CN0014,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0014_f18.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760751.jpg,358,453,416,585,1.0
+CN0014_f19,CN0014,CN,tam,İnsan,CN:CN0014,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0014_f19.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760751.jpg,236,453,293,586,1.0
+CN0014_f20,CN0014,CN,tam,İnsan,CN:CN0014,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0014_f20.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760751.jpg,153,463,219,585,1.0
+CN0014_f21,CN0014,CN,tam,İnsan,CN:CN0014,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0014_f21.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760751.jpg,49,460,120,580,1.0
+CN0018_f1,CN0018,CN,tam,İnsan,CN:CN0018,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0018_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760758.jpg,44,44,94,180,1.0
+CN0018_f2,CN0018,CN,tam,İnsan,CN:CN0018,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0018_f2.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760758.jpg,91,45,159,180,1.0
+CN0018_f3,CN0018,CN,tam,İnsan,CN:CN0018,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0018_f3.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760758.jpg,153,47,214,182,1.0
+CN0018_f4,CN0018,CN,tam,İnsan,CN:CN0018,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0018_f4.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760758.jpg,215,49,285,183,1.0
+CN0018_f5,CN0018,CN,tam,İnsan,CN:CN0018,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0018_f5.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760758.jpg,304,55,358,182,1.0
+CN0018_f6,CN0018,CN,tam,İnsan,CN:CN0018,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0018_f6.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760758.jpg,349,47,410,184,1.0
+CN0018_f7,CN0018,CN,tam,İnsan,CN:CN0018,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0018_f7.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760758.jpg,347,202,410,322,1.0
+CN0018_f8,CN0018,CN,tam,İnsan,CN:CN0018,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0018_f8.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760758.jpg,302,191,359,321,1.0
+CN0018_f9,CN0018,CN,tam,İnsan,CN:CN0018,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0018_f9.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760758.jpg,244,193,303,323,1.0
+CN0018_f10,CN0018,CN,tam,İnsan,CN:CN0018,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0018_f10.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760758.jpg,188,193,245,322,1.0
+CN0018_f11,CN0018,CN,tam,İnsan,CN:CN0018,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0018_f11.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760758.jpg,101,192,167,322,1.0
+CN0018_f12,CN0018,CN,tam,İnsan,CN:CN0018,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0018_f12.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760758.jpg,40,204,103,321,1.0
+CN0018_f13,CN0018,CN,tam,İnsan,CN:CN0018,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0018_f13.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760758.jpg,41,326,112,444,1.0
+CN0018_f14,CN0018,CN,tam,İnsan,CN:CN0018,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0018_f14.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760758.jpg,112,327,166,443,1.0
+CN0018_f15,CN0018,CN,tam,İnsan,CN:CN0018,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0018_f15.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760758.jpg,171,328,225,439,1.0
+CN0018_f16,CN0018,CN,tam,İnsan,CN:CN0018,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0018_f16.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760758.jpg,246,328,297,464,1.0
+CN0018_f17,CN0018,CN,tam,İnsan,CN:CN0018,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0018_f17.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760758.jpg,299,334,356,461,1.0
+CN0018_f18,CN0018,CN,tam,İnsan,CN:CN0018,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0018_f18.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760758.jpg,361,330,407,460,1.0
+CN0018_f19,CN0018,CN,tam,İnsan,CN:CN0018,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0018_f19.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760758.jpg,358,465,409,590,1.0
+CN0018_f20,CN0018,CN,tam,İnsan,CN:CN0018,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0018_f20.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760758.jpg,305,484,365,590,1.0
+CN0018_f21,CN0018,CN,tam,İnsan,CN:CN0018,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0018_f21.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760758.jpg,229,338,285,590,1.0
+CN0018_f22,CN0018,CN,tam,İnsan,CN:CN0018,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0018_f22.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760758.jpg,174,457,225,588,1.0
+CN0018_f23,CN0018,CN,tam,İnsan,CN:CN0018,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0018_f23.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760758.jpg,43,448,113,594,1.0
+CN0018_f24,CN0018,CN,tam,İnsan,CN:CN0018,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0018_f24.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760758.jpg,113,451,176,587,1.0
+NA0004_f1,NA0004,NA,tam,"Diğer doğaüstü (cin, peri, dev)",NA:NA0004,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0004_f1.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_322489.jpg,33,38,437,579,1.0
+CN0026_f1,CN0026,CN,tam,İnsan,CN:CN0026,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0026_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_60989.jpg,16,14,436,611,1.0
+EG0940_f1,EG0940,EG,tam,İnsan,EG:EG0940,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0940_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_577372.jpg,359,120,569,474,1.0
+EG0874_f1,EG0874,EG,tam,İnsan,EG:EG0874,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0874_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_556552.jpg,220,201,299,388,1.0
+KG0077_f1,KG0077,KG,tam,İnsan,KG:KG0077,False,Bilinmiyor,C:\kodlar\bayramHoca\siluet_data\maske\KG0077_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0737.jpg,618,467,1318,1531,0.5303
+KG0077_f2,KG0077,KG,tam,İnsan,KG:KG0077,False,Bilinmiyor,C:\kodlar\bayramHoca\siluet_data\maske\KG0077_f2.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0737.jpg,1512,686,2106,1529,0.5303
+CN0047_f1,CN0047,CN,tam,İnsan,CN:CN0047,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0047_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_73269.jpg,64,15,302,607,1.0
+EG1005_f1,EG1005,EG,tam,İnsan,EG:EG1005,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG1005_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_568273.jpg,162,92,273,333,1.0
+KG0153_f1,KG0153,KG,tam,İnsan,KG:KG0153,False,Karagöz,C:\kodlar\bayramHoca\siluet_data\maske\KG0153_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\302271260_s0397.jpg,986,597,1620,2021,0.5239
+KG0159_f1,KG0159,KG,tam,İnsan,KG:KG0159,False,Tuzsuz Deli Bekir,C:\kodlar\bayramHoca\siluet_data\maske\KG0159_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\vam_O158879.jpg,148,54,673,1126,1.0
+KG0045_f1,KG0045,KG,tam,İnsan,KG:KG0045,False,Tiryaki,C:\kodlar\bayramHoca\siluet_data\maske\KG0045_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0691.jpg,592,308,1391,2421,0.5096
+EG0437_f1,EG0437,EG,tam,İnsan,EG:EG0437,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0437_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_554786.jpg,190,194,279,384,1.0
+EG0437_f2,EG0437,EG,tam,İnsan,EG:EG0437,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0437_f2.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_554786.jpg,284,197,350,381,1.0
+NA0029_f1,NA0029,NA,tam,"Diğer doğaüstü (cin, peri, dev)",NA:NA0029,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0029_f1.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_322614.jpg,44,35,411,590,1.0
+NA0005_f1,NA0005,NA,tam,"Diğer doğaüstü (cin, peri, dev)",NA:NA0005,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0005_f1.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_322490.jpg,21,21,470,579,1.0
+EG0598_f1,EG0598,EG,tam,İnsan,EG:EG0598,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0598_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_555861.jpg,91,135,147,284,1.0
+KG0052_f1,KG0052,KG,tam,İnsan,KG:KG0052,False,Karagöz,C:\kodlar\bayramHoca\siluet_data\maske\KG0052_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0705.jpg,510,363,1428,2294,0.5096
+IN0074_f1,IN0074,IN,tam,"Diğer doğaüstü (cin, peri, dev)",IN:IN0074,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0074_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN_tahmini\vam_O479291.jpg,68,55,574,1048,1.0
+CN0016_f1,CN0016,CN,tam,İnsan,CN:CN0016,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0016_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760755.jpg,32,282,90,408,1.0
+CN0016_f2,CN0016,CN,tam,İnsan,CN:CN0016,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0016_f2.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760755.jpg,102,281,146,408,1.0
+CN0016_f3,CN0016,CN,tam,İnsan,CN:CN0016,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0016_f3.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760755.jpg,31,148,80,280,1.0
+CN0016_f4,CN0016,CN,tam,İnsan,CN:CN0016,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0016_f4.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760755.jpg,63,131,113,280,1.0
+CN0016_f5,CN0016,CN,tam,İnsan,CN:CN0016,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0016_f5.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760755.jpg,193,26,263,143,1.0
+CN0016_f6,CN0016,CN,tam,İnsan,CN:CN0016,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0016_f6.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760755.jpg,255,25,297,145,1.0
+CN0016_f7,CN0016,CN,tam,İnsan,CN:CN0016,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0016_f7.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760755.jpg,305,32,343,152,1.0
+CN0016_f8,CN0016,CN,tam,İnsan,CN:CN0016,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0016_f8.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760755.jpg,338,32,389,151,1.0
+CN0016_f9,CN0016,CN,tam,İnsan,CN:CN0016,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0016_f9.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760755.jpg,458,167,509,265,1.0
+EG0033_f1,EG0033,EG,tam,"Diğer doğaüstü (cin, peri, dev)",EG:EG0033,False,,C:\kodlar\bayramHoca\siluet_data\maske\EG0033_f1.png,C:\kodlar\bayramHoca\kontrol_data\EG\met_546260.jpg,109,151,342,471,1.0
+NA0025_f1,NA0025,NA,tam,"Diğer doğaüstü (cin, peri, dev)",NA:NA0025,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0025_f1.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_322610.jpg,152,340,298,580,1.0
+NA0025_f2,NA0025,NA,tam,"Diğer doğaüstü (cin, peri, dev)",NA:NA0025,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0025_f2.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_322610.jpg,405,342,543,591,1.0
+KG0090_f1,KG0090,KG,tam,İnsan,KG:KG0090,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0090_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0750.jpg,812,392,1434,2123,0.5096
+KG0090_f2,KG0090,KG,tam,İnsan,KG:KG0090,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0090_f2.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0750.jpg,1583,531,2084,2115,0.5096
+KG0102_f1,KG0102,KG,tam,İnsan,KG:KG0102,False,Yöre/etnik tip,C:\kodlar\bayramHoca\siluet_data\maske\KG0102_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0762.jpg,690,374,1397,2121,0.5096
+KG0102_f2,KG0102,KG,tam,İnsan,KG:KG0102,False,Yöre/etnik tip,C:\kodlar\bayramHoca\siluet_data\maske\KG0102_f2.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0762.jpg,1481,494,2080,2123,0.5096
+CN0001_f1,CN0001,CN,tam,İnsan,CN:CN0001,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0001_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\smb_49788.jpg,26,33,482,699,1.0
+CN0006_f1,CN0006,CN,tam,İnsan,CN:CN0006,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0006_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760748.jpg,33,191,99,305,1.0
+CN0006_f2,CN0006,CN,tam,İnsan,CN:CN0006,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0006_f2.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760748.jpg,88,182,153,303,1.0
+CN0006_f3,CN0006,CN,tam,İnsan,CN:CN0006,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0006_f3.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760748.jpg,222,184,272,306,1.0
+CN0006_f4,CN0006,CN,tam,İnsan,CN:CN0006,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0006_f4.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760748.jpg,279,180,342,304,1.0
+CN0006_f5,CN0006,CN,tam,İnsan,CN:CN0006,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0006_f5.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760748.jpg,360,180,405,313,1.0
+CN0006_f6,CN0006,CN,tam,İnsan,CN:CN0006,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0006_f6.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760748.jpg,325,51,399,176,1.0
+CN0006_f7,CN0006,CN,tam,İnsan,CN:CN0006,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0006_f7.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760748.jpg,285,46,333,170,1.0
+CN0006_f8,CN0006,CN,tam,İnsan,CN:CN0006,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0006_f8.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760748.jpg,218,48,283,177,1.0
+CN0006_f9,CN0006,CN,tam,İnsan,CN:CN0006,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0006_f9.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760748.jpg,171,43,215,124,1.0
+CN0006_f10,CN0006,CN,tam,İnsan,CN:CN0006,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0006_f10.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760748.jpg,96,50,148,176,1.0
+CN0006_f11,CN0006,CN,tam,İnsan,CN:CN0006,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0006_f11.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760748.jpg,41,44,88,174,1.0
+CN0006_f12,CN0006,CN,tam,İnsan,CN:CN0006,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0006_f12.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760748.jpg,333,324,384,437,1.0
+CN0006_f13,CN0006,CN,tam,İnsan,CN:CN0006,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0006_f13.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760748.jpg,339,460,380,581,1.0
+CN0006_f14,CN0006,CN,tam,İnsan,CN:CN0006,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0006_f14.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760748.jpg,232,437,313,583,1.0
+CN0006_f15,CN0006,CN,tam,İnsan,CN:CN0006,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0006_f15.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760748.jpg,181,456,230,580,1.0
+CN0006_f16,CN0006,CN,tam,İnsan,CN:CN0006,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0006_f16.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760748.jpg,109,470,153,584,1.0
+CN0006_f17,CN0006,CN,tam,İnsan,CN:CN0006,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0006_f17.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760748.jpg,56,454,102,582,1.0
+CN0006_f18,CN0006,CN,tam,İnsan,CN:CN0006,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0006_f18.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760748.jpg,35,323,104,448,1.0
+CN0006_f19,CN0006,CN,tam,İnsan,CN:CN0006,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0006_f19.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760748.jpg,99,335,161,471,1.0
+KG0031_f1,KG0031,KG,tam,İnsan,KG:KG0031,False,Karagöz,C:\kodlar\bayramHoca\siluet_data\maske\KG0031_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\europeana_91608__SMVK_VKM_objekt_36672.jpg,29,191,363,771,1.0
+KG0058_f1,KG0058,KG,tam,İnsan,KG:KG0058,False,Yöre/etnik tip,C:\kodlar\bayramHoca\siluet_data\maske\KG0058_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0717.jpg,1185,973,1526,1471,0.5096
+KG0058_f2,KG0058,KG,tam,İnsan,KG:KG0058,False,Yöre/etnik tip,C:\kodlar\bayramHoca\siluet_data\maske\KG0058_f2.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0717.jpg,455,1509,890,2233,0.5096
+KG0058_f3,KG0058,KG,tam,İnsan,KG:KG0058,False,Yöre/etnik tip,C:\kodlar\bayramHoca\siluet_data\maske\KG0058_f3.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0717.jpg,775,372,1438,2296,0.5096
+KG0004_f1,KG0004,KG,tam,İnsan,KG:KG0004,False,Hacivat,C:\kodlar\bayramHoca\siluet_data\maske\KG0004_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\smb_48662.jpg,169,29,326,472,1.0
+CN0022_f1,CN0022,CN,tam,İnsan,CN:CN0022,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0022_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761144.jpg,54,42,115,151,1.0
+CN0022_f2,CN0022,CN,tam,İnsan,CN:CN0022,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0022_f2.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761144.jpg,119,41,173,149,1.0
+CN0022_f3,CN0022,CN,tam,İnsan,CN:CN0022,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0022_f3.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761144.jpg,173,25,221,154,1.0
+CN0022_f4,CN0022,CN,tam,İnsan,CN:CN0022,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0022_f4.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761144.jpg,222,19,264,149,1.0
+CN0022_f5,CN0022,CN,tam,İnsan,CN:CN0022,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0022_f5.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761144.jpg,287,37,331,142,1.0
+CN0022_f6,CN0022,CN,tam,İnsan,CN:CN0022,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0022_f6.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761144.jpg,364,32,415,143,1.0
+CN0022_f7,CN0022,CN,tam,İnsan,CN:CN0022,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0022_f7.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761144.jpg,418,26,479,141,1.0
+CN0022_f8,CN0022,CN,tam,İnsan,CN:CN0022,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0022_f8.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761144.jpg,116,152,138,205,1.0
+CN0022_f9,CN0022,CN,tam,İnsan,CN:CN0022,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0022_f9.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761144.jpg,291,238,337,364,1.0
+CN0022_f10,CN0022,CN,tam,İnsan,CN:CN0022,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0022_f10.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_761144.jpg,170,220,211,353,1.0
+KG0070_f1,KG0070,KG,tam,İnsan,KG:KG0070,False,Zenne,C:\kodlar\bayramHoca\siluet_data\maske\KG0070_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0730.jpg,504,663,1562,2184,0.5096
+KG0070_f2,KG0070,KG,tam,İnsan,KG:KG0070,False,Zenne,C:\kodlar\bayramHoca\siluet_data\maske\KG0070_f2.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0730.jpg,1568,366,2237,2184,0.5096
+NA0006_f1,NA0006,NA,tam,"Diğer doğaüstü (cin, peri, dev)",NA:NA0006,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0006_f1.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_322491.jpg,18,19,269,590,1.0
+KG0047_f1,KG0047,KG,tam,İnsan,KG:KG0047,False,Hacivat,C:\kodlar\bayramHoca\siluet_data\maske\KG0047_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0695.jpg,700,404,1308,2331,0.5096
+KG0055_f1,KG0055,KG,tam,İnsan,KG:KG0055,False,Bilinmiyor,C:\kodlar\bayramHoca\siluet_data\maske\KG0055_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0711.jpg,323,706,800,1958,0.5096
+KG0055_f2,KG0055,KG,tam,İnsan,KG:KG0055,False,Bilinmiyor,C:\kodlar\bayramHoca\siluet_data\maske\KG0055_f2.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0711.jpg,1348,679,1721,1907,0.5096
+IN0044_f1,IN0044,IN,tam,"Diğer doğaüstü (cin, peri, dev)",IN:IN0044,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0044_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN\vam_O479104.jpg,50,14,816,1176,1.0
+MA0028_f1,MA0028,MA,tam,İnsan,MA:MA0028,False,,C:\kodlar\bayramHoca\siluet_data\maske\MA0028_f1.png,C:\kodlar\bayramHoca\kontrol_data\MA_kahle\sayfalar\ia_cilt_derislam01berluoft_s310.jpg,1125,510,1436,1382,0.5952
+KG0149_f1,KG0149,KG,tam,İnsan,KG:KG0149,False,Bilinmiyor,C:\kodlar\bayramHoca\siluet_data\maske\KG0149_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\302271260_s0395.jpg,528,440,1208,2202,0.5239
+KG0005_f1,KG0005,KG,tam,İnsan,KG:KG0005,False,Yöre/etnik tip,C:\kodlar\bayramHoca\siluet_data\maske\KG0005_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\smb_48707.jpg,161,21,321,473,1.0
+CN0013_f1,CN0013,CN,tam,İnsan,CN:CN0013,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0013_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760750.jpg,146,42,216,172,1.0
+CN0013_f2,CN0013,CN,tam,İnsan,CN:CN0013,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0013_f2.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760750.jpg,210,41,284,172,1.0
+CN0013_f3,CN0013,CN,tam,İnsan,CN:CN0013,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0013_f3.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760750.jpg,353,173,404,304,1.0
+CN0013_f4,CN0013,CN,tam,İnsan,CN:CN0013,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0013_f4.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760750.jpg,286,182,342,303,1.0
+CN0013_f5,CN0013,CN,tam,İnsan,CN:CN0013,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0013_f5.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760750.jpg,236,175,283,303,1.0
+CN0013_f6,CN0013,CN,tam,İnsan,CN:CN0013,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0013_f6.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760750.jpg,82,182,142,304,1.0
+CN0013_f7,CN0013,CN,tam,İnsan,CN:CN0013,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0013_f7.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760750.jpg,33,176,77,305,1.0
+CN0013_f8,CN0013,CN,tam,İnsan,CN:CN0013,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0013_f8.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760750.jpg,80,324,133,447,1.0
+CN0013_f9,CN0013,CN,tam,İnsan,CN:CN0013,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0013_f9.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760750.jpg,34,316,82,450,1.0
+CN0013_f10,CN0013,CN,tam,İnsan,CN:CN0013,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0013_f10.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760750.jpg,138,316,183,450,1.0
+CN0013_f11,CN0013,CN,tam,İnsan,CN:CN0013,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0013_f11.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760750.jpg,181,322,233,451,1.0
+CN0013_f12,CN0013,CN,tam,İnsan,CN:CN0013,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0013_f12.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760750.jpg,238,319,297,447,1.0
+CN0013_f13,CN0013,CN,tam,İnsan,CN:CN0013,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0013_f13.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760750.jpg,297,321,353,449,1.0
+CN0013_f14,CN0013,CN,tam,İnsan,CN:CN0013,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0013_f14.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760750.jpg,353,315,405,449,1.0
+CN0013_f15,CN0013,CN,tam,İnsan,CN:CN0013,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0013_f15.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760750.jpg,116,527,232,577,1.0
+CN0013_f16,CN0013,CN,tam,İnsan,CN:CN0013,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0013_f16.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760750.jpg,249,525,401,578,1.0
+CN0013_f17,CN0013,CN,tam,İnsan,CN:CN0013,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0013_f17.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760750.jpg,241,453,374,503,1.0
+CN0013_f18,CN0013,CN,tam,İnsan,CN:CN0013,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0013_f18.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760750.jpg,123,458,232,518,1.0
+CN0013_f19,CN0013,CN,tam,İnsan,CN:CN0013,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0013_f19.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760750.jpg,35,535,109,567,1.0
+CN0013_f20,CN0013,CN,tam,İnsan,CN:CN0013,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0013_f20.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760750.jpg,33,473,115,518,1.0
+CN0003_f1,CN0003,CN,tam,İnsan,CN:CN0003,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0003_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\smb_49689.jpg,75,95,439,909,1.0
+NA0073_f1,NA0073,NA,tam,İnsan,NA:NA0073,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0073_f1.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_324737.jpg,126,64,340,555,1.0
+KG0166_f1,KG0166,KG,tam,İnsan,KG:KG0166,False,Bilinmiyor,C:\kodlar\bayramHoca\siluet_data\maske\KG0166_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\vam_O735393.jpg,65,61,712,1091,1.0
+NA0011_f1,NA0011,NA,tam,"Diğer doğaüstü (cin, peri, dev)",NA:NA0011,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0011_f1.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_322593.jpg,125,45,399,573,1.0
+NA0036_f1,NA0036,NA,tam,"Diğer doğaüstü (cin, peri, dev)",NA:NA0036,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0036_f1.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_324163.jpg,83,54,387,580,1.0
+KG0001_f1,KG0001,KG,tam,İnsan,KG:KG0001,False,Karagöz,C:\kodlar\bayramHoca\siluet_data\maske\KG0001_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\europeana_2064108__Museu_ProvidedCHO_Ethnologisches_Museum__Staatliche_Museen_zu_Berlin_DE.jpg,106,17,296,373,1.0
+MA0042_f1,MA0042,MA,tam,İnsan,MA:MA0042,False,,C:\kodlar\bayramHoca\siluet_data\maske\MA0042_f1.png,C:\kodlar\bayramHoca\kontrol_data\MA_kahle\sayfalar\ia_cilt_derislam01berluoft_s324.jpg,236,813,601,1874,0.5952
+MA0042_f2,MA0042,MA,tam,İnsan,MA:MA0042,False,,C:\kodlar\bayramHoca\siluet_data\maske\MA0042_f2.png,C:\kodlar\bayramHoca\kontrol_data\MA_kahle\sayfalar\ia_cilt_derislam01berluoft_s324.jpg,900,614,1559,1881,0.5952
+IN0045_f1,IN0045,IN,tam,"Diğer doğaüstü (cin, peri, dev)",IN:IN0045,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0045_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN\vam_O479103.jpg,60,19,779,930,1.0
+KG0120_f1,KG0120,KG,tam,İnsan,KG:KG0120,False,Bilinmiyor,C:\kodlar\bayramHoca\siluet_data\maske\KG0120_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\302270957_s0235.jpg,822,471,1565,2702,0.4837
+KG0014_f1,KG0014,KG,tam,İnsan,KG:KG0014,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0014_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\europeana_2064114__item_RCPZXQL3VQL7KGVCQGSVHTZVORXEZOA6.jpg,297,205,520,673,0.8
+KG0014_f2,KG0014,KG,tam,İnsan,KG:KG0014,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0014_f2.png,C:\kodlar\bayramHoca\kontrol_data\KG\europeana_2064114__item_RCPZXQL3VQL7KGVCQGSVHTZVORXEZOA6.jpg,625,217,777,678,0.8
+KG0014_f3,KG0014,KG,tam,İnsan,KG:KG0014,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0014_f3.png,C:\kodlar\bayramHoca\kontrol_data\KG\europeana_2064114__item_RCPZXQL3VQL7KGVCQGSVHTZVORXEZOA6.jpg,713,756,933,1138,0.8
+KG0014_f4,KG0014,KG,tam,İnsan,KG:KG0014,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0014_f4.png,C:\kodlar\bayramHoca\kontrol_data\KG\europeana_2064114__item_RCPZXQL3VQL7KGVCQGSVHTZVORXEZOA6.jpg,508,796,657,1136,0.8
+KG0014_f5,KG0014,KG,tam,İnsan,KG:KG0014,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0014_f5.png,C:\kodlar\bayramHoca\kontrol_data\KG\europeana_2064114__item_RCPZXQL3VQL7KGVCQGSVHTZVORXEZOA6.jpg,228,801,330,1001,0.8
+KG0014_f6,KG0014,KG,tam,İnsan,KG:KG0014,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0014_f6.png,C:\kodlar\bayramHoca\kontrol_data\KG\europeana_2064114__item_RCPZXQL3VQL7KGVCQGSVHTZVORXEZOA6.jpg,236,1228,420,1577,0.8
+KG0014_f7,KG0014,KG,tam,İnsan,KG:KG0014,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0014_f7.png,C:\kodlar\bayramHoca\kontrol_data\KG\europeana_2064114__item_RCPZXQL3VQL7KGVCQGSVHTZVORXEZOA6.jpg,707,1195,887,1563,0.8
+KG0021_f1,KG0021,KG,tam,İnsan,KG:KG0021,False,Yöre/etnik tip,C:\kodlar\bayramHoca\siluet_data\maske\KG0021_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\europeana_91619__SMVK_EM_objekt_4193852.jpg,39,9,489,755,1.0
+KG0113_f1,KG0113,KG,tam,İnsan,KG:KG0113,False,Hacivat,C:\kodlar\bayramHoca\siluet_data\maske\KG0113_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\302270957_s0207.jpg,870,430,1668,2656,0.4837
+CN0033_f1,CN0033,CN,tam,İnsan,CN:CN0033,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0033_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_73281.jpg,0,5,258,568,1.0
+CN0033_f2,CN0033,CN,tam,İnsan,CN:CN0033,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0033_f2.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_73281.jpg,229,21,467,599,1.0
+KG0013_f1,KG0013,KG,tam,İnsan,KG:KG0013,False,Hacivat,C:\kodlar\bayramHoca\siluet_data\maske\KG0013_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\europeana_2064114__item_PSKPOUZU3SKQNDQZT5FHX4F4H3MQXNY6.jpg,80,65,530,1099,1.0
+KG0114_f1,KG0114,KG,tam,İnsan,KG:KG0114,False,Hacivat,C:\kodlar\bayramHoca\siluet_data\maske\KG0114_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\302270957_s0211.jpg,479,415,1629,2660,0.4837
+MA0073_f1,MA0073,MA,tam,İnsan,MA:MA0073,False,,C:\kodlar\bayramHoca\siluet_data\maske\MA0073_f1.png,C:\kodlar\bayramHoca\kontrol_data\MA_kahle\sayfalar\ia_cilt_derislam02berluoft_s188.jpg,1191,1490,1557,2388,0.5857
+MA0073_f2,MA0073,MA,tam,İnsan,MA:MA0073,False,,C:\kodlar\bayramHoca\siluet_data\maske\MA0073_f2.png,C:\kodlar\bayramHoca\kontrol_data\MA_kahle\sayfalar\ia_cilt_derislam02berluoft_s188.jpg,249,531,585,1219,0.5857
+MA0073_f3,MA0073,MA,tam,İnsan,MA:MA0073,False,,C:\kodlar\bayramHoca\siluet_data\maske\MA0073_f3.png,C:\kodlar\bayramHoca\kontrol_data\MA_kahle\sayfalar\ia_cilt_derislam02berluoft_s188.jpg,611,490,874,1191,0.5857
+KG0072_f1,KG0072,KG,tam,İnsan,KG:KG0072,False,Yöre/etnik tip,C:\kodlar\bayramHoca\siluet_data\maske\KG0072_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0732.jpg,979,264,1405,1499,0.5096
+CN0040_f1,CN0040,CN,tam,İnsan,CN:CN0040,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0040_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_73287.jpg,0,19,284,607,1.0
+CN0040_f2,CN0040,CN,tam,İnsan,CN:CN0040,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0040_f2.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_73287.jpg,214,4,483,569,1.0
+KG0051_f1,KG0051,KG,tam,İnsan,KG:KG0051,False,Hacivat,C:\kodlar\bayramHoca\siluet_data\maske\KG0051_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0703.jpg,706,378,1389,2303,0.5096
+NA0001_f1,NA0001,NA,tam,"Diğer doğaüstü (cin, peri, dev)",NA:NA0001,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0001_f1.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_322486.jpg,45,22,458,579,1.0
+CN0011_f1,CN0011,CN,tam,İnsan,CN:CN0011,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0011_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760766.jpg,158,91,215,217,1.0
+CN0011_f2,CN0011,CN,tam,İnsan,CN:CN0011,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0011_f2.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760766.jpg,232,89,280,207,1.0
+CN0011_f3,CN0011,CN,tam,İnsan,CN:CN0011,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0011_f3.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760766.jpg,264,327,331,448,1.0
+CN0011_f4,CN0011,CN,tam,İnsan,CN:CN0011,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0011_f4.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760766.jpg,347,328,407,448,1.0
+CN0011_f5,CN0011,CN,tam,İnsan,CN:CN0011,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0011_f5.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760766.jpg,37,324,87,467,1.0
+CN0011_f6,CN0011,CN,tam,İnsan,CN:CN0011,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0011_f6.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760766.jpg,81,324,129,465,1.0
+CN0011_f7,CN0011,CN,tam,İnsan,CN:CN0011,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0011_f7.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760766.jpg,205,333,226,385,1.0
+CN0011_f8,CN0011,CN,tam,İnsan,CN:CN0011,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0011_f8.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760766.jpg,206,418,251,555,1.0
+CN0011_f9,CN0011,CN,tam,İnsan,CN:CN0011,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0011_f9.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760766.jpg,135,408,185,554,1.0
+CN0011_f10,CN0011,CN,tam,İnsan,CN:CN0011,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0011_f10.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760766.jpg,60,471,130,588,1.0
+KG0069_f1,KG0069,KG,tam,İnsan,KG:KG0069,False,Yöre/etnik tip,C:\kodlar\bayramHoca\siluet_data\maske\KG0069_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0729.jpg,184,447,841,2172,0.5096
+KG0069_f2,KG0069,KG,tam,İnsan,KG:KG0069,False,Yöre/etnik tip,C:\kodlar\bayramHoca\siluet_data\maske\KG0069_f2.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0729.jpg,1046,671,1909,2152,0.5096
+NA0030_f1,NA0030,NA,tam,"Diğer doğaüstü (cin, peri, dev)",NA:NA0030,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0030_f1.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_322615.jpg,48,59,378,582,1.0
+KG0144_f1,KG0144,KG,tam,İnsan,KG:KG0144,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0144_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\302271260_s0385.jpg,393,950,769,2217,0.5239
+KG0144_f2,KG0144,KG,tam,İnsan,KG:KG0144,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0144_f2.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\302271260_s0385.jpg,965,572,1464,2185,0.5239
+KG0144_f3,KG0144,KG,tam,İnsan,KG:KG0144,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0144_f3.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\302271260_s0385.jpg,1557,601,2027,2179,0.5239
+NA0014_f1,NA0014,NA,tam,"Diğer doğaüstü (cin, peri, dev)",NA:NA0014,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0014_f1.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_322617.jpg,44,50,284,555,1.0
+MA0064_f1,MA0064,MA,tam,İnsan,MA:MA0064,False,,C:\kodlar\bayramHoca\siluet_data\maske\MA0064_f1.png,C:\kodlar\bayramHoca\kontrol_data\MA_kahle\sayfalar\ia_cilt_derislam02berluoft_s179.jpg,636,1383,732,1702,0.5857
+MA0064_f2,MA0064,MA,tam,İnsan,MA:MA0064,False,,C:\kodlar\bayramHoca\siluet_data\maske\MA0064_f2.png,C:\kodlar\bayramHoca\kontrol_data\MA_kahle\sayfalar\ia_cilt_derislam02berluoft_s179.jpg,768,1335,869,1702,0.5857
+MA0064_f3,MA0064,MA,tam,İnsan,MA:MA0064,False,,C:\kodlar\bayramHoca\siluet_data\maske\MA0064_f3.png,C:\kodlar\bayramHoca\kontrol_data\MA_kahle\sayfalar\ia_cilt_derislam02berluoft_s179.jpg,863,1326,1041,1669,0.5857
+MA0064_f4,MA0064,MA,tam,İnsan,MA:MA0064,False,,C:\kodlar\bayramHoca\siluet_data\maske\MA0064_f4.png,C:\kodlar\bayramHoca\kontrol_data\MA_kahle\sayfalar\ia_cilt_derislam02berluoft_s179.jpg,718,1350,776,1675,0.5857
+NA0013_f1,NA0013,NA,tam,"Diğer doğaüstü (cin, peri, dev)",NA:NA0013,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0013_f1.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_322595.jpg,137,38,455,572,1.0
+NA0088_f1,NA0088,NA,tam,İnsan,NA:NA0088,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0088_f1.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_324935.jpg,138,142,325,534,1.0
+KG0088_f1,KG0088,KG,tam,İnsan,KG:KG0088,False,Bilinmiyor,C:\kodlar\bayramHoca\siluet_data\maske\KG0088_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0748.jpg,949,402,1793,2150,0.5096
+KG0063_f1,KG0063,KG,tam,İnsan,KG:KG0063,False,Yöre/etnik tip,C:\kodlar\bayramHoca\siluet_data\maske\KG0063_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0723.jpg,304,384,947,2154,0.5096
+KG0063_f2,KG0063,KG,tam,İnsan,KG:KG0063,False,Yöre/etnik tip,C:\kodlar\bayramHoca\siluet_data\maske\KG0063_f2.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0723.jpg,1104,349,1797,2150,0.5096
+KG0087_f1,KG0087,KG,tam,İnsan,KG:KG0087,False,Bilinmiyor,C:\kodlar\bayramHoca\siluet_data\maske\KG0087_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0747.jpg,1122,559,1734,1964,0.5096
+KG0087_f2,KG0087,KG,tam,İnsan,KG:KG0087,False,Bilinmiyor,C:\kodlar\bayramHoca\siluet_data\maske\KG0087_f2.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0747.jpg,105,580,679,1970,0.5096
+KG0140_f1,KG0140,KG,tam,İnsan,KG:KG0140,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0140_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\302271260_s0371.jpg,335,486,914,2177,0.5239
+KG0140_f2,KG0140,KG,tam,İnsan,KG:KG0140,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0140_f2.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\302271260_s0371.jpg,1086,660,1799,2158,0.5239
+CN0017_f1,CN0017,CN,tam,İnsan,CN:CN0017,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0017_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760757.jpg,310,274,389,392,1.0
+CN0017_f2,CN0017,CN,tam,İnsan,CN:CN0017,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0017_f2.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760757.jpg,142,206,254,263,1.0
+CN0017_f3,CN0017,CN,tam,İnsan,CN:CN0017,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0017_f3.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760757.jpg,186,95,297,159,1.0
+IN0078_f1,IN0078,IN,tam,"Diğer doğaüstü (cin, peri, dev)",IN:IN0078,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0078_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN_tahmini\vam_O479288.jpg,262,234,721,876,1.0
+KG0131_f1,KG0131,KG,tam,İnsan,KG:KG0131,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0131_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\302270957_s0279.jpg,527,1143,977,2059,0.4837
+KG0131_f2,KG0131,KG,tam,İnsan,KG:KG0131,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0131_f2.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\302270957_s0279.jpg,901,717,1461,2075,0.4837
+KG0131_f3,KG0131,KG,tam,İnsan,KG:KG0131,False,Diğer klasik karakter,C:\kodlar\bayramHoca\siluet_data\maske\KG0131_f3.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\302270957_s0279.jpg,1465,1106,1833,2067,0.4837
+NA0026_f1,NA0026,NA,tam,İnsan,NA:NA0026,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0026_f1.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_322611.jpg,31,32,335,533,1.0
+NA0026_f2,NA0026,NA,tam,İnsan,NA:NA0026,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0026_f2.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_322611.jpg,319,34,565,531,1.0
+KG0016_f1,KG0016,KG,tam,İnsan,KG:KG0016,False,Beberuhi,C:\kodlar\bayramHoca\siluet_data\maske\KG0016_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG\europeana_91619__SMVK_EM_objekt_4193856.jpg,55,57,461,742,1.0
+NA0123_f1,NA0123,NA,tam,İnsan,NA:NA0123,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0123_f1.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_325567.jpg,161,65,363,546,1.0
+KG0043_f1,KG0043,KG,tam,İnsan,KG:KG0043,False,Bilinmiyor,C:\kodlar\bayramHoca\siluet_data\maske\KG0043_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0687.jpg,665,374,1454,2388,0.5096
+IN0026_f1,IN0026,IN,tam,"Diğer doğaüstü (cin, peri, dev)",IN:IN0026,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0026_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN\vam_O479086.jpg,29,6,776,1157,1.0
+KG0062_f1,KG0062,KG,tam,İnsan,KG:KG0062,False,Yöre/etnik tip,C:\kodlar\bayramHoca\siluet_data\maske\KG0062_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0722.jpg,808,700,1352,2141,0.5096
+KG0062_f2,KG0062,KG,tam,İnsan,KG:KG0062,False,Yöre/etnik tip,C:\kodlar\bayramHoca\siluet_data\maske\KG0062_f2.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0722.jpg,1473,520,2113,2148,0.5096
+NA0035_f1,NA0035,NA,tam,"Diğer doğaüstü (cin, peri, dev)",NA:NA0035,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0035_f1.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_324162.jpg,143,79,348,556,1.0
+CN0010_f1,CN0010,CN,tam,İnsan,CN:CN0010,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0010_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760765.jpg,34,41,91,204,1.0
+CN0010_f2,CN0010,CN,tam,İnsan,CN:CN0010,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0010_f2.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760765.jpg,96,42,187,203,1.0
+CN0010_f3,CN0010,CN,tam,İnsan,CN:CN0010,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0010_f3.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760765.jpg,212,47,277,189,1.0
+CN0010_f4,CN0010,CN,tam,İnsan,CN:CN0010,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0010_f4.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760765.jpg,262,40,325,179,1.0
+CN0010_f5,CN0010,CN,tam,İnsan,CN:CN0010,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0010_f5.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760765.jpg,316,40,381,181,1.0
+CN0010_f6,CN0010,CN,tam,İnsan,CN:CN0010,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0010_f6.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760765.jpg,374,40,426,198,1.0
+CN0010_f7,CN0010,CN,tam,İnsan,CN:CN0010,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0010_f7.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760765.jpg,225,207,401,263,1.0
+CN0010_f8,CN0010,CN,tam,İnsan,CN:CN0010,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0010_f8.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760765.jpg,230,246,389,314,1.0
+CN0010_f9,CN0010,CN,tam,İnsan,CN:CN0010,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0010_f9.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760765.jpg,32,207,218,264,1.0
+CN0010_f10,CN0010,CN,tam,İnsan,CN:CN0010,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0010_f10.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760765.jpg,34,256,220,314,1.0
+CN0010_f11,CN0010,CN,tam,İnsan,CN:CN0010,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0010_f11.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760765.jpg,197,324,265,461,1.0
+CN0010_f12,CN0010,CN,tam,İnsan,CN:CN0010,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0010_f12.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760765.jpg,269,324,350,461,1.0
+CN0010_f13,CN0010,CN,tam,İnsan,CN:CN0010,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0010_f13.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760765.jpg,353,325,423,461,1.0
+CN0010_f14,CN0010,CN,tam,İnsan,CN:CN0010,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0010_f14.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760765.jpg,34,402,82,535,1.0
+CN0010_f15,CN0010,CN,tam,İnsan,CN:CN0010,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0010_f15.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760765.jpg,85,361,148,512,1.0
+CN0010_f16,CN0010,CN,tam,İnsan,CN:CN0010,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0010_f16.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760765.jpg,154,463,211,579,1.0
+CN0010_f17,CN0010,CN,tam,İnsan,CN:CN0010,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0010_f17.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_760765.jpg,227,462,284,572,1.0
+KG0119_f1,KG0119,KG,tam,İnsan,KG:KG0119,False,Tuzsuz Deli Bekir,C:\kodlar\bayramHoca\siluet_data\maske\KG0119_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\302270957_s0231.jpg,731,399,1600,2729,0.4837
+CN0097_f1,CN0097,CN,tam,İnsan,CN:CN0097,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0097_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\vam_O106742.jpg,78,547,434,1067,1.0
+CN0097_f2,CN0097,CN,tam,İnsan,CN:CN0097,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0097_f2.png,C:\kodlar\bayramHoca\kontrol_data\CN\vam_O106742.jpg,279,268,603,1065,1.0
+CN0097_f3,CN0097,CN,tam,İnsan,CN:CN0097,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0097_f3.png,C:\kodlar\bayramHoca\kontrol_data\CN\vam_O106742.jpg,427,175,695,1053,1.0
+CN0097_f4,CN0097,CN,tam,İnsan,CN:CN0097,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0097_f4.png,C:\kodlar\bayramHoca\kontrol_data\CN\vam_O106742.jpg,632,320,798,1032,1.0
+CN0097_f5,CN0097,CN,tam,İnsan,CN:CN0097,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0097_f5.png,C:\kodlar\bayramHoca\kontrol_data\CN\vam_O106742.jpg,767,196,938,972,1.0
+CN0048_f1,CN0048,CN,tam,İnsan,CN:CN0048,False,,C:\kodlar\bayramHoca\siluet_data\maske\CN0048_f1.png,C:\kodlar\bayramHoca\kontrol_data\CN\met_73270.jpg,9,57,345,623,1.0
+IN0020_f1,IN0020,IN,tam,"Diğer doğaüstü (cin, peri, dev)",IN:IN0020,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0020_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN\vam_O479092.jpg,47,7,772,1179,1.0
+KG0105_f1,KG0105,KG,tam,İnsan,KG:KG0105,False,Yöre/etnik tip,C:\kodlar\bayramHoca\siluet_data\maske\KG0105_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0765.jpg,325,463,955,2088,0.5096
+KG0105_f2,KG0105,KG,tam,İnsan,KG:KG0105,False,Yöre/etnik tip,C:\kodlar\bayramHoca\siluet_data\maske\KG0105_f2.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0765.jpg,1034,669,1695,2084,0.5096
+MA0018_f1,MA0018,MA,tam,İnsan,MA:MA0018,False,,C:\kodlar\bayramHoca\siluet_data\maske\MA0018_f1.png,C:\kodlar\bayramHoca\kontrol_data\MA_kahle\sayfalar\ia_cilt_derislam01berluoft_s300.jpg,228,562,803,1863,0.5952
+NA0012_f1,NA0012,NA,tam,"Diğer doğaüstü (cin, peri, dev)",NA:NA0012,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0012_f1.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_322594.jpg,31,15,405,587,1.0
+NA0034_f1,NA0034,NA,tam,"Diğer doğaüstü (cin, peri, dev)",NA:NA0034,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0034_f1.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_324161.jpg,155,108,309,527,1.0
+KG0086_f1,KG0086,KG,tam,İnsan,KG:KG0086,False,Beberuhi,C:\kodlar\bayramHoca\siluet_data\maske\KG0086_f1.png,C:\kodlar\bayramHoca\kontrol_data\KG_ritter\17719118X_s0746.jpg,955,317,1795,2278,0.5096
+NA0016_f1,NA0016,NA,tam,"Diğer doğaüstü (cin, peri, dev)",NA:NA0016,False,,C:\kodlar\bayramHoca\siluet_data\maske\NA0016_f1.png,C:\kodlar\bayramHoca\kontrol_data\NA\met_322619.jpg,30,25,365,588,1.0
+IN0083_f1,IN0083,IN,tam,"Diğer doğaüstü (cin, peri, dev)",IN:IN0083,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0083_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN_tahmini\vam_O479283.jpg,259,103,624,1048,1.0
+IN0084_f1,IN0084,IN,tam,"Diğer doğaüstü (cin, peri, dev)",IN:IN0084,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0084_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN_tahmini\vam_O479282.jpg,49,57,864,1000,1.0
+IN0082_f1,IN0082,IN,tam,"Diğer doğaüstü (cin, peri, dev)",IN:IN0082,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0082_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN_tahmini\vam_O479284.jpg,123,76,565,953,1.0
+IN0027_f1,IN0027,IN,tam,"Diğer doğaüstü (cin, peri, dev)",IN:IN0027,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0027_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN\vam_O479085.jpg,39,36,844,1001,1.0
+IN0004_f1,IN0004,IN,tam,İnsan,IN:IN0004,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0004_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN\vam_O479098.jpg,23,32,760,1170,1.0
+IN0022_f1,IN0022,IN,tam,"Diğer doğaüstü (cin, peri, dev)",IN:IN0022,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0022_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN\vam_O479090.jpg,89,44,737,1136,1.0
+IN0023_f1,IN0023,IN,tam,"Diğer doğaüstü (cin, peri, dev)",IN:IN0023,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0023_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN\vam_O479089.jpg,38,31,798,1189,1.0
+IN0014_f1,IN0014,IN,tam,"Diğer doğaüstü (cin, peri, dev)",IN:IN0014,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0014_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN\vam_O479096.jpg,106,74,632,1113,1.0
+IN0010_f1,IN0010,IN,tam,İnsan,IN:IN0010,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0010_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN\vam_O479097.jpg,28,28,795,1150,1.0
+IN0033_f1,IN0033,IN,tam,İnsan,IN:IN0033,False,,C:\kodlar\bayramHoca\siluet_data\maske\IN0033_f1.png,C:\kodlar\bayramHoca\kontrol_data\IN\vam_O479081.jpg,31,43,812,1136,1.0
