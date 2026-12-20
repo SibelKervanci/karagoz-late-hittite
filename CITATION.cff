@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite them as below."
+title: "Karagöz and Late Hittite figures: screening data, silhouettes and analysis code"
+version: 1.0.0
+date-released: 2026-12-21
+license: MIT
+authors:
+  - family-names: Bozhüyük
+    given-names: Bayram
+    affiliation: Gaziantep University
+  - family-names: Kervancı
+    given-names: İlkay Sibel
+    affiliation: Gaziantep University
+    email: skervanci@gantep.edu.tr

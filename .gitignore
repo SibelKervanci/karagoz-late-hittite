@@ -1,0 +1,12 @@
+__pycache__/
+*.pth
+siluet_data/gomme_*/
+siluet_data/kontrol/
+analiz_cikti/onbellek_*.npz
+analiz_cikti/ara_*.npz
+analiz_cikti/havuz_*.npz
+hm_data/
+kontrol_data/
+*.jpg
+*.jpeg
+!analiz_cikti/*.png
