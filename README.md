@@ -1,5 +1,5 @@
 # Karagöz and Late Hittite figures: screening data, silhouettes and analysis code
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25482927.svg)](https://doi.org/10.5281/zenodo.25482927)
 Data and code for:
 
 > Bozhüyük, B., Kervancı, İ. S. *Are Karagöz shadow-play figures statistically closer in form to Late Hittite reliefs than to other ancient and shadow-play traditions?* Submitted to *Journal of Cultural Heritage*.
