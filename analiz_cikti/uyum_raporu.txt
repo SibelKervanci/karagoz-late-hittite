@@ -1,0 +1,10 @@
+İki kodlayıcı siluet uyumu  (çizilen 27 / 30 figür)
+IoU:  ortanca 0.893  (en düşük 0.695, ort. 0.880)
+Dice: ortanca 0.943  (en düşük 0.820)
+EFD uzaklığı (N=14), iki kodlayıcı arası: ortanca 0.2056
+EFD uzaklığı, farklı figürler arası: ortanca 0.3902; her figürün en yakın komşusuna: ortanca 0.1485
+Kodlayıcılar arası farkın farklı figürler arası farka oranı: 0.527
+
+Grup bazında IoU ortancası: {'CN': 0.879, 'EG': 0.879, 'IN': 0.946, 'KG': 0.943, 'LH': 0.835, 'MA': 0.893, 'NA': 0.814}
+
+Atlananlar: HM0999_f5: atlandı: figürün parçası çizim alanını taşmış.; NA0021_f2: atlandı: iki tane iç içe geçmiş figür var kırık; MA0064_f4: atlandı: figür seçilemiyor
