@@ -80,20 +80,9 @@ Full definitions: `protocol/Screening_protocol_v1.2.pdf`.
 | efd_katsayilari.csv | normalised EFD coefficients (14 harmonics) per figure |
 | figurler_analiz.csv | figures entering the analysis with group, outline status, type, monument |
 | sekil_*.png | figures |
+| uyum_raporu.txt | outline reliability: second outliner (freehand, stylus) vs first outlines on 30 random figures — IoU, Dice, EFD distance |
+| uyum_sonuclari.csv | the same per figure: `IoU`, `Dice`, `EFD_uzaklik` (EFD distance between the two outlines), `durum` (drawn / skipped with reason) |
+| ikinci_cizim_sonuc.json | the second outliner's raw outlines (polygon points in image coordinates) |
 | run1_before_indian_check/ | first full run, before 14 Indian images were excluded (see article, "Deviations from the registered protocol") |
 
-## Script names
-
-| Script | English |
-|---|---|
-| analiz.py | analysis |
-| siluet_cikar.py | silhouette extraction tool |
-| otomatik_siluet.py | automatic silhouettes |
-| on_hesapla.py | pre-compute embeddings |
-| kaplama_kontrol.py | overlay check sheets |
-| ikinci_cizim_hazirla.py / uyum_hesapla.py | prepare second outlining / compute agreement |
-| tarama_olustur.py, kontrol_tarama_olustur.py | build screening sheets |
-| onizleme_ekle.py | add thumbnails to sheets |
-| tekrar_bul.py | find duplicates |
-| *_indir.py, hm_scraper.py, ritter_levha.py, orthmann_*.py | download / extract source images |
-| vam_yeniden_grupla.py | regroup V&A records |
+Script descriptions: see `README.md`.
